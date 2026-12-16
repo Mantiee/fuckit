@@ -25,3 +25,6 @@ Self-modifying learning algorithms overlap AutoML-Zero, AutoRobotics-Zero, OOPS 
 
 ## v0.9 iteration 5
 Focus on a measured problem rather than architecture names: continually discover composable world mechanisms as observation and action dynamics change, retaining prior competence. Headroom audit against strongest baselines with equal observations and all-in cost before designing an algorithm. See `research/V09_PROBLEM_FIRST_SCREEN.md`. Not a novelty or efficiency claim.
+
+## v0.9 iteration 7
+Use PSE as external GPU-native symbolic-discovery baseline, if qualified. Seek a mechanism that learns which computational candidates need not be generated at all across novel structures; no novelty or efficiency claim. The acquisition-cost screen gives quantitative constraints and rejects confusing component speed with end-to-end cost. See `research/V09_ACQUISITION_COST_SCREEN.md`.
