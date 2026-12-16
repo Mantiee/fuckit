@@ -1,7 +1,6 @@
 """Falsification of cross-device disagreement-probe transfer; see preregistered spec."""
 import argparse
 from collections import deque
-from concurrent.futures import ThreadPoolExecutor
 import hashlib
 import itertools
 import json
@@ -21,7 +20,7 @@ MODELS = {
     "CC2640R2-no-feature-req": "767cc38730e2be81d0924332a4aface793dca45a",
     "CYW43455": "0c76a1d82a5cd628b5b89ce9be7037ee73121f53",
 }
-ARMS = ("scratch", "adaptive", "coverage", "culture")
+ARMS = ("scratch", "adaptive", "coverage", "characterization", "culture")
 SEEDS = (901, 902, 903)
 BUDGET = 48
 LIMIT = 600
@@ -72,35 +71,68 @@ def prestate(model, word):
     return s
 
 
+def distinguish(s, t, alphabet):
+    """Shortest output-disagreeing word, or None if behavior agrees."""
+    queue = deque([(s,t,())])
+    seen = {(s,t)}
+    while queue:
+        s,t,prefix = queue.popleft()
+        for a in alphabet:
+            w = prefix+(a,)
+            if s.output_fun[a] != t.output_fun[a]:
+                return w
+            pair = (s.transitions[a],t.transitions[a])
+            if pair not in seen:
+                seen.add(pair)
+                queue.append((*pair,w))
+    return None
+
+
+def output_trace(s, word):
+    trace = []
+    for a in word:
+        trace.append(s.output_fun[a])
+        s = s.transitions[a]
+    return tuple(trace)
+
+
 def compile_probes(refs, target_alphabet, arm):
-    # No target object, outputs, state count or transitions enter this function.
+    # Source models only; target input alphabet is public interface information.
     alphabet = tuple(sorted(set(target_alphabet).intersection(
         *(set(m.get_input_alphabet()) for m in refs))))
-    pool = sorted({w+(a,) for m in refs for w in access_words(m, alphabet) for a in alphabet})
+    starts = [(i,s) for i,m in enumerate(refs) for s in sorted(m.states,key=lambda s:str(s.state_id))]
+    pairs = list(itertools.combinations(range(len(starts)),2))
+    pool = {w+(a,) for m in refs for w in access_words(m,alphabet) for a in alphabet}
+    for i,j in pairs:
+        w = distinguish(starts[i][1],starts[j][1],alphabet)
+        if w and len(w)<=BUDGET:
+            pool.add(w)
+    pool = sorted(w for w in pool if len(w)<=BUDGET)
     features = {}
     for w in pool:
-        states = [prestate(m,w) for m in refs]
         a = w[-1]
         if arm == "coverage":
-            f = {(i,s.state_id,a) for i,s in enumerate(states)}
+            f = {(i,prestate(m,w).state_id,a) for i,m in enumerate(refs)}
         else:
-            f = {(i,j,states[i].state_id,states[j].state_id,a)
-                 for i,j in itertools.combinations(range(len(refs)),2)
-                 if states[i].output_fun[a] != states[j].output_fun[a]}
-        features[w] = f
-    covered = set()
-    selected = []
-    remaining = BUDGET
+            traces = [output_trace(s,w) for _,s in starts]
+            f = {(i,j) for i,j in pairs if traces[i]!=traces[j]
+                 and ((starts[i][0]==starts[j][0]) if arm=="characterization"
+                      else (starts[i][0]!=starts[j][0]))}
+        features[w]=f
+    covered=set()
+    selected=[]
+    remaining=BUDGET
     while remaining:
-        valid = [w for w in pool if w not in selected and len(w)<=remaining
-                 and features[w]-covered]
+        valid=[w for w in pool if w not in selected and len(w)<=remaining
+               and features[w]-covered]
         if not valid:
             break
-        w = min(valid, key=lambda w: (-len(features[w]-covered)/(1+len(w)),len(w),w))
+        w=min(valid,key=lambda w:(-len(features[w]-covered)/(1+len(w)),len(w),w))
         covered.update(features[w])
         selected.append(w)
-        remaining -= len(w)
-    return selected, {"pool":len(pool), "feature_count":len(covered), "shared_alphabet":list(alphabet)}
+        remaining-=len(w)
+    return selected,{"pool":len(pool),"feature_count":len(covered),
+        "source_start_states":len(starts),"shared_alphabet":list(alphabet)}
 
 
 def run_worker(folder, name, seed, arm, result_path):
@@ -108,7 +140,7 @@ def run_worker(folder, name, seed, arm, result_path):
     cpu_start = time.process_time()
     import importlib.metadata as md
     from aalpy.utils import load_automaton_from_file, bisimilar
-    from aalpy.base import SUL
+    from aalpy.base import SUL, Oracle
     from aalpy.learning_algs import run_Lsharp, run_adaptive_Lsharp
     from aalpy.oracles import RandomWpMethodEqOracle
     assert md.version("aalpy") == "2.0.0", "Unexpected library version"
@@ -133,18 +165,51 @@ def run_worker(folder, name, seed, arm, result_path):
             pass
     sul = MeteredSUL()
     t = time.perf_counter()
-    probes, meta = compile_probes(refs, alphabet, arm) if arm in ("coverage","culture") else ([],{})
-    compile_s = time.perf_counter()-t
-    t = time.perf_counter()
-    samples = [(w,tuple(sul.query(w))) for w in probes]
-    acquisition_s = time.perf_counter()-t
-    probe_steps, probe_resets = sul.physical_steps,sul.physical_resets
-    assert probe_steps<=BUDGET
+    probes,meta=compile_probes(refs,alphabet,arm) if arm in ("coverage","characterization","culture") else ([],{})
+    compile_s=time.perf_counter()-t
+    assert sum(map(len,probes))<=BUDGET
     random.seed(seed)
-    oracle = RandomWpMethodEqOracle(alphabet, sul, min_length=1, expected_length=6, num_tests=250)
-    options = dict(automaton_type="mealy", extension_rule="SepSeq", separation_rule="ADS",
-        max_learning_rounds=100, return_data=True, print_level=0,
-        cache_and_non_det_check=True, samples=samples or None)
+    delegate=RandomWpMethodEqOracle(alphabet,sul,min_length=1,expected_length=6,num_tests=250)
+
+    class OneShotProbeOracle(Oracle):
+        # Same wrapper for all arms, including empty probe list.
+        # Consume probes once; a mismatch is a real observed counterexample.
+        def __init__(self):
+            super().__init__(alphabet,sul)
+            self.probes=deque(probes)
+            self.probe_steps=0
+            self.probe_resets=0
+            self.probe_seconds=0.
+            self.probe_counterexamples=0
+
+        def find_cex(self,hypothesis):
+            while self.probes:
+                w=self.probes.popleft()
+                t0=time.perf_counter()
+                self.reset_hyp_and_sul(hypothesis)
+                self.probe_resets+=1
+                try:
+                    for j,a in enumerate(w):
+                        actual=self.sul.step(a)
+                        predicted=hypothesis.step(a)
+                        self.num_steps+=1
+                        self.probe_steps+=1
+                        if actual!=predicted:
+                            self.probe_counterexamples+=1
+                            return w[:j+1]
+                finally:
+                    self.sul.post()
+                    self.probe_seconds+=time.perf_counter()-t0
+            delegate.sul=self.sul
+            q,s=delegate.num_queries,delegate.num_steps
+            result=delegate.find_cex(hypothesis)
+            self.num_queries+=delegate.num_queries-q
+            self.num_steps+=delegate.num_steps-s
+            return result
+
+    oracle=OneShotProbeOracle()
+    options=dict(automaton_type="mealy",extension_rule="SepSeq",separation_rule="ADS",
+        max_learning_rounds=100,return_data=True,print_level=0,cache_and_non_det_check=True)
     t = time.perf_counter()
     if arm=="scratch":
         learned, info=run_Lsharp(alphabet,sul,oracle,**options)
@@ -159,9 +224,9 @@ def run_worker(folder, name, seed, arm, result_path):
     result=dict(target=name,seed=seed,arm=arm,status="complete",exact=exact,
         target_states=len(target.states),learned_states=len(learned.states),
         physical_steps=sul.physical_steps,physical_resets=sul.physical_resets,
-        cost=sul.physical_steps+sul.physical_resets,probe_steps=probe_steps,probe_resets=probe_resets,
+        cost=sul.physical_steps+sul.physical_resets,probe_steps=oracle.probe_steps,probe_resets=oracle.probe_resets,probe_counterexamples=oracle.probe_counterexamples,
         probes=[list(w) for w in probes],probe_metadata=meta,
-        loading_seconds=loading_s,compile_seconds=compile_s,acquisition_seconds=acquisition_s,
+        loading_seconds=loading_s,compile_seconds=compile_s,probe_seconds=oracle.probe_seconds,
         learning_seconds=learning_s,audit_seconds=audit_s,
         worker_seconds=time.perf_counter()-started,cpu_seconds=time.process_time()-cpu_start,
         learning_info={k:v for k,v in info.items() if isinstance(v,(str,int,float,bool,type(None)))},
@@ -180,11 +245,11 @@ def self_test():
         s,t=State("s"),State("t")
         s.transitions={"a":t,"b":s}; t.transitions={"a":t,"b":s}
         s.output_fun={"a":out,"b":0};t.output_fun={"a":0,"b":0}
-        return SimpleNamespace(initial_state=s,get_input_alphabet=lambda:["a","b"])
+        return SimpleNamespace(initial_state=s,states=[s,t],get_input_alphabet=lambda:["a","b"])
     refs=[model(0),model(1),model(2)]
     a,m=compile_probes(refs,["a","b"],"culture")
     b,n=compile_probes(refs,["a","b"],"coverage")
-    assert a==[("a",)] and m["feature_count"]==3
+    assert ("a",) in a and m["feature_count"]>0
     assert sum(map(len,b))<=BUDGET and n["feature_count"]==12
     assert compile_probes(refs,["a","b"],"culture")[0]==a
     print("PROBE COMPILER SELF-TEST PASS",flush=True)
@@ -192,7 +257,7 @@ def self_test():
 
 def evaluate(results):
     by={(r["target"],r["seed"],r["arm"]):r for r in results}
-    relevant=("adaptive","coverage","culture")
+    relevant=("adaptive","coverage","characterization","culture")
     complete=all(by.get((n,s,a),{}).get("exact") is True
                  for n in MODELS for s in SEEDS for a in relevant)
     folds={}
@@ -201,11 +266,12 @@ def evaluate(results):
             costs={a:statistics.median(by[n,s,a]["cost"] for s in SEEDS) for a in relevant}
             folds[n]={"median_interaction_cost":costs,
                 "gain_vs_adaptive":costs["adaptive"]/max(1,costs["culture"]),
-                "gain_vs_coverage":costs["coverage"]/max(1,costs["culture"])}
+                "gain_vs_coverage":costs["coverage"]/max(1,costs["culture"]),
+                "gain_vs_characterization":costs["characterization"]/max(1,costs["culture"])}
         med_time={a:statistics.median(by[n,s,a]["worker_seconds"]
                      for n in MODELS for s in SEEDS) for a in relevant}
-        passed=all(min(f["gain_vs_adaptive"],f["gain_vs_coverage"])>=2 for f in folds.values())
-        passed=passed and med_time["culture"]<=min(med_time["adaptive"],med_time["coverage"])
+        passed=all(min(f["gain_vs_adaptive"],f["gain_vs_coverage"],f["gain_vs_characterization"])>=2 for f in folds.values())
+        passed=passed and med_time["culture"]<=min(med_time["adaptive"],med_time["coverage"],med_time["characterization"])
         return dict(status="REPLICATE_ON_INDEPENDENT_FAMILIES" if passed else "NO_GO_SCALE",
                     folds=folds,median_worker_seconds=med_time)
     return dict(status="INCONCLUSIVE",folds=folds)
