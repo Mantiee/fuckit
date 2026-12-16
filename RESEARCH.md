@@ -78,3 +78,6 @@ See `research/V09_ACQUISITION_COST_SCREEN.md`: PSE parallel symbolic enumeration
 
 ## PSE qualification
 See `research/V09_PSE_QUALIFICATION.md`: official code and release/dependency checks, Windows timeout and CUDA fallback limitations, reduced qualification plan. No empirical PSE results yet.
+
+## v0.9 iteration 8: hypothesis families
+See `research/V09_HYPOTHESIS_FAMILIES.md`: VSA, EGG-SR, SymRegg, knowledge compilation and exact-counting lower bounds, QUACQ, DRD, value equivalence, delayed sampling and incremental compilation. Compact hypotheses and goal-dependent inference are established; 24-bit example demonstrates structure-dependent savings and exact memory lower bound, not a new algorithm. No measured 100x gap.
