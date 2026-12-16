@@ -37,3 +37,6 @@ Maintain evidence, mechanism families, conditional decision proofs, reusable exp
 
 ## Constructive inference operator
 Learn a conditional discrepancy-to-edit-set and discriminating experiment operator from own/shared evidence, revisable after counterexamples. Do not assume known inverse semantics or oracle factor labels. Compare existing sparse correction, symbolic repair, learned repair and shared structure learning; no novelty or efficiency claim. See `research/V09_CONSTRUCTIVE_INFERENCE.md`.
+
+## v0.10 learned executable reductions
+Durable units are guarded executable problem-to-solver transformations with decode and independent verify procedures. Organisms compose, test and invalidate these reductions, learn when to use them, and share successes/failures. See `research/V010_LEARNED_REDUCTIONS.md`. Design only, close prior art, not a novelty or breakthrough claim.
