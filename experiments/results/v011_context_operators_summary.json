@@ -1,0 +1,238 @@
+{
+  "status": "TECHNICAL_PASS_NOT_MATCHED_BREAKTHROUGH",
+  "seeds": [
+    301,
+    302,
+    303
+  ],
+  "wall_ms": 9541,
+  "stats": {
+    "base": {
+      "attempts": 33,
+      "accepted": 9,
+      "fit_ms": 401,
+      "guard_ms": 7,
+      "execution_ms": 66,
+      "guard_checks": 2304,
+      "guard_errors": 0,
+      "queries": 1728,
+      "correct": 1728,
+      "updates": 1728,
+      "total_oracle_calls": 16992,
+      "total_oracle_elements": 230266,
+      "fit_oracle_calls": 12672,
+      "fit_oracle_elements": 134222,
+      "generated_expressions": 17028,
+      "statuses": {
+        "accepted": 9,
+        "no_closed_rules": 24
+      }
+    },
+    "context": {
+      "attempts": 33,
+      "accepted": 30,
+      "fit_ms": 8532,
+      "guard_ms": 165,
+      "execution_ms": 313,
+      "guard_checks": 14592,
+      "guard_errors": 0,
+      "queries": 5760,
+      "correct": 5760,
+      "updates": 5760,
+      "total_oracle_calls": 275802,
+      "total_oracle_elements": 4025466,
+      "fit_oracle_calls": 222522,
+      "fit_oracle_elements": 2810848,
+      "generated_expressions": 291690,
+      "statuses": {
+        "accepted": 30,
+        "no_closed_rules": 3
+      }
+    }
+  },
+  "byTask": {
+    "sum-plus": {
+      "base": {
+        "accepted": 3,
+        "fit_ms": 53,
+        "correct": 576,
+        "queries": 576,
+        "oracle_calls": 2592
+      },
+      "context": {
+        "accepted": 3,
+        "fit_ms": 602,
+        "correct": 576,
+        "queries": 576,
+        "oracle_calls": 23346
+      }
+    },
+    "sum-cover": {
+      "base": {
+        "accepted": 3,
+        "fit_ms": 42,
+        "correct": 576,
+        "queries": 576,
+        "oracle_calls": 2592
+      },
+      "context": {
+        "accepted": 3,
+        "fit_ms": 629,
+        "correct": 576,
+        "queries": 576,
+        "oracle_calls": 23346
+      }
+    },
+    "sqrsum-plus": {
+      "base": {
+        "accepted": 0,
+        "fit_ms": 52,
+        "correct": 0,
+        "queries": 0,
+        "oracle_calls": 1152
+      },
+      "context": {
+        "accepted": 3,
+        "fit_ms": 708,
+        "correct": 576,
+        "queries": 576,
+        "oracle_calls": 30546
+      }
+    },
+    "sqrsum-cover": {
+      "base": {
+        "accepted": 3,
+        "fit_ms": 45,
+        "correct": 576,
+        "queries": 576,
+        "oracle_calls": 2592
+      },
+      "context": {
+        "accepted": 3,
+        "fit_ms": 788,
+        "correct": 576,
+        "queries": 576,
+        "oracle_calls": 23346
+      }
+    },
+    "min-neg": {
+      "base": {
+        "accepted": 0,
+        "fit_ms": 19,
+        "correct": 0,
+        "queries": 0,
+        "oracle_calls": 1152
+      },
+      "context": {
+        "accepted": 3,
+        "fit_ms": 254,
+        "correct": 576,
+        "queries": 576,
+        "oracle_calls": 24786
+      }
+    },
+    "mts-neg": {
+      "base": {
+        "accepted": 0,
+        "fit_ms": 21,
+        "correct": 0,
+        "queries": 0,
+        "oracle_calls": 1152
+      },
+      "context": {
+        "accepted": 3,
+        "fit_ms": 647,
+        "correct": 576,
+        "queries": 576,
+        "oracle_calls": 29586
+      }
+    },
+    "mts-cover": {
+      "base": {
+        "accepted": 0,
+        "fit_ms": 48,
+        "correct": 0,
+        "queries": 0,
+        "oracle_calls": 1152
+      },
+      "context": {
+        "accepted": 3,
+        "fit_ms": 1433,
+        "correct": 576,
+        "queries": 576,
+        "oracle_calls": 25746
+      }
+    },
+    "mss-neg": {
+      "base": {
+        "accepted": 0,
+        "fit_ms": 23,
+        "correct": 0,
+        "queries": 0,
+        "oracle_calls": 1152
+      },
+      "context": {
+        "accepted": 3,
+        "fit_ms": 1169,
+        "correct": 576,
+        "queries": 576,
+        "oracle_calls": 33426
+      }
+    },
+    "second_min-neg": {
+      "base": {
+        "accepted": 0,
+        "fit_ms": 23,
+        "correct": 0,
+        "queries": 0,
+        "oracle_calls": 1152
+      },
+      "context": {
+        "accepted": 3,
+        "fit_ms": 967,
+        "correct": 576,
+        "queries": 576,
+        "oracle_calls": 27666
+      }
+    },
+    "third_min-neg": {
+      "base": {
+        "accepted": 0,
+        "fit_ms": 28,
+        "correct": 0,
+        "queries": 0,
+        "oracle_calls": 1152
+      },
+      "context": {
+        "accepted": 3,
+        "fit_ms": 1114,
+        "correct": 576,
+        "queries": 576,
+        "oracle_calls": 30546
+      }
+    },
+    "max1s-cover": {
+      "base": {
+        "accepted": 0,
+        "fit_ms": 47,
+        "correct": 0,
+        "queries": 0,
+        "oracle_calls": 1152
+      },
+      "context": {
+        "accepted": 0,
+        "fit_ms": 221,
+        "correct": 0,
+        "queries": 0,
+        "oracle_calls": 3462
+      }
+    }
+  },
+  "limitations": [
+    "Source-defined tasks reimplemented in JS; not original C++ AutoLifter runtime or formal CBMC.",
+    "Candidate has richer context-query access and engineered primitive/context grammar; base is an ablation, not strongest synthesis competitor.",
+    "Exact query answers on finite sampled validation; no formal correctness guarantee.",
+    "Oracle-call counts include candidate feature construction, guard and leaf encoding but exclude independent reference comparisons; count test queries separately.",
+    "Three independent sampling seeds on the same tasks, not independent problem families."
+  ]
+}
