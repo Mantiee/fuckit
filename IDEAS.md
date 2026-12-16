@@ -34,3 +34,6 @@ Unresolved mechanism families plus revocable decision certificates are a design 
 
 ## Evidence-driven intelligence v0.9
 Maintain evidence, mechanism families, conditional decision proofs, reusable experiment programs and culture; couple counterexample-driven acquisition with cross-task recertification value. See `research/V09_EVIDENCE_ARCHITECTURE.md` for exact decision condition, invalidation, prior art, hard counterexample and qualification. Design hypothesis only.
+
+## Constructive inference operator
+Learn a conditional discrepancy-to-edit-set and discriminating experiment operator from own/shared evidence, revisable after counterexamples. Do not assume known inverse semantics or oracle factor labels. Compare existing sparse correction, symbolic repair, learned repair and shared structure learning; no novelty or efficiency claim. See `research/V09_CONSTRUCTIVE_INFERENCE.md`.
