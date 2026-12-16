@@ -30,3 +30,6 @@ CUDA smoke PASS and full 3-seed run completed (20261216_085018). Gate NO_GO_SCAL
 
 ## v0.6 archive complete
 Exact script and full user-supplied report are now committed: `experiments/fuckit_v06_adapt.py` and `experiments/results/v06_20261216_085018_report.json`. Full run 54.9668493 s, 18,707 parameters, torch 2.12.1+cu126, CUDA 12.6. Source SHA256 8b96ce4e8f1efb0fd5b26983cba174c98619eefd5439239de5bb3d52bc3ced3c; uploaded report SHA256 5dcb5a1e8cb518be0e4926333d70ed3ff5c73ca0450d3c378a46104e67fe44f7 (CRLF). NO_GO_SCALE unchanged. Next: research a new, nontrivial transfer-across-lifetimes diagnostic with budget-matched strong baselines before implementation. No additional user artifact required; model checkpoints remain local.
+
+## v0.7 prepared (not run)
+See `experiments/FUCKIT_V07_SPEC.md` and `experiments/fuckit_v07_transfer.py`. GPU-native logged contextual-bandit transfer across changing goals; mixed success/failure versus same rows censored, success-only, scratch, unrelated and strong kernel regression controls. CPU smoke passed; exploratory classical CPU comparison shows negative transfer possible. No CUDA run or neural training yet. Next single action: user runs `python fuckit_v07_transfer.py`, returns `report.json`. No claims of cumulative culture or efficiency.
