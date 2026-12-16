@@ -35,3 +35,6 @@ This is a historical research index, not a newly exhaustive literature review. R
 ## v0.6 adaptation diagnostic
 - [Sakana AI, systematic evaluation of differentiable plastic recurrent networks](https://pub.sakana.ai/cmm/): compare strong recurrent and plastic controls; prior art, not a novelty claim.
 - [Thompson sampling for nonstationary bandits](https://www.mdpi.com/1099-4300/27/1/51): explicit change detection and forgetting motivate nonstationary classical baselines. v0.6 uses RLS, logistic SGD and a timing-hypothesis mixture rather than claiming that a neural mechanism is uniquely adaptive. Full design and limitations in `experiments/FUCKIT_V06_SPEC.md`.
+
+## v0.7 transfer across goals
+Primary literature reviewed: [Environmental variability shapes the representational format of cultural learning](https://pmc.ncbi.nlm.nih.gov/articles/PMC12280920/), [Trade-offs and control conditions](https://pmc.ncbi.nlm.nih.gov/articles/PMC11621820/), [Avoidance learning](https://papers.nips.cc/paper_files/paper/2025/hash/292451739ffc63510bc8aac64c9ad23f-Abstract-Conference.html), [Successor features/GPI](https://proceedings.mlr.press/v80/barreto18a.html), [Doubly robust policy evaluation and learning](https://arxiv.org/abs/1103.4601). Outcome models and negative examples are established, not novel. See v0.7 spec for rationale and limitations.
