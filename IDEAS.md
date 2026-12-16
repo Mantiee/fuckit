@@ -19,3 +19,6 @@ Research question only: self-invented measurement/intervention interfaces that c
 
 ## v0.9 iteration 3
 Self-invented sensing overlaps Metasensor and learned measurement operators. Research-only next question: can a learner discover a structural property that changes the asymptotic complexity of its own learning algorithm, rather than merely selecting a predefined optimizer? Novelty and cost bounds unresolved. See `research/V09_SELF_INVENTED_SENSES_SCREEN.md`.
+
+## v0.9 iteration 4
+Self-modifying learning algorithms overlap AutoML-Zero, AutoRobotics-Zero, OOPS and Goedel Machines; no standalone novelty. Shift to problem-first research of a defensible tractability gap and total-cost bound, rather than inventing names for known mechanisms. See `research/V09_LEARNING_COMPLEXITY_SCREEN.md`.
