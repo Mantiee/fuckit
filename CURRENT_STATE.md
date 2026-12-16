@@ -110,3 +110,6 @@ Decision: close technical smoke, no more repeats/tuning on known sinh fixture. P
 
 ## Latest: v0.9 evidence-driven architecture design
 `research/V09_EVIDENCE_ARCHITECTURE.md` specifies a concrete evidence-driven architecture and a strong matched baseline qualification plan. No implementation authorized by the research gate: no measured 100x residual gap and hidden change detection can eliminate savings. Next action: inspect ABCI official code/benchmark, assess residual active acquisition/inference costs and suitability for an unknown-structure lifelong shift test. No hardware run.
+
+## Latest: v0.9 architecture headroom audit
+`research/V09_EVIDENCE_ARCHITECTURE_HEADROOM.md`: NO_GO_IMPLEMENTATION at present. Old ABCI bottleneck is real but modern amortized/goal-oriented baselines already bypass online nested simulation. No qualified lifelong shift benchmark or measured residual 100x gap. No run or dependency changes. Preserve architecture as organizational hypothesis. Next research action: constructive error-driven mechanism inference, against inverse problems, incremental identification, constraint propagation and CEGIS, with same-information cost bound before any code.
