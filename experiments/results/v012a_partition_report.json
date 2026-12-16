@@ -1,0 +1,338 @@
+{
+  "runtime": "JS tool, Date.now shim; not standalone Node",
+  "report": {
+    "rows": [
+      {
+        "seed": 501,
+        "arm": "midpoint",
+        "checks": 95000,
+        "predicates": 410000,
+        "maxDepth": 5,
+        "errors": 0,
+        "targetMs": 65,
+        "sourceMs": 0,
+        "ratio": null
+      },
+      {
+        "seed": 501,
+        "arm": "transfer",
+        "checks": 95000,
+        "predicates": 410000,
+        "maxDepth": 5,
+        "errors": 0,
+        "targetMs": 57,
+        "sourceMs": 9,
+        "ratio": 0.5
+      },
+      {
+        "seed": 501,
+        "arm": "chain",
+        "checks": 95000,
+        "predicates": 950000,
+        "maxDepth": 20,
+        "errors": 0,
+        "targetMs": 75,
+        "sourceMs": 0,
+        "ratio": null
+      },
+      {
+        "seed": 502,
+        "arm": "midpoint",
+        "checks": 95000,
+        "predicates": 410000,
+        "maxDepth": 5,
+        "errors": 0,
+        "targetMs": 60,
+        "sourceMs": 0,
+        "ratio": null
+      },
+      {
+        "seed": 502,
+        "arm": "transfer",
+        "checks": 95000,
+        "predicates": 410000,
+        "maxDepth": 5,
+        "errors": 0,
+        "targetMs": 53,
+        "sourceMs": 11,
+        "ratio": 0.5
+      },
+      {
+        "seed": 502,
+        "arm": "chain",
+        "checks": 95000,
+        "predicates": 950000,
+        "maxDepth": 20,
+        "errors": 0,
+        "targetMs": 89,
+        "sourceMs": 0,
+        "ratio": null
+      },
+      {
+        "seed": 503,
+        "arm": "midpoint",
+        "checks": 95000,
+        "predicates": 410000,
+        "maxDepth": 5,
+        "errors": 0,
+        "targetMs": 51,
+        "sourceMs": 0,
+        "ratio": null
+      },
+      {
+        "seed": 503,
+        "arm": "transfer",
+        "checks": 95000,
+        "predicates": 410000,
+        "maxDepth": 5,
+        "errors": 0,
+        "targetMs": 46,
+        "sourceMs": 11,
+        "ratio": 0.5
+      },
+      {
+        "seed": 503,
+        "arm": "chain",
+        "checks": 95000,
+        "predicates": 950000,
+        "maxDepth": 20,
+        "errors": 0,
+        "targetMs": 67,
+        "sourceMs": 0,
+        "ratio": null
+      }
+    ],
+    "wallMs": 686,
+    "decision": "NO_GO_SCALE"
+  },
+  "logs": [
+    {
+      "seed": 501,
+      "source": [
+        {
+          "ratio": 0.5,
+          "score": 45,
+          "checks": 448
+        },
+        {
+          "ratio": 0.625,
+          "score": 49,
+          "checks": 448
+        },
+        {
+          "ratio": 0.75,
+          "score": 63,
+          "checks": 448
+        },
+        {
+          "ratio": 0.375,
+          "score": 66,
+          "checks": 448
+        },
+        {
+          "ratio": 0.25,
+          "score": 83,
+          "checks": 448
+        },
+        {
+          "ratio": 0.875,
+          "score": 89,
+          "checks": 448
+        },
+        {
+          "ratio": 0.125,
+          "score": 105,
+          "checks": 448
+        }
+      ],
+      "rows": [
+        {
+          "seed": 501,
+          "arm": "midpoint",
+          "checks": 95000,
+          "predicates": 410000,
+          "maxDepth": 5,
+          "errors": 0,
+          "targetMs": 65,
+          "sourceMs": 0,
+          "ratio": null
+        },
+        {
+          "seed": 501,
+          "arm": "transfer",
+          "checks": 95000,
+          "predicates": 410000,
+          "maxDepth": 5,
+          "errors": 0,
+          "targetMs": 57,
+          "sourceMs": 9,
+          "ratio": 0.5
+        },
+        {
+          "seed": 501,
+          "arm": "chain",
+          "checks": 95000,
+          "predicates": 950000,
+          "maxDepth": 20,
+          "errors": 0,
+          "targetMs": 75,
+          "sourceMs": 0,
+          "ratio": null
+        }
+      ],
+      "elapsedMs": 247
+    },
+    {
+      "seed": 502,
+      "source": [
+        {
+          "ratio": 0.5,
+          "score": 45,
+          "checks": 448
+        },
+        {
+          "ratio": 0.625,
+          "score": 49,
+          "checks": 448
+        },
+        {
+          "ratio": 0.75,
+          "score": 63,
+          "checks": 448
+        },
+        {
+          "ratio": 0.375,
+          "score": 66,
+          "checks": 448
+        },
+        {
+          "ratio": 0.25,
+          "score": 83,
+          "checks": 448
+        },
+        {
+          "ratio": 0.875,
+          "score": 89,
+          "checks": 448
+        },
+        {
+          "ratio": 0.125,
+          "score": 105,
+          "checks": 448
+        }
+      ],
+      "rows": [
+        {
+          "seed": 502,
+          "arm": "midpoint",
+          "checks": 95000,
+          "predicates": 410000,
+          "maxDepth": 5,
+          "errors": 0,
+          "targetMs": 60,
+          "sourceMs": 0,
+          "ratio": null
+        },
+        {
+          "seed": 502,
+          "arm": "transfer",
+          "checks": 95000,
+          "predicates": 410000,
+          "maxDepth": 5,
+          "errors": 0,
+          "targetMs": 53,
+          "sourceMs": 11,
+          "ratio": 0.5
+        },
+        {
+          "seed": 502,
+          "arm": "chain",
+          "checks": 95000,
+          "predicates": 950000,
+          "maxDepth": 20,
+          "errors": 0,
+          "targetMs": 89,
+          "sourceMs": 0,
+          "ratio": null
+        }
+      ],
+      "elapsedMs": 487
+    },
+    {
+      "seed": 503,
+      "source": [
+        {
+          "ratio": 0.5,
+          "score": 45,
+          "checks": 448
+        },
+        {
+          "ratio": 0.625,
+          "score": 49,
+          "checks": 448
+        },
+        {
+          "ratio": 0.75,
+          "score": 63,
+          "checks": 448
+        },
+        {
+          "ratio": 0.375,
+          "score": 66,
+          "checks": 448
+        },
+        {
+          "ratio": 0.25,
+          "score": 83,
+          "checks": 448
+        },
+        {
+          "ratio": 0.875,
+          "score": 89,
+          "checks": 448
+        },
+        {
+          "ratio": 0.125,
+          "score": 105,
+          "checks": 448
+        }
+      ],
+      "rows": [
+        {
+          "seed": 503,
+          "arm": "midpoint",
+          "checks": 95000,
+          "predicates": 410000,
+          "maxDepth": 5,
+          "errors": 0,
+          "targetMs": 51,
+          "sourceMs": 0,
+          "ratio": null
+        },
+        {
+          "seed": 503,
+          "arm": "transfer",
+          "checks": 95000,
+          "predicates": 410000,
+          "maxDepth": 5,
+          "errors": 0,
+          "targetMs": 46,
+          "sourceMs": 11,
+          "ratio": 0.5
+        },
+        {
+          "seed": 503,
+          "arm": "chain",
+          "checks": 95000,
+          "predicates": 950000,
+          "maxDepth": 20,
+          "errors": 0,
+          "targetMs": 67,
+          "sourceMs": 0,
+          "ratio": null
+        }
+      ],
+      "elapsedMs": 685
+    }
+  ]
+}
