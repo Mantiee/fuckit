@@ -81,3 +81,6 @@ See `research/V09_PSE_QUALIFICATION.md`: official code and release/dependency ch
 
 ## v0.9 iteration 8: hypothesis families
 See `research/V09_HYPOTHESIS_FAMILIES.md`: VSA, EGG-SR, SymRegg, knowledge compilation and exact-counting lower bounds, QUACQ, DRD, value equivalence, delayed sampling and incremental compilation. Compact hypotheses and goal-dependent inference are established; 24-bit example demonstrates structure-dependent savings and exact memory lower bound, not a new algorithm. No measured 100x gap.
+
+## v0.9 evidence architecture design
+See `research/V09_EVIDENCE_ARCHITECTURE.md`: evidence, partial mechanisms, revocable decision certificates, reusable experiment programs and verified culture. DRD, ABCI, ATMS, Adapton, incremental proof repair, cross-task active learning and unknown-structure causal learning are direct prior art. Explicit silent-change detection bound and all-in cost gate. No novelty or 100x claim.
