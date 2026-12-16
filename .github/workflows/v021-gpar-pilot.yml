@@ -1,4 +1,4 @@
-name: v021 GPAR stack corruption diagnostic
+name: v021 GPAR corrected native pilot
 on:
   push:
     branches: [v021-gpar-pilot]
@@ -6,9 +6,9 @@ on:
 permissions:
   contents: read
 jobs:
-  diagnostic:
+  pilot:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
         with:
@@ -16,38 +16,41 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.10'
-      - run: |
+      - name: Fetch pinned original GPAR
+        run: |
           git clone --quiet https://github.com/you68681/GPAR.git gpar
           git -C gpar checkout --quiet e04b5de77d4121abdf293884a1e758c154f1fd31
-          python -m pip install -r gpar/ARC-PDDL/requirements.txt psutil==6.1.1
-      - name: Prepare known task without gold
-        run: |
-          python - <<'PY'
-          import sys,json
-          from pathlib import Path
-          sys.path.insert(0,'experiments')
-          import fuckit_v021_gpar as r
-          root=Path('gpar').resolve(); work=Path('diag').resolve()
-          task=json.loads((root/'ARC-PDDL/ARC-master/data/training/3c9b0459.json').read_text())
-          p,result=r.setup_one(root,work,'3c9b0459',task)
-          print(p,result); assert result['rc']==0
-          PY
-      - name: ASAN and UBSAN original C++
+          git -C gpar rev-parse HEAD
+      - name: Install original dependencies
+        run: python -m pip install -r gpar/ARC-PDDL/requirements.txt psutil==6.1.1
+      - name: Fix upstream undefined return behavior
+        run: python experiments/fuckit_v021_gpar_ubfix.py gpar
+      - name: Compile C++ corrected
         run: |
           cd gpar/ARC-Planner
           mkdir -p experiments
-          (time g++ -std=c++17 -O1 -g1 -fno-omit-frame-pointer -fsanitize=address,undefined src/main.cpp -o diagnostic.bin) > build.log 2>&1 &
+          (time bash scripts/compile_main.sh) > compile-main.log 2>&1 &
           p=$!
-          while kill -0 "$p" 2>/dev/null; do echo "sanitizer compile elapsed=$SECONDS"; sleep 5; done
-          wait "$p" || { tail -100 build.log; exit 1; }
-          set +e
-          ASAN_OPTIONS=detect_leaks=0:abort_on_error=1 UBSAN_OPTIONS=print_stacktrace=1:halt_on_error=1 timeout 20s ./diagnostic.bin PGP 3 1 no1:node ../../diag/blind/3c9b0459/pddl/3c9b0459/none_training/ ../../diag/blind/3c9b0459/pddl/3c9b0459/none_testing/ hp hln > ../../v021_diag.txt 2>&1
-          rc=$?
-          echo "DIAGNOSTIC_RC=$rc"
-          cat ../../v021_diag.txt
+          (time bash scripts/compile_validator.sh) > compile-validator.log 2>&1 &
+          q=$!
+          while kill -0 "$p" 2>/dev/null || kill -0 "$q" 2>/dev/null; do echo "compile elapsed=$SECONDS"; sleep 5; done
+          wait "$p"; wait "$q"
+          tail -30 compile-main.log; tail -30 compile-validator.log
+      - name: Run baseline and gated transfer
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+          OMP_NUM_THREADS: '1'
+          NUMBA_NUM_THREADS: '1'
+        run: python experiments/fuckit_v021_gpar.py --root gpar --work v021work --out v021_report.json --workers 4
+      - if: always()
+        run: |
+          if [ -f v021_report.json ]; then
+            python -c "import json; d=json.load(open('v021_report.json')); print('V021_SUMMARY_JSON '+json.dumps(dict(ids=d['ids'],baseline_count=d['baseline_count'],counts=d.get('counts'),wall=d['wall'],total_s=d['total_s'],transfer_skipped=d.get('transfer_skipped'),teacher={k:v for k,v in d['teacher'].items() if k not in ('records','concrete')},setup={k:{'rc':v.get('rc'),'tail':v.get('output','')[-400:],'seconds':v.get('seconds')} for k,v in d['setup'].items()},base={k:{'program':v.get('program'),'seconds':v.get('seconds'),'attempts':len(v.get('attempts',[])),'error':v.get('error')} for k,v in d['baseline'].items()},scores={k:v.get('scores') for k,v in d['baseline_scores'].items()},transfer={k:{a:{'program':v[a].get('program'),'attempts':v[a].get('attempts'),'seconds':v[a].get('seconds')} for a in ('concrete','macro')} for k,v in d.get('transfer',{}).items() if 'concrete' in v},transfer_scores={k:v.get('scores') for k,v in d.get('transfer_scores',{}).items()}),separators=(',',':')))"
+          fi
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: v021-diagnostic
-          path: v021_diag.txt
+          name: v021-report
+          path: v021_report.json
           if-no-files-found: ignore
+          retention-days: 7
