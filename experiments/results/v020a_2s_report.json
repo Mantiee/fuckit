@@ -1,0 +1,818 @@
+{
+  "summary": {
+    "n": 12,
+    "baseline": 1,
+    "concrete": 1,
+    "macro": 1,
+    "macro_gains": [],
+    "macro_losses": [],
+    "baseline_wall_s": 7.967847863000003,
+    "concrete_allin_wall_s": 19.034693599000008,
+    "macro_allin_wall_s": 19.00741844000001
+  },
+  "library": {
+    "concrete": [
+      [
+        "nbccg",
+        [
+          {
+            "filters": [
+              "filter_by_color"
+            ],
+            "filter_params": [
+              {
+                "color": 0,
+                "exclude": true
+              }
+            ],
+            "transformation": [
+              "move_node"
+            ],
+            "transformation_params": [
+              {
+                "direction": "DOWN"
+              }
+            ]
+          },
+          {
+            "filters": [
+              "filter_by_color"
+            ],
+            "filter_params": [
+              {
+                "color": 0,
+                "exclude": true
+              }
+            ],
+            "transformation": [
+              "update_color"
+            ],
+            "transformation_params": [
+              {
+                "color": 2
+              }
+            ]
+          }
+        ]
+      ],
+      [
+        "nbccg",
+        [
+          {
+            "filters": [
+              "filter_by_color"
+            ],
+            "filter_params": [
+              {
+                "color": 0,
+                "exclude": true
+              }
+            ],
+            "transformation": [
+              "move_node"
+            ],
+            "transformation_params": [
+              {
+                "direction": "DOWN"
+              }
+            ]
+          }
+        ]
+      ],
+      [
+        "nbccg",
+        [
+          {
+            "filters": [
+              "filter_by_color"
+            ],
+            "filter_params": [
+              {
+                "color": 0,
+                "exclude": true
+              }
+            ],
+            "transformation": [
+              "update_color"
+            ],
+            "transformation_params": [
+              {
+                "color": 2
+              }
+            ]
+          }
+        ]
+      ]
+    ],
+    "generalized": [],
+    "templates": [],
+    "seconds": 0.00009807800000771749
+  },
+  "dev": [
+    {
+      "id": "72322fa7.json",
+      "category": "augmentation",
+      "sha": "26c9be96e25fb288b01f131e14dcb07e92c023de",
+      "seconds": 2.0263056399999755,
+      "attempts": 0,
+      "kind": "none",
+      "nodes": 9,
+      "expanded": 2,
+      "train_exact": false,
+      "wall_s": 3.1214033299999926,
+      "solved": false
+    },
+    {
+      "id": "d9f24cd1.json",
+      "category": "augmentation",
+      "sha": "bef6fcafae8ee0cf2270f5fdad34783fae2b5ca2",
+      "seconds": 2.0039905349999856,
+      "attempts": 0,
+      "kind": "none",
+      "nodes": 1446,
+      "expanded": 2,
+      "train_exact": false,
+      "wall_s": 3.2158424120000006,
+      "solved": false
+    },
+    {
+      "id": "890034e9.json",
+      "category": "augmentation",
+      "sha": "946a47fe3bf413e10c314a3380e5ccdeb76be40b",
+      "seconds": 2.515757051999998,
+      "attempts": 0,
+      "kind": "none",
+      "nodes": 8,
+      "expanded": 2,
+      "train_exact": false,
+      "wall_s": 3.987796363000001,
+      "solved": false
+    },
+    {
+      "id": "3bdb4ada.json",
+      "category": "augmentation",
+      "sha": "d03b69b6f666eeee51cd411ffef84361b416443f",
+      "seconds": 2.0072107909999772,
+      "attempts": 0,
+      "kind": "none",
+      "nodes": 537,
+      "expanded": 2,
+      "train_exact": false,
+      "wall_s": 3.3552874890000055,
+      "solved": false
+    },
+    {
+      "id": "5521c0d9.json",
+      "category": "movement",
+      "sha": "1aae991e02889ed899a9eab67eec7da87ed3efaa",
+      "seconds": 2.009747046000001,
+      "attempts": 0,
+      "kind": "none",
+      "nodes": 410,
+      "expanded": 2,
+      "train_exact": false,
+      "wall_s": 2.582890777999978,
+      "solved": false
+    },
+    {
+      "id": "a79310a0.json",
+      "category": "movement",
+      "sha": "d7ca1c5fd92d032c751e11ab1410a18274cde032",
+      "seconds": 0.21441851200000883,
+      "attempts": 0,
+      "kind": "arga",
+      "nodes": 377,
+      "expanded": 5,
+      "abstraction": "nbccg",
+      "calls": [
+        {
+          "filters": [
+            "filter_by_color"
+          ],
+          "filter_params": [
+            {
+              "color": 0,
+              "exclude": true
+            }
+          ],
+          "transformation": [
+            "move_node"
+          ],
+          "transformation_params": [
+            {
+              "direction": "DOWN"
+            }
+          ]
+        },
+        {
+          "filters": [
+            "filter_by_color"
+          ],
+          "filter_params": [
+            {
+              "color": 0,
+              "exclude": true
+            }
+          ],
+          "transformation": [
+            "update_color"
+          ],
+          "transformation_params": [
+            {
+              "color": 2
+            }
+          ]
+        }
+      ],
+      "train_exact": true,
+      "wall_s": 0.796954224000018,
+      "solved": true
+    },
+    {
+      "id": "1e0a9b12.json",
+      "category": "movement",
+      "sha": "fa89e4f588e1e4307eb2d615881a5495abd4e0f6",
+      "seconds": 2.021964777999983,
+      "attempts": 0,
+      "kind": "none",
+      "nodes": 9,
+      "expanded": 2,
+      "train_exact": false,
+      "wall_s": 2.597715416999989,
+      "solved": false
+    },
+    {
+      "id": "f8a8fe49.json",
+      "category": "movement",
+      "sha": "69887496a772e98507bc3542cec6bbfa1a203548",
+      "seconds": 2.0165055749999965,
+      "attempts": 0,
+      "kind": "none",
+      "nodes": 40,
+      "expanded": 2,
+      "train_exact": false,
+      "wall_s": 2.617627540000001,
+      "solved": false
+    },
+    {
+      "id": "ba26e723.json",
+      "category": "recolor",
+      "sha": "4cad9cd34af21cafb2bcb1116b932ba02b116e78",
+      "seconds": 2.0119808569999975,
+      "attempts": 0,
+      "kind": "none",
+      "nodes": 507,
+      "expanded": 4,
+      "train_exact": false,
+      "wall_s": 2.602981053999997,
+      "solved": false
+    },
+    {
+      "id": "50846271.json",
+      "category": "recolor",
+      "sha": "e8f41fe7093d17e849ce54cf86522feb9192a6ee",
+      "seconds": 2.1554624929999875,
+      "attempts": 0,
+      "kind": "none",
+      "nodes": 9,
+      "expanded": 2,
+      "train_exact": false,
+      "wall_s": 2.7384208830000034,
+      "solved": false
+    },
+    {
+      "id": "e76a88a6.json",
+      "category": "recolor",
+      "sha": "2f84c1c409ba8e32a87ac2c9492b8c549843e708",
+      "seconds": 2.0042656920000184,
+      "attempts": 0,
+      "kind": "none",
+      "nodes": 1269,
+      "expanded": 2,
+      "train_exact": false,
+      "wall_s": 2.551646971999986,
+      "solved": false
+    },
+    {
+      "id": "b2862040.json",
+      "category": "recolor",
+      "sha": "c9f1cddd964002ac1e59c10fee714e13ca5381d0",
+      "seconds": 2.03025513099999,
+      "attempts": 0,
+      "kind": "none",
+      "nodes": 9,
+      "expanded": 2,
+      "train_exact": false,
+      "wall_s": 2.422371216000016,
+      "solved": false
+    }
+  ],
+  "base": [
+    {
+      "id": "6aa20dc0.json",
+      "category": "augmentation",
+      "sha": "8cf0935d1ad61495b709497f7a395b132030f14d",
+      "seconds": 2.0847795570000187,
+      "attempts": 0,
+      "kind": "none",
+      "nodes": 9,
+      "expanded": 2,
+      "train_exact": false,
+      "wall_s": 2.740323750999977,
+      "solved": false
+    },
+    {
+      "id": "39e1d7f9.json",
+      "category": "augmentation",
+      "sha": "16e43938a39923c5975ca50d2b4ab9387eb8e339",
+      "seconds": 2.1005707429999916,
+      "attempts": 0,
+      "kind": "none",
+      "nodes": 9,
+      "expanded": 2,
+      "train_exact": false,
+      "wall_s": 2.7420128669999997,
+      "solved": false
+    },
+    {
+      "id": "8d510a79.json",
+      "category": "augmentation",
+      "sha": "7f51869c00cc61c51d2d1057655da85870a62c6e",
+      "seconds": 2.008660225,
+      "attempts": 0,
+      "kind": "none",
+      "nodes": 293,
+      "expanded": 2,
+      "train_exact": false,
+      "wall_s": 2.6095395080000117,
+      "solved": false
+    },
+    {
+      "id": "6c434453.json",
+      "category": "augmentation",
+      "sha": "e251bb10917027a65a2d1562b454e96f0072d560",
+      "seconds": 2.0066409460000045,
+      "attempts": 0,
+      "kind": "none",
+      "nodes": 834,
+      "expanded": 2,
+      "train_exact": false,
+      "wall_s": 2.612483611999977,
+      "solved": false
+    },
+    {
+      "id": "a1570a43.json",
+      "category": "movement",
+      "sha": "69b7911c12702cb8f58c31ead8df30f47834f3a0",
+      "seconds": 2.0061314799999934,
+      "attempts": 0,
+      "kind": "none",
+      "nodes": 919,
+      "expanded": 2,
+      "train_exact": false,
+      "wall_s": 2.6149436329999958,
+      "solved": false
+    },
+    {
+      "id": "3c9b0459.json",
+      "category": "movement",
+      "sha": "bc5aef84b55ae79464c77627e426d5faac414a65",
+      "seconds": 0.007505381000015632,
+      "attempts": 0,
+      "kind": "arga",
+      "nodes": 8,
+      "expanded": 1,
+      "abstraction": "na",
+      "calls": [
+        {
+          "filters": [
+            "filter_by_color"
+          ],
+          "filter_params": [
+            {
+              "color": 0,
+              "exclude": true
+            }
+          ],
+          "transformation": [
+            "rotate_node"
+          ],
+          "transformation_params": [
+            {
+              "rotation_dir": "CW2"
+            }
+          ]
+        }
+      ],
+      "train_exact": true,
+      "wall_s": 0.6037248090000276,
+      "solved": true
+    },
+    {
+      "id": "dc433765.json",
+      "category": "movement",
+      "sha": "cbe0cb0bca53754ff3e4c6f2472dfc923e382bc3",
+      "seconds": 2.0065486969999995,
+      "attempts": 0,
+      "kind": "none",
+      "nodes": 769,
+      "expanded": 9,
+      "train_exact": false,
+      "wall_s": 2.59893866500002,
+      "solved": false
+    },
+    {
+      "id": "4093f84a.json",
+      "category": "movement",
+      "sha": "9298ba45dc8c0c440c67ac9fb11798c2096ba9d1",
+      "seconds": 2.0483594789999984,
+      "attempts": 0,
+      "kind": "none",
+      "nodes": 9,
+      "expanded": 2,
+      "train_exact": false,
+      "wall_s": 2.6602694540000016,
+      "solved": false
+    },
+    {
+      "id": "25d8a9c8.json",
+      "category": "recolor",
+      "sha": "07eefd1462ae1bf2ac55a932f5b532fb08ac68c4",
+      "seconds": 2.0279552730000034,
+      "attempts": 0,
+      "kind": "none",
+      "nodes": 9,
+      "expanded": 2,
+      "train_exact": false,
+      "wall_s": 2.6089135409999926,
+      "solved": false
+    },
+    {
+      "id": "e509e548.json",
+      "category": "recolor",
+      "sha": "ad07d13e9688413f5e1ac9f55da251d6053caad5",
+      "seconds": 2.0097335989999863,
+      "attempts": 0,
+      "kind": "none",
+      "nodes": 397,
+      "expanded": 2,
+      "train_exact": false,
+      "wall_s": 2.570956876000025,
+      "solved": false
+    },
+    {
+      "id": "0d3d703e.json",
+      "category": "recolor",
+      "sha": "1b029ff7cb9fd84a5bf5b0521ff9052a889962a3",
+      "seconds": 2.007223670000002,
+      "attempts": 0,
+      "kind": "none",
+      "nodes": 943,
+      "expanded": 2,
+      "train_exact": false,
+      "wall_s": 2.559786142000007,
+      "solved": false
+    },
+    {
+      "id": "7447852a.json",
+      "category": "recolor",
+      "sha": "2cc48b4ad2bd22470f648b5238bb07d131b25fc4",
+      "seconds": 2.005081933000014,
+      "attempts": 0,
+      "kind": "none",
+      "nodes": 520,
+      "expanded": 2,
+      "train_exact": false,
+      "wall_s": 2.563440005999979,
+      "solved": false
+    }
+  ],
+  "concrete": [
+    {
+      "id": "6aa20dc0.json",
+      "category": "augmentation",
+      "sha": "8cf0935d1ad61495b709497f7a395b132030f14d",
+      "seconds": 0.10464204600000926,
+      "attempts": 3,
+      "kind": "none",
+      "nodes": 0,
+      "expanded": 0,
+      "train_exact": false,
+      "wall_s": 0.7460679849999963,
+      "solved": false
+    },
+    {
+      "id": "39e1d7f9.json",
+      "category": "augmentation",
+      "sha": "16e43938a39923c5975ca50d2b4ab9387eb8e339",
+      "seconds": 0.16774265700001934,
+      "attempts": 3,
+      "kind": "none",
+      "nodes": 0,
+      "expanded": 0,
+      "train_exact": false,
+      "wall_s": 0.8055214239999771,
+      "solved": false
+    },
+    {
+      "id": "8d510a79.json",
+      "category": "augmentation",
+      "sha": "7f51869c00cc61c51d2d1057655da85870a62c6e",
+      "seconds": 0.012623543999978892,
+      "attempts": 3,
+      "kind": "none",
+      "nodes": 0,
+      "expanded": 0,
+      "train_exact": false,
+      "wall_s": 0.6450325920000068,
+      "solved": false
+    },
+    {
+      "id": "6c434453.json",
+      "category": "augmentation",
+      "sha": "e251bb10917027a65a2d1562b454e96f0072d560",
+      "seconds": 0.01091262900001766,
+      "attempts": 3,
+      "kind": "none",
+      "nodes": 0,
+      "expanded": 0,
+      "train_exact": false,
+      "wall_s": 0.6438449489999982,
+      "solved": false
+    },
+    {
+      "id": "a1570a43.json",
+      "category": "movement",
+      "sha": "69b7911c12702cb8f58c31ead8df30f47834f3a0",
+      "seconds": 0.014660308000003397,
+      "attempts": 3,
+      "kind": "none",
+      "nodes": 0,
+      "expanded": 0,
+      "train_exact": false,
+      "wall_s": 0.619879262000012,
+      "solved": false
+    },
+    {
+      "id": "3c9b0459.json",
+      "category": "movement",
+      "sha": "bc5aef84b55ae79464c77627e426d5faac414a65",
+      "seconds": 0.009597048999978597,
+      "attempts": 3,
+      "kind": "none",
+      "nodes": 0,
+      "expanded": 0,
+      "train_exact": false,
+      "wall_s": 0.6083515509999984,
+      "solved": false
+    },
+    {
+      "id": "dc433765.json",
+      "category": "movement",
+      "sha": "cbe0cb0bca53754ff3e4c6f2472dfc923e382bc3",
+      "seconds": 0.015030684999999266,
+      "attempts": 3,
+      "kind": "none",
+      "nodes": 0,
+      "expanded": 0,
+      "train_exact": false,
+      "wall_s": 0.6054788689999953,
+      "solved": false
+    },
+    {
+      "id": "4093f84a.json",
+      "category": "movement",
+      "sha": "9298ba45dc8c0c440c67ac9fb11798c2096ba9d1",
+      "seconds": 0.034837186000004294,
+      "attempts": 3,
+      "kind": "none",
+      "nodes": 0,
+      "expanded": 0,
+      "train_exact": false,
+      "wall_s": 0.6302785830000062,
+      "solved": false
+    },
+    {
+      "id": "25d8a9c8.json",
+      "category": "recolor",
+      "sha": "07eefd1462ae1bf2ac55a932f5b532fb08ac68c4",
+      "seconds": 0.008198985999996466,
+      "attempts": 3,
+      "kind": "none",
+      "nodes": 0,
+      "expanded": 0,
+      "train_exact": false,
+      "wall_s": 0.6024675680000087,
+      "solved": false
+    },
+    {
+      "id": "e509e548.json",
+      "category": "recolor",
+      "sha": "ad07d13e9688413f5e1ac9f55da251d6053caad5",
+      "seconds": 0.023585136000008333,
+      "attempts": 3,
+      "kind": "none",
+      "nodes": 0,
+      "expanded": 0,
+      "train_exact": false,
+      "wall_s": 0.6192045459999918,
+      "solved": false
+    },
+    {
+      "id": "0d3d703e.json",
+      "category": "recolor",
+      "sha": "1b029ff7cb9fd84a5bf5b0521ff9052a889962a3",
+      "seconds": 0.00817589199999702,
+      "attempts": 3,
+      "kind": "none",
+      "nodes": 0,
+      "expanded": 0,
+      "train_exact": false,
+      "wall_s": 0.5753292850000093,
+      "solved": false
+    },
+    {
+      "id": "7447852a.json",
+      "category": "recolor",
+      "sha": "2cc48b4ad2bd22470f648b5238bb07d131b25fc4",
+      "seconds": 0.011839903999998569,
+      "attempts": 3,
+      "kind": "none",
+      "nodes": 0,
+      "expanded": 0,
+      "train_exact": false,
+      "wall_s": 0.5532093639999971,
+      "solved": false
+    }
+  ],
+  "macro": [
+    {
+      "id": "6aa20dc0.json",
+      "category": "augmentation",
+      "sha": "8cf0935d1ad61495b709497f7a395b132030f14d",
+      "seconds": 0.10379613300000301,
+      "attempts": 3,
+      "kind": "none",
+      "nodes": 0,
+      "expanded": 0,
+      "train_exact": false,
+      "wall_s": 0.7052676170000041,
+      "solved": false
+    },
+    {
+      "id": "39e1d7f9.json",
+      "category": "augmentation",
+      "sha": "16e43938a39923c5975ca50d2b4ab9387eb8e339",
+      "seconds": 0.16853037299998164,
+      "attempts": 3,
+      "kind": "none",
+      "nodes": 0,
+      "expanded": 0,
+      "train_exact": false,
+      "wall_s": 0.7954040870000085,
+      "solved": false
+    },
+    {
+      "id": "8d510a79.json",
+      "category": "augmentation",
+      "sha": "7f51869c00cc61c51d2d1057655da85870a62c6e",
+      "seconds": 0.012204112000006262,
+      "attempts": 3,
+      "kind": "none",
+      "nodes": 0,
+      "expanded": 0,
+      "train_exact": false,
+      "wall_s": 0.621283238000018,
+      "solved": false
+    },
+    {
+      "id": "6c434453.json",
+      "category": "augmentation",
+      "sha": "e251bb10917027a65a2d1562b454e96f0072d560",
+      "seconds": 0.011238289000004897,
+      "attempts": 3,
+      "kind": "none",
+      "nodes": 0,
+      "expanded": 0,
+      "train_exact": false,
+      "wall_s": 0.6215160879999928,
+      "solved": false
+    },
+    {
+      "id": "a1570a43.json",
+      "category": "movement",
+      "sha": "69b7911c12702cb8f58c31ead8df30f47834f3a0",
+      "seconds": 0.017232778999982656,
+      "attempts": 3,
+      "kind": "none",
+      "nodes": 0,
+      "expanded": 0,
+      "train_exact": false,
+      "wall_s": 0.6183544709999751,
+      "solved": false
+    },
+    {
+      "id": "3c9b0459.json",
+      "category": "movement",
+      "sha": "bc5aef84b55ae79464c77627e426d5faac414a65",
+      "seconds": 0.00901885999999763,
+      "attempts": 3,
+      "kind": "none",
+      "nodes": 0,
+      "expanded": 0,
+      "train_exact": false,
+      "wall_s": 0.6039417460000038,
+      "solved": false
+    },
+    {
+      "id": "dc433765.json",
+      "category": "movement",
+      "sha": "cbe0cb0bca53754ff3e4c6f2472dfc923e382bc3",
+      "seconds": 0.015061901999985139,
+      "attempts": 3,
+      "kind": "none",
+      "nodes": 0,
+      "expanded": 0,
+      "train_exact": false,
+      "wall_s": 0.6031391180000014,
+      "solved": false
+    },
+    {
+      "id": "4093f84a.json",
+      "category": "movement",
+      "sha": "9298ba45dc8c0c440c67ac9fb11798c2096ba9d1",
+      "seconds": 0.02692538200000172,
+      "attempts": 3,
+      "kind": "none",
+      "nodes": 0,
+      "expanded": 0,
+      "train_exact": false,
+      "wall_s": 0.6168484650000039,
+      "solved": false
+    },
+    {
+      "id": "25d8a9c8.json",
+      "category": "recolor",
+      "sha": "07eefd1462ae1bf2ac55a932f5b532fb08ac68c4",
+      "seconds": 0.00808939200001646,
+      "attempts": 3,
+      "kind": "none",
+      "nodes": 0,
+      "expanded": 0,
+      "train_exact": false,
+      "wall_s": 0.5978267849999952,
+      "solved": false
+    },
+    {
+      "id": "e509e548.json",
+      "category": "recolor",
+      "sha": "ad07d13e9688413f5e1ac9f55da251d6053caad5",
+      "seconds": 0.024711070999984486,
+      "attempts": 3,
+      "kind": "none",
+      "nodes": 0,
+      "expanded": 0,
+      "train_exact": false,
+      "wall_s": 0.6156493710000177,
+      "solved": false
+    },
+    {
+      "id": "0d3d703e.json",
+      "category": "recolor",
+      "sha": "1b029ff7cb9fd84a5bf5b0521ff9052a889962a3",
+      "seconds": 0.007642820000000938,
+      "attempts": 3,
+      "kind": "none",
+      "nodes": 0,
+      "expanded": 0,
+      "train_exact": false,
+      "wall_s": 0.5825515870000118,
+      "solved": false
+    },
+    {
+      "id": "7447852a.json",
+      "category": "recolor",
+      "sha": "2cc48b4ad2bd22470f648b5238bb07d131b25fc4",
+      "seconds": 0.011579332999986036,
+      "attempts": 3,
+      "kind": "none",
+      "nodes": 0,
+      "expanded": 0,
+      "train_exact": false,
+      "wall_s": 0.5499000039999942,
+      "solved": false
+    }
+  ],
+  "setup_s": 6.890979420000008,
+  "wall_s": 27.896447357,
+  "upstream": "https://raw.githubusercontent.com/khalil-research/ARGA-AAAI23/9787bf0b8d8cf8de377345ac774a93b18a144d30/",
+  "budget": 2,
+  "workers": 4,
+  "provenance": {
+    "run": 49931965812,
+    "job": 153897623991,
+    "workflow_commit": "31e2ca83f44a468ca03181e136957f2fd77768b6",
+    "scope": "summary from actual GitHub job log; full predictions in CI artifact",
+    "prior_failed_run": 49931688359
+  }
+}
