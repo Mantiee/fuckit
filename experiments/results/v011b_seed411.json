@@ -1,0 +1,5020 @@
+{
+  "seed": 411,
+  "rows": [
+    {
+      "task": "sum-plus",
+      "seed": 411,
+      "arm": "eager",
+      "status": "accepted",
+      "fit_ms": 228,
+      "guard_ms": 2,
+      "guard_checks": 256,
+      "guard_errors": 0,
+      "fit_calls": 4074,
+      "fit_items": 51809,
+      "guard_calls": 235,
+      "guard_items": 9469,
+      "counters": {
+        "calls": 5749,
+        "items": 68261,
+        "requested_calls": 9274,
+        "requested_items": 101514,
+        "generated": 9471,
+        "rounds": 1,
+        "total_rounds": 1
+      },
+      "initial_features": [
+        "Q(x)",
+        "length(x)",
+        "Q(-x)",
+        "Q(x+1)",
+        "Q(x+2)",
+        "Q(x+2)-2Q(x+1)+Q(x)",
+        "Q(-S++x)",
+        "Q(-S,-S++x)",
+        "Q(-S++-x)",
+        "Q(-S,-S++-x)"
+      ],
+      "rules": [
+        {
+          "j": 0,
+          "feature": "Q(x)",
+          "merge": "(l[0]+r[0])",
+          "update": "(s[0]+a*s[1])"
+        },
+        {
+          "j": 1,
+          "feature": "length(x)",
+          "merge": "(l[1]+r[1])",
+          "update": "s[1]"
+        }
+      ],
+      "history": [
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)",
+            "Q(S++x)-Q(S)",
+            "Q(x++S)-Q(S)",
+            "Q(S++x++S)-Q(S,S)",
+            "Q(-S++x)",
+            "Q(-S,-S++x)",
+            "Q(S++-x)-Q(S)",
+            "Q(-x++S)-Q(S)",
+            "Q(S++-x++S)-Q(S,S)",
+            "Q(-S++-x)",
+            "Q(-S,-S++-x)"
+          ],
+          "status": "accepted"
+        }
+      ],
+      "catalog_size": 17,
+      "selected": [
+        "Q(x)",
+        "length(x)",
+        "Q(-x)",
+        "Q(x+1)",
+        "Q(x+2)",
+        "Q(x+1)-Q(x)",
+        "Q(x+2)-2Q(x+1)+Q(x)",
+        "Q(S++x)-Q(S)",
+        "Q(x++S)-Q(S)",
+        "Q(S++x++S)-Q(S,S)",
+        "Q(-S++x)",
+        "Q(-S,-S++x)",
+        "Q(S++-x)-Q(S)",
+        "Q(-x++S)-Q(S)",
+        "Q(S++-x++S)-Q(S,S)",
+        "Q(-S++-x)",
+        "Q(-S,-S++-x)"
+      ],
+      "exhaustive": {
+        "checks": 4368,
+        "errors": 0,
+        "first": null,
+        "lists": 39,
+        "tags": 17,
+        "ms": 8,
+        "calls": 1440,
+        "items": 6983
+      },
+      "eval": {
+        "queries": 192,
+        "correct": 192,
+        "updates": 192,
+        "leaf_calls": 0,
+        "leaf_items": 0,
+        "ms": 9
+      },
+      "job_ms": 247
+    },
+    {
+      "task": "sum-plus",
+      "seed": 411,
+      "arm": "fixed",
+      "status": "accepted",
+      "fit_ms": 15,
+      "guard_ms": 1,
+      "guard_checks": 256,
+      "guard_errors": 0,
+      "fit_calls": 316,
+      "fit_items": 3611,
+      "guard_calls": 237,
+      "guard_items": 9485,
+      "counters": {
+        "calls": 2018,
+        "items": 20141,
+        "requested_calls": 2356,
+        "requested_items": 21466,
+        "generated": 711,
+        "rounds": 1,
+        "total_rounds": 1
+      },
+      "initial_features": [
+        "Q(x)",
+        "length(x)"
+      ],
+      "rules": [
+        {
+          "j": 0,
+          "feature": "Q(x)",
+          "merge": "(l[0]+r[0])",
+          "update": "(s[0]+a*s[1])"
+        },
+        {
+          "j": 1,
+          "feature": "length(x)",
+          "merge": "(l[1]+r[1])",
+          "update": "s[1]"
+        }
+      ],
+      "history": [
+        {
+          "features": [
+            "Q(x)",
+            "length(x)"
+          ],
+          "status": "accepted"
+        }
+      ],
+      "catalog_size": 17,
+      "selected": [
+        "Q(x)",
+        "length(x)"
+      ],
+      "exhaustive": {
+        "checks": 4368,
+        "errors": 0,
+        "first": null,
+        "lists": 39,
+        "tags": 17,
+        "ms": 7,
+        "calls": 1465,
+        "items": 7045
+      },
+      "eval": {
+        "queries": 192,
+        "correct": 192,
+        "updates": 192,
+        "leaf_calls": 0,
+        "leaf_items": 0,
+        "ms": 7
+      },
+      "job_ms": 30
+    },
+    {
+      "task": "sum-plus",
+      "seed": 411,
+      "arm": "failure",
+      "status": "accepted",
+      "fit_ms": 15,
+      "guard_ms": 1,
+      "guard_checks": 256,
+      "guard_errors": 0,
+      "fit_calls": 316,
+      "fit_items": 3611,
+      "guard_calls": 237,
+      "guard_items": 9485,
+      "counters": {
+        "calls": 2018,
+        "items": 20141,
+        "requested_calls": 2356,
+        "requested_items": 21466,
+        "generated": 711,
+        "rounds": 1,
+        "total_rounds": 1
+      },
+      "initial_features": [
+        "Q(x)",
+        "length(x)"
+      ],
+      "rules": [
+        {
+          "j": 0,
+          "feature": "Q(x)",
+          "merge": "(l[0]+r[0])",
+          "update": "(s[0]+a*s[1])"
+        },
+        {
+          "j": 1,
+          "feature": "length(x)",
+          "merge": "(l[1]+r[1])",
+          "update": "s[1]"
+        }
+      ],
+      "history": [
+        {
+          "features": [
+            "Q(x)",
+            "length(x)"
+          ],
+          "status": "accepted"
+        }
+      ],
+      "catalog_size": 17,
+      "selected": [
+        "Q(x)",
+        "length(x)"
+      ],
+      "exhaustive": {
+        "checks": 4368,
+        "errors": 0,
+        "first": null,
+        "lists": 39,
+        "tags": 17,
+        "ms": 6,
+        "calls": 1465,
+        "items": 7045
+      },
+      "eval": {
+        "queries": 192,
+        "correct": 192,
+        "updates": 192,
+        "leaf_calls": 0,
+        "leaf_items": 0,
+        "ms": 8
+      },
+      "job_ms": 30
+    },
+    {
+      "task": "sum-cover",
+      "seed": 411,
+      "arm": "fixed",
+      "status": "accepted",
+      "fit_ms": 16,
+      "guard_ms": 1,
+      "guard_checks": 256,
+      "guard_errors": 0,
+      "fit_calls": 302,
+      "fit_items": 3518,
+      "guard_calls": 225,
+      "guard_items": 10793,
+      "counters": {
+        "calls": 1634,
+        "items": 20330,
+        "requested_calls": 1998,
+        "requested_items": 22047,
+        "generated": 711,
+        "rounds": 1,
+        "total_rounds": 1
+      },
+      "initial_features": [
+        "Q(x)",
+        "length(x)"
+      ],
+      "rules": [
+        {
+          "j": 0,
+          "feature": "Q(x)",
+          "merge": "(l[0]+r[0])",
+          "update": "a*s[1]"
+        },
+        {
+          "j": 1,
+          "feature": "length(x)",
+          "merge": "(l[1]+r[1])",
+          "update": "s[1]"
+        }
+      ],
+      "history": [
+        {
+          "features": [
+            "Q(x)",
+            "length(x)"
+          ],
+          "status": "accepted"
+        }
+      ],
+      "catalog_size": 17,
+      "selected": [
+        "Q(x)",
+        "length(x)"
+      ],
+      "exhaustive": {
+        "checks": 4368,
+        "errors": 0,
+        "first": null,
+        "lists": 39,
+        "tags": 17,
+        "ms": 5,
+        "calls": 1107,
+        "items": 6019
+      },
+      "eval": {
+        "queries": 192,
+        "correct": 192,
+        "updates": 192,
+        "leaf_calls": 0,
+        "leaf_items": 0,
+        "ms": 7
+      },
+      "job_ms": 29
+    },
+    {
+      "task": "sum-cover",
+      "seed": 411,
+      "arm": "failure",
+      "status": "accepted",
+      "fit_ms": 15,
+      "guard_ms": 1,
+      "guard_checks": 256,
+      "guard_errors": 0,
+      "fit_calls": 302,
+      "fit_items": 3518,
+      "guard_calls": 225,
+      "guard_items": 10793,
+      "counters": {
+        "calls": 1634,
+        "items": 20330,
+        "requested_calls": 1998,
+        "requested_items": 22047,
+        "generated": 711,
+        "rounds": 1,
+        "total_rounds": 1
+      },
+      "initial_features": [
+        "Q(x)",
+        "length(x)"
+      ],
+      "rules": [
+        {
+          "j": 0,
+          "feature": "Q(x)",
+          "merge": "(l[0]+r[0])",
+          "update": "a*s[1]"
+        },
+        {
+          "j": 1,
+          "feature": "length(x)",
+          "merge": "(l[1]+r[1])",
+          "update": "s[1]"
+        }
+      ],
+      "history": [
+        {
+          "features": [
+            "Q(x)",
+            "length(x)"
+          ],
+          "status": "accepted"
+        }
+      ],
+      "catalog_size": 17,
+      "selected": [
+        "Q(x)",
+        "length(x)"
+      ],
+      "exhaustive": {
+        "checks": 4368,
+        "errors": 0,
+        "first": null,
+        "lists": 39,
+        "tags": 17,
+        "ms": 5,
+        "calls": 1107,
+        "items": 6019
+      },
+      "eval": {
+        "queries": 192,
+        "correct": 192,
+        "updates": 192,
+        "leaf_calls": 0,
+        "leaf_items": 0,
+        "ms": 7
+      },
+      "job_ms": 28
+    },
+    {
+      "task": "sum-cover",
+      "seed": 411,
+      "arm": "eager",
+      "status": "accepted",
+      "fit_ms": 200,
+      "guard_ms": 1,
+      "guard_checks": 256,
+      "guard_errors": 0,
+      "fit_calls": 3682,
+      "fit_items": 48094,
+      "guard_calls": 218,
+      "guard_items": 10720,
+      "counters": {
+        "calls": 4995,
+        "items": 64810,
+        "requested_calls": 8916,
+        "requested_items": 104255,
+        "generated": 9471,
+        "rounds": 1,
+        "total_rounds": 1
+      },
+      "initial_features": [
+        "Q(x)",
+        "length(x)",
+        "Q(-x)",
+        "Q(x+1)",
+        "Q(x+2)",
+        "Q(x+2)-2Q(x+1)+Q(x)",
+        "Q(-S++x)",
+        "Q(-S,-S++x)",
+        "Q(-S++-x)",
+        "Q(-S,-S++-x)"
+      ],
+      "rules": [
+        {
+          "j": 0,
+          "feature": "Q(x)",
+          "merge": "(l[0]+r[0])",
+          "update": "a*s[1]"
+        },
+        {
+          "j": 1,
+          "feature": "length(x)",
+          "merge": "(l[1]+r[1])",
+          "update": "s[1]"
+        }
+      ],
+      "history": [
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)",
+            "Q(S++x)-Q(S)",
+            "Q(x++S)-Q(S)",
+            "Q(S++x++S)-Q(S,S)",
+            "Q(-S++x)",
+            "Q(-S,-S++x)",
+            "Q(S++-x)-Q(S)",
+            "Q(-x++S)-Q(S)",
+            "Q(S++-x++S)-Q(S,S)",
+            "Q(-S++-x)",
+            "Q(-S,-S++-x)"
+          ],
+          "status": "accepted"
+        }
+      ],
+      "catalog_size": 17,
+      "selected": [
+        "Q(x)",
+        "length(x)",
+        "Q(-x)",
+        "Q(x+1)",
+        "Q(x+2)",
+        "Q(x+1)-Q(x)",
+        "Q(x+2)-2Q(x+1)+Q(x)",
+        "Q(S++x)-Q(S)",
+        "Q(x++S)-Q(S)",
+        "Q(S++x++S)-Q(S,S)",
+        "Q(-S++x)",
+        "Q(-S,-S++x)",
+        "Q(S++-x)-Q(S)",
+        "Q(-x++S)-Q(S)",
+        "Q(S++-x++S)-Q(S,S)",
+        "Q(-S++-x)",
+        "Q(-S,-S++-x)"
+      ],
+      "exhaustive": {
+        "checks": 4368,
+        "errors": 0,
+        "first": null,
+        "lists": 39,
+        "tags": 17,
+        "ms": 5,
+        "calls": 1095,
+        "items": 5996
+      },
+      "eval": {
+        "queries": 192,
+        "correct": 192,
+        "updates": 192,
+        "leaf_calls": 0,
+        "leaf_items": 0,
+        "ms": 7
+      },
+      "job_ms": 213
+    },
+    {
+      "task": "sqrsum-plus",
+      "seed": 411,
+      "arm": "failure",
+      "status": "accepted",
+      "fit_ms": 313,
+      "guard_ms": 6,
+      "guard_checks": 384,
+      "guard_errors": 0,
+      "fit_calls": 1150,
+      "fit_items": 13486,
+      "guard_calls": 614,
+      "guard_items": 27242,
+      "counters": {
+        "calls": 5126,
+        "items": 58406,
+        "requested_calls": 27576,
+        "requested_items": 274478,
+        "generated": 13281,
+        "rounds": 2,
+        "total_rounds": 7
+      },
+      "initial_features": [
+        "Q(x)",
+        "length(x)",
+        "Q(x+1)",
+        "Q(x+2)",
+        "Q(x+1)-Q(x)",
+        "Q(x+2)-2Q(x+1)+Q(x)"
+      ],
+      "rules": [
+        {
+          "j": 0,
+          "feature": "Q(x)",
+          "merge": "(l[0]+r[0])",
+          "update": "(s[0]+(a*s[5]+a*(a-1)/2*s[6]))"
+        },
+        {
+          "j": 5,
+          "feature": "Q(x+1)-Q(x)",
+          "merge": "(l[5]+r[5])",
+          "update": "(s[5]+a*s[6])"
+        },
+        {
+          "j": 6,
+          "feature": "Q(x+2)-2Q(x+1)+Q(x)",
+          "merge": "(l[6]+r[6])",
+          "update": "s[6]"
+        }
+      ],
+      "history": [
+        {
+          "features": [
+            "Q(x)",
+            "length(x)"
+          ],
+          "status": "no_closed_rules",
+          "witnesses": 0,
+          "splits": 0,
+          "added": "Q(-x)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)"
+          ],
+          "status": "no_closed_rules",
+          "witnesses": 0,
+          "splits": 0,
+          "added": "Q(x+1)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)"
+          ],
+          "status": "no_closed_rules",
+          "witnesses": 0,
+          "splits": 0,
+          "added": "Q(x+2)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)"
+          ],
+          "status": "no_closed_rules",
+          "witnesses": 0,
+          "splits": 0,
+          "added": "Q(x+1)-Q(x)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)"
+          ],
+          "status": "no_closed_rules",
+          "witnesses": 0,
+          "splits": 0,
+          "added": "Q(x+2)-2Q(x+1)+Q(x)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)"
+          ],
+          "status": "accepted"
+        }
+      ],
+      "catalog_size": 17,
+      "selected": [
+        "Q(x)",
+        "length(x)",
+        "Q(-x)",
+        "Q(x+1)",
+        "Q(x+2)",
+        "Q(x+1)-Q(x)",
+        "Q(x+2)-2Q(x+1)+Q(x)"
+      ],
+      "exhaustive": {
+        "checks": 6552,
+        "errors": 0,
+        "first": null,
+        "lists": 39,
+        "tags": 17,
+        "ms": 10,
+        "calls": 3362,
+        "items": 17678
+      },
+      "eval": {
+        "queries": 192,
+        "correct": 192,
+        "updates": 192,
+        "leaf_calls": 0,
+        "leaf_items": 0,
+        "ms": 10
+      },
+      "job_ms": 340
+    },
+    {
+      "task": "sqrsum-plus",
+      "seed": 411,
+      "arm": "eager",
+      "status": "accepted",
+      "fit_ms": 224,
+      "guard_ms": 5,
+      "guard_checks": 384,
+      "guard_errors": 0,
+      "fit_calls": 4282,
+      "fit_items": 53596,
+      "guard_calls": 614,
+      "guard_items": 27242,
+      "counters": {
+        "calls": 8258,
+        "items": 98516,
+        "requested_calls": 19134,
+        "requested_items": 189486,
+        "generated": 10188,
+        "rounds": 2,
+        "total_rounds": 2
+      },
+      "initial_features": [
+        "Q(x)",
+        "length(x)",
+        "Q(x+1)",
+        "Q(x+2)",
+        "Q(x+1)-Q(x)",
+        "Q(x+2)-2Q(x+1)+Q(x)",
+        "Q(-S++x)",
+        "Q(-S,-S++x)"
+      ],
+      "rules": [
+        {
+          "j": 0,
+          "feature": "Q(x)",
+          "merge": "(l[0]+r[0])",
+          "update": "(s[0]+(a*s[5]+a*(a-1)/2*s[6]))"
+        },
+        {
+          "j": 5,
+          "feature": "Q(x+1)-Q(x)",
+          "merge": "(l[5]+r[5])",
+          "update": "(s[5]+a*s[6])"
+        },
+        {
+          "j": 6,
+          "feature": "Q(x+2)-2Q(x+1)+Q(x)",
+          "merge": "(l[6]+r[6])",
+          "update": "s[6]"
+        }
+      ],
+      "history": [
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)",
+            "Q(S++x)-Q(S)",
+            "Q(x++S)-Q(S)",
+            "Q(S++x++S)-Q(S,S)",
+            "Q(-S++x)",
+            "Q(-S,-S++x)",
+            "Q(S++-x)-Q(S)",
+            "Q(-x++S)-Q(S)",
+            "Q(S++-x++S)-Q(S,S)",
+            "Q(-S++-x)",
+            "Q(-S,-S++-x)"
+          ],
+          "status": "accepted"
+        }
+      ],
+      "catalog_size": 17,
+      "selected": [
+        "Q(x)",
+        "length(x)",
+        "Q(-x)",
+        "Q(x+1)",
+        "Q(x+2)",
+        "Q(x+1)-Q(x)",
+        "Q(x+2)-2Q(x+1)+Q(x)",
+        "Q(S++x)-Q(S)",
+        "Q(x++S)-Q(S)",
+        "Q(S++x++S)-Q(S,S)",
+        "Q(-S++x)",
+        "Q(-S,-S++x)",
+        "Q(S++-x)-Q(S)",
+        "Q(-x++S)-Q(S)",
+        "Q(S++-x++S)-Q(S,S)",
+        "Q(-S++-x)",
+        "Q(-S,-S++-x)"
+      ],
+      "exhaustive": {
+        "checks": 6552,
+        "errors": 0,
+        "first": null,
+        "lists": 39,
+        "tags": 17,
+        "ms": 11,
+        "calls": 3362,
+        "items": 17678
+      },
+      "eval": {
+        "queries": 192,
+        "correct": 192,
+        "updates": 192,
+        "leaf_calls": 0,
+        "leaf_items": 0,
+        "ms": 10
+      },
+      "job_ms": 250
+    },
+    {
+      "task": "sqrsum-plus",
+      "seed": 411,
+      "arm": "fixed",
+      "status": "accepted",
+      "fit_ms": 298,
+      "guard_ms": 5,
+      "guard_checks": 384,
+      "guard_errors": 0,
+      "fit_calls": 1150,
+      "fit_items": 13486,
+      "guard_calls": 614,
+      "guard_items": 27242,
+      "counters": {
+        "calls": 5126,
+        "items": 58406,
+        "requested_calls": 21432,
+        "requested_items": 208750,
+        "generated": 13281,
+        "rounds": 2,
+        "total_rounds": 7
+      },
+      "initial_features": [
+        "Q(x)",
+        "length(x)",
+        "Q(x+1)",
+        "Q(x+2)",
+        "Q(x+1)-Q(x)",
+        "Q(x+2)-2Q(x+1)+Q(x)"
+      ],
+      "rules": [
+        {
+          "j": 0,
+          "feature": "Q(x)",
+          "merge": "(l[0]+r[0])",
+          "update": "(s[0]+(a*s[5]+a*(a-1)/2*s[6]))"
+        },
+        {
+          "j": 5,
+          "feature": "Q(x+1)-Q(x)",
+          "merge": "(l[5]+r[5])",
+          "update": "(s[5]+a*s[6])"
+        },
+        {
+          "j": 6,
+          "feature": "Q(x+2)-2Q(x+1)+Q(x)",
+          "merge": "(l[6]+r[6])",
+          "update": "s[6]"
+        }
+      ],
+      "history": [
+        {
+          "features": [
+            "Q(x)",
+            "length(x)"
+          ],
+          "status": "no_closed_rules",
+          "added": "Q(-x)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)"
+          ],
+          "status": "no_closed_rules",
+          "added": "Q(x+1)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)"
+          ],
+          "status": "no_closed_rules",
+          "added": "Q(x+2)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)"
+          ],
+          "status": "no_closed_rules",
+          "added": "Q(x+1)-Q(x)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)"
+          ],
+          "status": "no_closed_rules",
+          "added": "Q(x+2)-2Q(x+1)+Q(x)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)"
+          ],
+          "status": "accepted"
+        }
+      ],
+      "catalog_size": 17,
+      "selected": [
+        "Q(x)",
+        "length(x)",
+        "Q(-x)",
+        "Q(x+1)",
+        "Q(x+2)",
+        "Q(x+1)-Q(x)",
+        "Q(x+2)-2Q(x+1)+Q(x)"
+      ],
+      "exhaustive": {
+        "checks": 6552,
+        "errors": 0,
+        "first": null,
+        "lists": 39,
+        "tags": 17,
+        "ms": 12,
+        "calls": 3362,
+        "items": 17678
+      },
+      "eval": {
+        "queries": 192,
+        "correct": 192,
+        "updates": 192,
+        "leaf_calls": 0,
+        "leaf_items": 0,
+        "ms": 9
+      },
+      "job_ms": 324
+    },
+    {
+      "task": "sqrsum-cover",
+      "seed": 411,
+      "arm": "eager",
+      "status": "accepted",
+      "fit_ms": 246,
+      "guard_ms": 1,
+      "guard_checks": 256,
+      "guard_errors": 0,
+      "fit_calls": 3633,
+      "fit_items": 45955,
+      "guard_calls": 216,
+      "guard_items": 8846,
+      "counters": {
+        "calls": 4938,
+        "items": 60781,
+        "requested_calls": 8916,
+        "requested_items": 97026,
+        "generated": 11361,
+        "rounds": 2,
+        "total_rounds": 2
+      },
+      "initial_features": [
+        "Q(x)",
+        "length(x)",
+        "Q(x+1)",
+        "Q(x+2)",
+        "Q(x+1)-Q(x)",
+        "Q(x+2)-2Q(x+1)+Q(x)",
+        "Q(-S++x)",
+        "Q(-S,-S++x)"
+      ],
+      "rules": [
+        {
+          "j": 0,
+          "feature": "Q(x)",
+          "merge": "(l[0]+r[0])",
+          "update": "a*a*s[1]"
+        },
+        {
+          "j": 1,
+          "feature": "length(x)",
+          "merge": "(l[1]+r[1])",
+          "update": "s[1]"
+        }
+      ],
+      "history": [
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)",
+            "Q(S++x)-Q(S)",
+            "Q(x++S)-Q(S)",
+            "Q(S++x++S)-Q(S,S)",
+            "Q(-S++x)",
+            "Q(-S,-S++x)",
+            "Q(S++-x)-Q(S)",
+            "Q(-x++S)-Q(S)",
+            "Q(S++-x++S)-Q(S,S)",
+            "Q(-S++-x)",
+            "Q(-S,-S++-x)"
+          ],
+          "status": "accepted"
+        }
+      ],
+      "catalog_size": 17,
+      "selected": [
+        "Q(x)",
+        "length(x)",
+        "Q(-x)",
+        "Q(x+1)",
+        "Q(x+2)",
+        "Q(x+1)-Q(x)",
+        "Q(x+2)-2Q(x+1)+Q(x)",
+        "Q(S++x)-Q(S)",
+        "Q(x++S)-Q(S)",
+        "Q(S++x++S)-Q(S,S)",
+        "Q(-S++x)",
+        "Q(-S,-S++x)",
+        "Q(S++-x)-Q(S)",
+        "Q(-x++S)-Q(S)",
+        "Q(S++-x++S)-Q(S,S)",
+        "Q(-S++-x)",
+        "Q(-S,-S++-x)"
+      ],
+      "exhaustive": {
+        "checks": 4368,
+        "errors": 0,
+        "first": null,
+        "lists": 39,
+        "tags": 17,
+        "ms": 6,
+        "calls": 1089,
+        "items": 5980
+      },
+      "eval": {
+        "queries": 192,
+        "correct": 192,
+        "updates": 192,
+        "leaf_calls": 0,
+        "leaf_items": 0,
+        "ms": 7
+      },
+      "job_ms": 260
+    },
+    {
+      "task": "sqrsum-cover",
+      "seed": 411,
+      "arm": "fixed",
+      "status": "accepted",
+      "fit_ms": 15,
+      "guard_ms": 1,
+      "guard_checks": 256,
+      "guard_errors": 0,
+      "fit_calls": 297,
+      "fit_items": 3302,
+      "guard_calls": 222,
+      "guard_items": 8896,
+      "counters": {
+        "calls": 1622,
+        "items": 18217,
+        "requested_calls": 1998,
+        "requested_items": 19714,
+        "generated": 711,
+        "rounds": 1,
+        "total_rounds": 1
+      },
+      "initial_features": [
+        "Q(x)",
+        "length(x)"
+      ],
+      "rules": [
+        {
+          "j": 0,
+          "feature": "Q(x)",
+          "merge": "(l[0]+r[0])",
+          "update": "a*a*s[1]"
+        },
+        {
+          "j": 1,
+          "feature": "length(x)",
+          "merge": "(l[1]+r[1])",
+          "update": "s[1]"
+        }
+      ],
+      "history": [
+        {
+          "features": [
+            "Q(x)",
+            "length(x)"
+          ],
+          "status": "accepted"
+        }
+      ],
+      "catalog_size": 17,
+      "selected": [
+        "Q(x)",
+        "length(x)"
+      ],
+      "exhaustive": {
+        "checks": 4368,
+        "errors": 0,
+        "first": null,
+        "lists": 39,
+        "tags": 17,
+        "ms": 5,
+        "calls": 1103,
+        "items": 6019
+      },
+      "eval": {
+        "queries": 192,
+        "correct": 192,
+        "updates": 192,
+        "leaf_calls": 0,
+        "leaf_items": 0,
+        "ms": 7
+      },
+      "job_ms": 28
+    },
+    {
+      "task": "sqrsum-cover",
+      "seed": 411,
+      "arm": "failure",
+      "status": "accepted",
+      "fit_ms": 14,
+      "guard_ms": 1,
+      "guard_checks": 256,
+      "guard_errors": 0,
+      "fit_calls": 297,
+      "fit_items": 3302,
+      "guard_calls": 222,
+      "guard_items": 8896,
+      "counters": {
+        "calls": 1622,
+        "items": 18217,
+        "requested_calls": 1998,
+        "requested_items": 19714,
+        "generated": 711,
+        "rounds": 1,
+        "total_rounds": 1
+      },
+      "initial_features": [
+        "Q(x)",
+        "length(x)"
+      ],
+      "rules": [
+        {
+          "j": 0,
+          "feature": "Q(x)",
+          "merge": "(l[0]+r[0])",
+          "update": "a*a*s[1]"
+        },
+        {
+          "j": 1,
+          "feature": "length(x)",
+          "merge": "(l[1]+r[1])",
+          "update": "s[1]"
+        }
+      ],
+      "history": [
+        {
+          "features": [
+            "Q(x)",
+            "length(x)"
+          ],
+          "status": "accepted"
+        }
+      ],
+      "catalog_size": 17,
+      "selected": [
+        "Q(x)",
+        "length(x)"
+      ],
+      "exhaustive": {
+        "checks": 4368,
+        "errors": 0,
+        "first": null,
+        "lists": 39,
+        "tags": 17,
+        "ms": 5,
+        "calls": 1103,
+        "items": 6019
+      },
+      "eval": {
+        "queries": 192,
+        "correct": 192,
+        "updates": 192,
+        "leaf_calls": 0,
+        "leaf_items": 0,
+        "ms": 7
+      },
+      "job_ms": 27
+    },
+    {
+      "task": "min-neg",
+      "seed": 411,
+      "arm": "fixed",
+      "status": "accepted",
+      "fit_ms": 17,
+      "guard_ms": 2,
+      "guard_checks": 256,
+      "guard_errors": 0,
+      "fit_calls": 486,
+      "fit_items": 5594,
+      "guard_calls": 350,
+      "guard_items": 15409,
+      "counters": {
+        "calls": 1920,
+        "items": 26979,
+        "requested_calls": 4296,
+        "requested_items": 44590,
+        "generated": 777,
+        "rounds": 1,
+        "total_rounds": 2
+      },
+      "initial_features": [
+        "Q(x)",
+        "length(x)",
+        "Q(-x)"
+      ],
+      "rules": [
+        {
+          "j": 0,
+          "feature": "Q(x)",
+          "merge": "min(l[0],r[0])",
+          "update": "s[2]"
+        },
+        {
+          "j": 2,
+          "feature": "Q(-x)",
+          "merge": "min(l[2],r[2])",
+          "update": "s[0]"
+        }
+      ],
+      "history": [
+        {
+          "features": [
+            "Q(x)",
+            "length(x)"
+          ],
+          "status": "no_closed_rules",
+          "added": "Q(-x)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)"
+          ],
+          "status": "accepted"
+        }
+      ],
+      "catalog_size": 17,
+      "selected": [
+        "Q(x)",
+        "length(x)",
+        "Q(-x)"
+      ],
+      "exhaustive": {
+        "checks": 3120,
+        "errors": 0,
+        "first": null,
+        "lists": 39,
+        "tags": 1,
+        "ms": 6,
+        "calls": 1080,
+        "items": 5972
+      },
+      "eval": {
+        "queries": 192,
+        "correct": 192,
+        "updates": 192,
+        "leaf_calls": 4,
+        "leaf_items": 4,
+        "ms": 5
+      },
+      "job_ms": 30
+    },
+    {
+      "task": "min-neg",
+      "seed": 411,
+      "arm": "failure",
+      "status": "accepted",
+      "fit_ms": 21,
+      "guard_ms": 2,
+      "guard_checks": 256,
+      "guard_errors": 0,
+      "fit_calls": 894,
+      "fit_items": 9408,
+      "guard_calls": 350,
+      "guard_items": 15409,
+      "counters": {
+        "calls": 2328,
+        "items": 30793,
+        "requested_calls": 5406,
+        "requested_items": 54718,
+        "generated": 777,
+        "rounds": 1,
+        "total_rounds": 2
+      },
+      "initial_features": [
+        "Q(x)",
+        "length(x)",
+        "Q(-x)"
+      ],
+      "rules": [
+        {
+          "j": 0,
+          "feature": "Q(x)",
+          "merge": "min(l[0],r[0])",
+          "update": "s[2]"
+        },
+        {
+          "j": 2,
+          "feature": "Q(-x)",
+          "merge": "min(l[2],r[2])",
+          "update": "s[0]"
+        }
+      ],
+      "history": [
+        {
+          "features": [
+            "Q(x)",
+            "length(x)"
+          ],
+          "status": "no_closed_rules",
+          "witnesses": 20,
+          "splits": 20,
+          "added": "Q(-x)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)"
+          ],
+          "status": "accepted"
+        }
+      ],
+      "catalog_size": 17,
+      "selected": [
+        "Q(x)",
+        "length(x)",
+        "Q(-x)"
+      ],
+      "exhaustive": {
+        "checks": 3120,
+        "errors": 0,
+        "first": null,
+        "lists": 39,
+        "tags": 1,
+        "ms": 5,
+        "calls": 1080,
+        "items": 5972
+      },
+      "eval": {
+        "queries": 192,
+        "correct": 192,
+        "updates": 192,
+        "leaf_calls": 4,
+        "leaf_items": 4,
+        "ms": 6
+      },
+      "job_ms": 34
+    },
+    {
+      "task": "min-neg",
+      "seed": 411,
+      "arm": "eager",
+      "status": "accepted",
+      "fit_ms": 83,
+      "guard_ms": 2,
+      "guard_checks": 256,
+      "guard_errors": 0,
+      "fit_calls": 3527,
+      "fit_items": 43718,
+      "guard_calls": 345,
+      "guard_items": 15379,
+      "counters": {
+        "calls": 4949,
+        "items": 65055,
+        "requested_calls": 10446,
+        "requested_items": 113078,
+        "generated": 3666,
+        "rounds": 1,
+        "total_rounds": 1
+      },
+      "initial_features": [
+        "Q(x)",
+        "length(x)",
+        "Q(-x)",
+        "Q(x+1)",
+        "Q(x+2)",
+        "Q(x+1)-Q(x)",
+        "Q(x+2)-2Q(x+1)+Q(x)",
+        "Q(S++x)-Q(S)",
+        "Q(-S++x)",
+        "Q(S++-x)-Q(S)"
+      ],
+      "rules": [
+        {
+          "j": 0,
+          "feature": "Q(x)",
+          "merge": "min(l[0],r[0])",
+          "update": "s[2]"
+        },
+        {
+          "j": 2,
+          "feature": "Q(-x)",
+          "merge": "min(l[2],r[2])",
+          "update": "s[0]"
+        }
+      ],
+      "history": [
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)",
+            "Q(S++x)-Q(S)",
+            "Q(x++S)-Q(S)",
+            "Q(S++x++S)-Q(S,S)",
+            "Q(-S++x)",
+            "Q(-S,-S++x)",
+            "Q(S++-x)-Q(S)",
+            "Q(-x++S)-Q(S)",
+            "Q(S++-x++S)-Q(S,S)",
+            "Q(-S++-x)",
+            "Q(-S,-S++-x)"
+          ],
+          "status": "accepted"
+        }
+      ],
+      "catalog_size": 17,
+      "selected": [
+        "Q(x)",
+        "length(x)",
+        "Q(-x)",
+        "Q(x+1)",
+        "Q(x+2)",
+        "Q(x+1)-Q(x)",
+        "Q(x+2)-2Q(x+1)+Q(x)",
+        "Q(S++x)-Q(S)",
+        "Q(x++S)-Q(S)",
+        "Q(S++x++S)-Q(S,S)",
+        "Q(-S++x)",
+        "Q(-S,-S++x)",
+        "Q(S++-x)-Q(S)",
+        "Q(-x++S)-Q(S)",
+        "Q(S++-x++S)-Q(S,S)",
+        "Q(-S++-x)",
+        "Q(-S,-S++-x)"
+      ],
+      "exhaustive": {
+        "checks": 3120,
+        "errors": 0,
+        "first": null,
+        "lists": 39,
+        "tags": 1,
+        "ms": 5,
+        "calls": 1076,
+        "items": 5957
+      },
+      "eval": {
+        "queries": 192,
+        "correct": 192,
+        "updates": 192,
+        "leaf_calls": 1,
+        "leaf_items": 1,
+        "ms": 10
+      },
+      "job_ms": 100
+    },
+    {
+      "task": "mts-neg",
+      "seed": 411,
+      "arm": "failure",
+      "status": "accepted",
+      "fit_ms": 348,
+      "guard_ms": 5,
+      "guard_checks": 384,
+      "guard_errors": 0,
+      "fit_calls": 1537,
+      "fit_items": 18274,
+      "guard_calls": 584,
+      "guard_items": 25104,
+      "counters": {
+        "calls": 4278,
+        "items": 56406,
+        "requested_calls": 27978,
+        "requested_items": 306491,
+        "generated": 9315,
+        "rounds": 2,
+        "total_rounds": 8
+      },
+      "initial_features": [
+        "Q(x)",
+        "length(x)",
+        "Q(-x)",
+        "Q(x+1)",
+        "Q(x+2)",
+        "Q(x+1)-Q(x)",
+        "Q(x+2)-2Q(x+1)+Q(x)",
+        "Q(S++x)-Q(S)"
+      ],
+      "rules": [
+        {
+          "j": 0,
+          "feature": "Q(x)",
+          "merge": "max((l[0]+r[7]),r[0])",
+          "update": "s[2]"
+        },
+        {
+          "j": 2,
+          "feature": "Q(-x)",
+          "merge": "max(r[2],(l[2]+-(r[7])))",
+          "update": "s[0]"
+        },
+        {
+          "j": 7,
+          "feature": "Q(S++x)-Q(S)",
+          "merge": "(l[7]+r[7])",
+          "update": "-(s[7])"
+        }
+      ],
+      "history": [
+        {
+          "features": [
+            "Q(x)",
+            "length(x)"
+          ],
+          "status": "no_closed_rules",
+          "witnesses": 6,
+          "splits": 6,
+          "added": "Q(-x)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)"
+          ],
+          "status": "no_closed_rules",
+          "witnesses": 0,
+          "splits": 0,
+          "added": "Q(x+1)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)"
+          ],
+          "status": "no_closed_rules",
+          "witnesses": 0,
+          "splits": 0,
+          "added": "Q(x+2)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)"
+          ],
+          "status": "no_closed_rules",
+          "witnesses": 0,
+          "splits": 0,
+          "added": "Q(x+1)-Q(x)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)"
+          ],
+          "status": "no_closed_rules",
+          "witnesses": 0,
+          "splits": 0,
+          "added": "Q(x+2)-2Q(x+1)+Q(x)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)"
+          ],
+          "status": "no_closed_rules",
+          "witnesses": 0,
+          "splits": 0,
+          "added": "Q(S++x)-Q(S)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)",
+            "Q(S++x)-Q(S)"
+          ],
+          "status": "accepted"
+        }
+      ],
+      "catalog_size": 17,
+      "selected": [
+        "Q(x)",
+        "length(x)",
+        "Q(-x)",
+        "Q(x+1)",
+        "Q(x+2)",
+        "Q(x+1)-Q(x)",
+        "Q(x+2)-2Q(x+1)+Q(x)",
+        "Q(S++x)-Q(S)"
+      ],
+      "exhaustive": {
+        "checks": 4680,
+        "errors": 0,
+        "first": null,
+        "lists": 39,
+        "tags": 1,
+        "ms": 10,
+        "calls": 2153,
+        "items": 13020
+      },
+      "eval": {
+        "queries": 192,
+        "correct": 192,
+        "updates": 192,
+        "leaf_calls": 4,
+        "leaf_items": 8,
+        "ms": 8
+      },
+      "job_ms": 371
+    },
+    {
+      "task": "mts-neg",
+      "seed": 411,
+      "arm": "eager",
+      "status": "accepted",
+      "fit_ms": 224,
+      "guard_ms": 10,
+      "guard_checks": 768,
+      "guard_errors": 0,
+      "fit_calls": 3575,
+      "fit_items": 46000,
+      "guard_calls": 1047,
+      "guard_items": 46376,
+      "counters": {
+        "calls": 7861,
+        "items": 112471,
+        "requested_calls": 16734,
+        "requested_items": 190370,
+        "generated": 6306,
+        "rounds": 2,
+        "total_rounds": 2
+      },
+      "initial_features": [
+        "Q(x)",
+        "length(x)",
+        "Q(-x)",
+        "Q(x+1)",
+        "Q(x+2)",
+        "Q(x+1)-Q(x)",
+        "Q(x+2)-2Q(x+1)+Q(x)",
+        "Q(S++x)-Q(S)",
+        "Q(x++S)-Q(S)",
+        "Q(S++-x)-Q(S)",
+        "Q(-x++S)-Q(S)"
+      ],
+      "rules": [
+        {
+          "j": 0,
+          "feature": "Q(x)",
+          "merge": "max((r[7]+l[8]),r[0])",
+          "update": "s[2]"
+        },
+        {
+          "j": 2,
+          "feature": "Q(-x)",
+          "merge": "max((r[12]+l[13]),r[2])",
+          "update": "s[0]"
+        },
+        {
+          "j": 7,
+          "feature": "Q(S++x)-Q(S)",
+          "merge": "(l[7]+r[7])",
+          "update": "s[12]"
+        },
+        {
+          "j": 8,
+          "feature": "Q(x++S)-Q(S)",
+          "merge": "max((r[7]+l[8]),r[8])",
+          "update": "s[13]"
+        },
+        {
+          "j": 12,
+          "feature": "Q(S++-x)-Q(S)",
+          "merge": "(l[12]+r[12])",
+          "update": "s[7]"
+        },
+        {
+          "j": 13,
+          "feature": "Q(-x++S)-Q(S)",
+          "merge": "max((r[12]+l[13]),r[13])",
+          "update": "s[8]"
+        }
+      ],
+      "history": [
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)",
+            "Q(S++x)-Q(S)",
+            "Q(x++S)-Q(S)",
+            "Q(S++x++S)-Q(S,S)",
+            "Q(-S++x)",
+            "Q(-S,-S++x)",
+            "Q(S++-x)-Q(S)",
+            "Q(-x++S)-Q(S)",
+            "Q(S++-x++S)-Q(S,S)",
+            "Q(-S++-x)",
+            "Q(-S,-S++-x)"
+          ],
+          "status": "accepted"
+        }
+      ],
+      "catalog_size": 17,
+      "selected": [
+        "Q(x)",
+        "length(x)",
+        "Q(-x)",
+        "Q(x+1)",
+        "Q(x+2)",
+        "Q(x+1)-Q(x)",
+        "Q(x+2)-2Q(x+1)+Q(x)",
+        "Q(S++x)-Q(S)",
+        "Q(x++S)-Q(S)",
+        "Q(S++x++S)-Q(S,S)",
+        "Q(-S++x)",
+        "Q(-S,-S++x)",
+        "Q(S++-x)-Q(S)",
+        "Q(-x++S)-Q(S)",
+        "Q(S++-x++S)-Q(S,S)",
+        "Q(-S++-x)",
+        "Q(-S,-S++-x)"
+      ],
+      "exhaustive": {
+        "checks": 9360,
+        "errors": 0,
+        "first": null,
+        "lists": 39,
+        "tags": 1,
+        "ms": 16,
+        "calls": 3231,
+        "items": 20079
+      },
+      "eval": {
+        "queries": 192,
+        "correct": 192,
+        "updates": 192,
+        "leaf_calls": 8,
+        "leaf_items": 16,
+        "ms": 14
+      },
+      "job_ms": 264
+    },
+    {
+      "task": "mts-neg",
+      "seed": 411,
+      "arm": "fixed",
+      "status": "accepted",
+      "fit_ms": 320,
+      "guard_ms": 4,
+      "guard_checks": 384,
+      "guard_errors": 0,
+      "fit_calls": 1444,
+      "fit_items": 17170,
+      "guard_calls": 584,
+      "guard_items": 25104,
+      "counters": {
+        "calls": 4185,
+        "items": 55302,
+        "requested_calls": 18157,
+        "requested_items": 198712,
+        "generated": 9315,
+        "rounds": 2,
+        "total_rounds": 8
+      },
+      "initial_features": [
+        "Q(x)",
+        "length(x)",
+        "Q(-x)",
+        "Q(x+1)",
+        "Q(x+2)",
+        "Q(x+1)-Q(x)",
+        "Q(x+2)-2Q(x+1)+Q(x)",
+        "Q(S++x)-Q(S)"
+      ],
+      "rules": [
+        {
+          "j": 0,
+          "feature": "Q(x)",
+          "merge": "max((l[0]+r[7]),r[0])",
+          "update": "s[2]"
+        },
+        {
+          "j": 2,
+          "feature": "Q(-x)",
+          "merge": "max(r[2],(l[2]+-(r[7])))",
+          "update": "s[0]"
+        },
+        {
+          "j": 7,
+          "feature": "Q(S++x)-Q(S)",
+          "merge": "(l[7]+r[7])",
+          "update": "-(s[7])"
+        }
+      ],
+      "history": [
+        {
+          "features": [
+            "Q(x)",
+            "length(x)"
+          ],
+          "status": "no_closed_rules",
+          "added": "Q(-x)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)"
+          ],
+          "status": "no_closed_rules",
+          "added": "Q(x+1)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)"
+          ],
+          "status": "no_closed_rules",
+          "added": "Q(x+2)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)"
+          ],
+          "status": "no_closed_rules",
+          "added": "Q(x+1)-Q(x)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)"
+          ],
+          "status": "no_closed_rules",
+          "added": "Q(x+2)-2Q(x+1)+Q(x)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)"
+          ],
+          "status": "no_closed_rules",
+          "added": "Q(S++x)-Q(S)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)",
+            "Q(S++x)-Q(S)"
+          ],
+          "status": "accepted"
+        }
+      ],
+      "catalog_size": 17,
+      "selected": [
+        "Q(x)",
+        "length(x)",
+        "Q(-x)",
+        "Q(x+1)",
+        "Q(x+2)",
+        "Q(x+1)-Q(x)",
+        "Q(x+2)-2Q(x+1)+Q(x)",
+        "Q(S++x)-Q(S)"
+      ],
+      "exhaustive": {
+        "checks": 4680,
+        "errors": 0,
+        "first": null,
+        "lists": 39,
+        "tags": 1,
+        "ms": 10,
+        "calls": 2153,
+        "items": 13020
+      },
+      "eval": {
+        "queries": 192,
+        "correct": 192,
+        "updates": 192,
+        "leaf_calls": 4,
+        "leaf_items": 8,
+        "ms": 8
+      },
+      "job_ms": 342
+    },
+    {
+      "task": "mts-cover",
+      "seed": 411,
+      "arm": "eager",
+      "status": "accepted",
+      "fit_ms": 440,
+      "guard_ms": 5,
+      "guard_checks": 512,
+      "guard_errors": 0,
+      "fit_calls": 3868,
+      "fit_items": 50563,
+      "guard_calls": 693,
+      "guard_items": 31247,
+      "counters": {
+        "calls": 7847,
+        "items": 102002,
+        "requested_calls": 12144,
+        "requested_items": 140537,
+        "generated": 15111,
+        "rounds": 2,
+        "total_rounds": 2
+      },
+      "initial_features": [
+        "Q(x)",
+        "length(x)",
+        "Q(-x)",
+        "Q(x+1)",
+        "Q(x+2)",
+        "Q(x+1)-Q(x)",
+        "Q(x+2)-2Q(x+1)+Q(x)",
+        "Q(S++x)-Q(S)",
+        "Q(x++S)-Q(S)",
+        "Q(S++-x)-Q(S)",
+        "Q(-x++S)-Q(S)"
+      ],
+      "rules": [
+        {
+          "j": 0,
+          "feature": "Q(x)",
+          "merge": "max((r[7]+l[8]),r[0])",
+          "update": "max(a,a*s[1])"
+        },
+        {
+          "j": 1,
+          "feature": "length(x)",
+          "merge": "(l[1]+r[1])",
+          "update": "s[1]"
+        },
+        {
+          "j": 7,
+          "feature": "Q(S++x)-Q(S)",
+          "merge": "(l[7]+r[7])",
+          "update": "a*s[1]"
+        },
+        {
+          "j": 8,
+          "feature": "Q(x++S)-Q(S)",
+          "merge": "max(r[8],(l[0]+r[7]))",
+          "update": "max(0,a*s[1])"
+        }
+      ],
+      "history": [
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)",
+            "Q(S++x)-Q(S)",
+            "Q(x++S)-Q(S)",
+            "Q(S++x++S)-Q(S,S)",
+            "Q(-S++x)",
+            "Q(-S,-S++x)",
+            "Q(S++-x)-Q(S)",
+            "Q(-x++S)-Q(S)",
+            "Q(S++-x++S)-Q(S,S)",
+            "Q(-S++-x)",
+            "Q(-S,-S++-x)"
+          ],
+          "status": "accepted"
+        }
+      ],
+      "catalog_size": 17,
+      "selected": [
+        "Q(x)",
+        "length(x)",
+        "Q(-x)",
+        "Q(x+1)",
+        "Q(x+2)",
+        "Q(x+1)-Q(x)",
+        "Q(x+2)-2Q(x+1)+Q(x)",
+        "Q(S++x)-Q(S)",
+        "Q(x++S)-Q(S)",
+        "Q(S++x++S)-Q(S,S)",
+        "Q(-S++x)",
+        "Q(-S,-S++x)",
+        "Q(S++-x)-Q(S)",
+        "Q(-x++S)-Q(S)",
+        "Q(S++-x++S)-Q(S,S)",
+        "Q(-S++-x)",
+        "Q(-S,-S++-x)"
+      ],
+      "exhaustive": {
+        "checks": 8736,
+        "errors": 0,
+        "first": null,
+        "lists": 39,
+        "tags": 17,
+        "ms": 12,
+        "calls": 3286,
+        "items": 20192
+      },
+      "eval": {
+        "queries": 192,
+        "correct": 192,
+        "updates": 192,
+        "leaf_calls": 0,
+        "leaf_items": 0,
+        "ms": 11
+      },
+      "job_ms": 468
+    },
+    {
+      "task": "mts-cover",
+      "seed": 411,
+      "arm": "fixed",
+      "status": "accepted",
+      "fit_ms": 672,
+      "guard_ms": 3,
+      "guard_checks": 384,
+      "guard_errors": 0,
+      "fit_calls": 1359,
+      "fit_items": 16779,
+      "guard_calls": 464,
+      "guard_items": 20770,
+      "counters": {
+        "calls": 4017,
+        "items": 50657,
+        "requested_calls": 16669,
+        "requested_items": 185022,
+        "generated": 23226,
+        "rounds": 2,
+        "total_rounds": 8
+      },
+      "initial_features": [
+        "Q(x)",
+        "length(x)",
+        "Q(-x)",
+        "Q(x+1)",
+        "Q(x+2)",
+        "Q(x+1)-Q(x)",
+        "Q(x+2)-2Q(x+1)+Q(x)",
+        "Q(S++x)-Q(S)"
+      ],
+      "rules": [
+        {
+          "j": 0,
+          "feature": "Q(x)",
+          "merge": "max(r[0],(l[0]+r[7]))",
+          "update": "max(a,a*s[1])"
+        },
+        {
+          "j": 1,
+          "feature": "length(x)",
+          "merge": "(l[1]+r[1])",
+          "update": "s[1]"
+        },
+        {
+          "j": 7,
+          "feature": "Q(S++x)-Q(S)",
+          "merge": "(l[7]+r[7])",
+          "update": "a*s[1]"
+        }
+      ],
+      "history": [
+        {
+          "features": [
+            "Q(x)",
+            "length(x)"
+          ],
+          "status": "no_closed_rules",
+          "added": "Q(-x)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)"
+          ],
+          "status": "no_closed_rules",
+          "added": "Q(x+1)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)"
+          ],
+          "status": "no_closed_rules",
+          "added": "Q(x+2)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)"
+          ],
+          "status": "no_closed_rules",
+          "added": "Q(x+1)-Q(x)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)"
+          ],
+          "status": "no_closed_rules",
+          "added": "Q(x+2)-2Q(x+1)+Q(x)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)"
+          ],
+          "status": "no_closed_rules",
+          "added": "Q(S++x)-Q(S)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)",
+            "Q(S++x)-Q(S)"
+          ],
+          "status": "accepted"
+        }
+      ],
+      "catalog_size": 17,
+      "selected": [
+        "Q(x)",
+        "length(x)",
+        "Q(-x)",
+        "Q(x+1)",
+        "Q(x+2)",
+        "Q(x+1)-Q(x)",
+        "Q(x+2)-2Q(x+1)+Q(x)",
+        "Q(S++x)-Q(S)"
+      ],
+      "exhaustive": {
+        "checks": 6552,
+        "errors": 0,
+        "first": null,
+        "lists": 39,
+        "tags": 17,
+        "ms": 19,
+        "calls": 2194,
+        "items": 13108
+      },
+      "eval": {
+        "queries": 192,
+        "correct": 192,
+        "updates": 192,
+        "leaf_calls": 0,
+        "leaf_items": 0,
+        "ms": 12
+      },
+      "job_ms": 706
+    },
+    {
+      "task": "mts-cover",
+      "seed": 411,
+      "arm": "failure",
+      "status": "accepted",
+      "fit_ms": 656,
+      "guard_ms": 4,
+      "guard_checks": 384,
+      "guard_errors": 0,
+      "fit_calls": 1359,
+      "fit_items": 16779,
+      "guard_calls": 464,
+      "guard_items": 20770,
+      "counters": {
+        "calls": 4017,
+        "items": 50657,
+        "requested_calls": 26269,
+        "requested_items": 291447,
+        "generated": 23226,
+        "rounds": 2,
+        "total_rounds": 8
+      },
+      "initial_features": [
+        "Q(x)",
+        "length(x)",
+        "Q(-x)",
+        "Q(x+1)",
+        "Q(x+2)",
+        "Q(x+1)-Q(x)",
+        "Q(x+2)-2Q(x+1)+Q(x)",
+        "Q(S++x)-Q(S)"
+      ],
+      "rules": [
+        {
+          "j": 0,
+          "feature": "Q(x)",
+          "merge": "max(r[0],(l[0]+r[7]))",
+          "update": "max(a,a*s[1])"
+        },
+        {
+          "j": 1,
+          "feature": "length(x)",
+          "merge": "(l[1]+r[1])",
+          "update": "s[1]"
+        },
+        {
+          "j": 7,
+          "feature": "Q(S++x)-Q(S)",
+          "merge": "(l[7]+r[7])",
+          "update": "a*s[1]"
+        }
+      ],
+      "history": [
+        {
+          "features": [
+            "Q(x)",
+            "length(x)"
+          ],
+          "status": "no_closed_rules",
+          "witnesses": 0,
+          "splits": 0,
+          "added": "Q(-x)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)"
+          ],
+          "status": "no_closed_rules",
+          "witnesses": 0,
+          "splits": 0,
+          "added": "Q(x+1)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)"
+          ],
+          "status": "no_closed_rules",
+          "witnesses": 0,
+          "splits": 0,
+          "added": "Q(x+2)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)"
+          ],
+          "status": "no_closed_rules",
+          "witnesses": 0,
+          "splits": 0,
+          "added": "Q(x+1)-Q(x)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)"
+          ],
+          "status": "no_closed_rules",
+          "witnesses": 0,
+          "splits": 0,
+          "added": "Q(x+2)-2Q(x+1)+Q(x)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)"
+          ],
+          "status": "no_closed_rules",
+          "witnesses": 0,
+          "splits": 0,
+          "added": "Q(S++x)-Q(S)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)",
+            "Q(S++x)-Q(S)"
+          ],
+          "status": "accepted"
+        }
+      ],
+      "catalog_size": 17,
+      "selected": [
+        "Q(x)",
+        "length(x)",
+        "Q(-x)",
+        "Q(x+1)",
+        "Q(x+2)",
+        "Q(x+1)-Q(x)",
+        "Q(x+2)-2Q(x+1)+Q(x)",
+        "Q(S++x)-Q(S)"
+      ],
+      "exhaustive": {
+        "checks": 6552,
+        "errors": 0,
+        "first": null,
+        "lists": 39,
+        "tags": 17,
+        "ms": 9,
+        "calls": 2194,
+        "items": 13108
+      },
+      "eval": {
+        "queries": 192,
+        "correct": 192,
+        "updates": 192,
+        "leaf_calls": 0,
+        "leaf_items": 0,
+        "ms": 9
+      },
+      "job_ms": 678
+    },
+    {
+      "task": "mss-neg",
+      "seed": 411,
+      "arm": "fixed",
+      "status": "accepted",
+      "fit_ms": 1685,
+      "guard_ms": 15,
+      "guard_checks": 896,
+      "guard_errors": 0,
+      "fit_calls": 2998,
+      "fit_items": 39006,
+      "guard_calls": 1207,
+      "guard_items": 54914,
+      "counters": {
+        "calls": 8514,
+        "items": 122064,
+        "requested_calls": 55553,
+        "requested_items": 636680,
+        "generated": 39588,
+        "rounds": 2,
+        "total_rounds": 19
+      },
+      "initial_features": [
+        "Q(x)",
+        "length(x)",
+        "Q(-x)",
+        "Q(x+1)",
+        "Q(x+2)",
+        "Q(x+1)-Q(x)",
+        "Q(x+2)-2Q(x+1)+Q(x)",
+        "Q(S++x)-Q(S)",
+        "Q(x++S)-Q(S)",
+        "Q(S++x++S)-Q(S,S)",
+        "Q(S++-x)-Q(S)",
+        "Q(-x++S)-Q(S)"
+      ],
+      "rules": [
+        {
+          "j": 0,
+          "feature": "Q(x)",
+          "merge": "max(max(l[0],r[0]),(r[7]+l[8]))",
+          "update": "s[2]"
+        },
+        {
+          "j": 2,
+          "feature": "Q(-x)",
+          "merge": "max(max(l[2],r[2]),(r[12]+l[13]))",
+          "update": "s[0]"
+        },
+        {
+          "j": 7,
+          "feature": "Q(S++x)-Q(S)",
+          "merge": "max((r[7]+l[9]),l[7])",
+          "update": "s[12]"
+        },
+        {
+          "j": 8,
+          "feature": "Q(x++S)-Q(S)",
+          "merge": "max(r[8],(l[8]+r[9]))",
+          "update": "s[13]"
+        },
+        {
+          "j": 9,
+          "feature": "Q(S++x++S)-Q(S,S)",
+          "merge": "(l[9]+r[9])",
+          "update": "-(s[9])"
+        },
+        {
+          "j": 12,
+          "feature": "Q(S++-x)-Q(S)",
+          "merge": "max((r[12]+-(l[9])),l[12])",
+          "update": "s[7]"
+        },
+        {
+          "j": 13,
+          "feature": "Q(-x++S)-Q(S)",
+          "merge": "max(r[13],(l[13]+-(r[9])))",
+          "update": "s[8]"
+        }
+      ],
+      "history": [
+        {
+          "features": [
+            "Q(x)",
+            "length(x)"
+          ],
+          "status": "no_closed_rules",
+          "added": "Q(-x)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)"
+          ],
+          "status": "no_closed_rules",
+          "added": "Q(x+1)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)"
+          ],
+          "status": "no_closed_rules",
+          "added": "Q(x+2)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)"
+          ],
+          "status": "no_closed_rules",
+          "added": "Q(x+1)-Q(x)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)"
+          ],
+          "status": "no_closed_rules",
+          "added": "Q(x+2)-2Q(x+1)+Q(x)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)"
+          ],
+          "status": "no_closed_rules",
+          "added": "Q(S++x)-Q(S)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)",
+            "Q(S++x)-Q(S)"
+          ],
+          "status": "no_closed_rules",
+          "added": "Q(x++S)-Q(S)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)",
+            "Q(S++x)-Q(S)",
+            "Q(x++S)-Q(S)"
+          ],
+          "status": "no_closed_rules",
+          "added": "Q(S++x++S)-Q(S,S)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)",
+            "Q(S++x)-Q(S)",
+            "Q(x++S)-Q(S)",
+            "Q(S++x++S)-Q(S,S)"
+          ],
+          "status": "no_closed_rules",
+          "added": "Q(-S++x)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)",
+            "Q(S++x)-Q(S)",
+            "Q(x++S)-Q(S)",
+            "Q(S++x++S)-Q(S,S)",
+            "Q(-S++x)"
+          ],
+          "status": "no_closed_rules",
+          "added": "Q(-S,-S++x)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)",
+            "Q(S++x)-Q(S)",
+            "Q(x++S)-Q(S)",
+            "Q(S++x++S)-Q(S,S)",
+            "Q(-S++x)",
+            "Q(-S,-S++x)"
+          ],
+          "status": "no_closed_rules",
+          "added": "Q(S++-x)-Q(S)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)",
+            "Q(S++x)-Q(S)",
+            "Q(x++S)-Q(S)",
+            "Q(S++x++S)-Q(S,S)",
+            "Q(-S++x)",
+            "Q(-S,-S++x)",
+            "Q(S++-x)-Q(S)"
+          ],
+          "status": "no_closed_rules",
+          "added": "Q(-x++S)-Q(S)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)",
+            "Q(S++x)-Q(S)",
+            "Q(x++S)-Q(S)",
+            "Q(S++x++S)-Q(S,S)",
+            "Q(-S++x)",
+            "Q(-S,-S++x)",
+            "Q(S++-x)-Q(S)",
+            "Q(-x++S)-Q(S)"
+          ],
+          "status": "accepted"
+        }
+      ],
+      "catalog_size": 17,
+      "selected": [
+        "Q(x)",
+        "length(x)",
+        "Q(-x)",
+        "Q(x+1)",
+        "Q(x+2)",
+        "Q(x+1)-Q(x)",
+        "Q(x+2)-2Q(x+1)+Q(x)",
+        "Q(S++x)-Q(S)",
+        "Q(x++S)-Q(S)",
+        "Q(S++x++S)-Q(S,S)",
+        "Q(-S++x)",
+        "Q(-S,-S++x)",
+        "Q(S++-x)-Q(S)",
+        "Q(-x++S)-Q(S)"
+      ],
+      "exhaustive": {
+        "checks": 10920,
+        "errors": 0,
+        "first": null,
+        "lists": 39,
+        "tags": 1,
+        "ms": 20,
+        "calls": 4308,
+        "items": 28141
+      },
+      "eval": {
+        "queries": 192,
+        "correct": 192,
+        "updates": 192,
+        "leaf_calls": 1,
+        "leaf_items": 3,
+        "ms": 15
+      },
+      "job_ms": 1735
+    },
+    {
+      "task": "mss-neg",
+      "seed": 411,
+      "arm": "failure",
+      "status": "accepted",
+      "fit_ms": 1674,
+      "guard_ms": 13,
+      "guard_checks": 896,
+      "guard_errors": 0,
+      "fit_calls": 2998,
+      "fit_items": 39006,
+      "guard_calls": 1207,
+      "guard_items": 54914,
+      "counters": {
+        "calls": 8514,
+        "items": 122064,
+        "requested_calls": 94602,
+        "requested_items": 1082830,
+        "generated": 39588,
+        "rounds": 2,
+        "total_rounds": 19
+      },
+      "initial_features": [
+        "Q(x)",
+        "length(x)",
+        "Q(-x)",
+        "Q(x+1)",
+        "Q(x+2)",
+        "Q(x+1)-Q(x)",
+        "Q(x+2)-2Q(x+1)+Q(x)",
+        "Q(S++x)-Q(S)",
+        "Q(x++S)-Q(S)",
+        "Q(S++x++S)-Q(S,S)",
+        "Q(S++-x)-Q(S)",
+        "Q(-x++S)-Q(S)"
+      ],
+      "rules": [
+        {
+          "j": 0,
+          "feature": "Q(x)",
+          "merge": "max(max(l[0],r[0]),(r[7]+l[8]))",
+          "update": "s[2]"
+        },
+        {
+          "j": 2,
+          "feature": "Q(-x)",
+          "merge": "max(max(l[2],r[2]),(r[12]+l[13]))",
+          "update": "s[0]"
+        },
+        {
+          "j": 7,
+          "feature": "Q(S++x)-Q(S)",
+          "merge": "max((r[7]+l[9]),l[7])",
+          "update": "s[12]"
+        },
+        {
+          "j": 8,
+          "feature": "Q(x++S)-Q(S)",
+          "merge": "max(r[8],(l[8]+r[9]))",
+          "update": "s[13]"
+        },
+        {
+          "j": 9,
+          "feature": "Q(S++x++S)-Q(S,S)",
+          "merge": "(l[9]+r[9])",
+          "update": "-(s[9])"
+        },
+        {
+          "j": 12,
+          "feature": "Q(S++-x)-Q(S)",
+          "merge": "max((r[12]+-(l[9])),l[12])",
+          "update": "s[7]"
+        },
+        {
+          "j": 13,
+          "feature": "Q(-x++S)-Q(S)",
+          "merge": "max(r[13],(l[13]+-(r[9])))",
+          "update": "s[8]"
+        }
+      ],
+      "history": [
+        {
+          "features": [
+            "Q(x)",
+            "length(x)"
+          ],
+          "status": "no_closed_rules",
+          "witnesses": 18,
+          "splits": 18,
+          "added": "Q(-x)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)"
+          ],
+          "status": "no_closed_rules",
+          "witnesses": 0,
+          "splits": 0,
+          "added": "Q(x+1)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)"
+          ],
+          "status": "no_closed_rules",
+          "witnesses": 0,
+          "splits": 0,
+          "added": "Q(x+2)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)"
+          ],
+          "status": "no_closed_rules",
+          "witnesses": 0,
+          "splits": 0,
+          "added": "Q(x+1)-Q(x)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)"
+          ],
+          "status": "no_closed_rules",
+          "witnesses": 0,
+          "splits": 0,
+          "added": "Q(x+2)-2Q(x+1)+Q(x)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)"
+          ],
+          "status": "no_closed_rules",
+          "witnesses": 0,
+          "splits": 0,
+          "added": "Q(S++x)-Q(S)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)",
+            "Q(S++x)-Q(S)"
+          ],
+          "status": "no_closed_rules",
+          "witnesses": 0,
+          "splits": 0,
+          "added": "Q(x++S)-Q(S)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)",
+            "Q(S++x)-Q(S)",
+            "Q(x++S)-Q(S)"
+          ],
+          "status": "no_closed_rules",
+          "witnesses": 0,
+          "splits": 0,
+          "added": "Q(S++x++S)-Q(S,S)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)",
+            "Q(S++x)-Q(S)",
+            "Q(x++S)-Q(S)",
+            "Q(S++x++S)-Q(S,S)"
+          ],
+          "status": "no_closed_rules",
+          "witnesses": 0,
+          "splits": 0,
+          "added": "Q(-S++x)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)",
+            "Q(S++x)-Q(S)",
+            "Q(x++S)-Q(S)",
+            "Q(S++x++S)-Q(S,S)",
+            "Q(-S++x)"
+          ],
+          "status": "no_closed_rules",
+          "witnesses": 0,
+          "splits": 0,
+          "added": "Q(-S,-S++x)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)",
+            "Q(S++x)-Q(S)",
+            "Q(x++S)-Q(S)",
+            "Q(S++x++S)-Q(S,S)",
+            "Q(-S++x)",
+            "Q(-S,-S++x)"
+          ],
+          "status": "no_closed_rules",
+          "witnesses": 0,
+          "splits": 0,
+          "added": "Q(S++-x)-Q(S)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)",
+            "Q(S++x)-Q(S)",
+            "Q(x++S)-Q(S)",
+            "Q(S++x++S)-Q(S,S)",
+            "Q(-S++x)",
+            "Q(-S,-S++x)",
+            "Q(S++-x)-Q(S)"
+          ],
+          "status": "no_closed_rules",
+          "witnesses": 0,
+          "splits": 0,
+          "added": "Q(-x++S)-Q(S)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)",
+            "Q(S++x)-Q(S)",
+            "Q(x++S)-Q(S)",
+            "Q(S++x++S)-Q(S,S)",
+            "Q(-S++x)",
+            "Q(-S,-S++x)",
+            "Q(S++-x)-Q(S)",
+            "Q(-x++S)-Q(S)"
+          ],
+          "status": "accepted"
+        }
+      ],
+      "catalog_size": 17,
+      "selected": [
+        "Q(x)",
+        "length(x)",
+        "Q(-x)",
+        "Q(x+1)",
+        "Q(x+2)",
+        "Q(x+1)-Q(x)",
+        "Q(x+2)-2Q(x+1)+Q(x)",
+        "Q(S++x)-Q(S)",
+        "Q(x++S)-Q(S)",
+        "Q(S++x++S)-Q(S,S)",
+        "Q(-S++x)",
+        "Q(-S,-S++x)",
+        "Q(S++-x)-Q(S)",
+        "Q(-x++S)-Q(S)"
+      ],
+      "exhaustive": {
+        "checks": 10920,
+        "errors": 0,
+        "first": null,
+        "lists": 39,
+        "tags": 1,
+        "ms": 21,
+        "calls": 4308,
+        "items": 28141
+      },
+      "eval": {
+        "queries": 192,
+        "correct": 192,
+        "updates": 192,
+        "leaf_calls": 1,
+        "leaf_items": 3,
+        "ms": 16
+      },
+      "job_ms": 1724
+    },
+    {
+      "task": "mss-neg",
+      "seed": 411,
+      "arm": "eager",
+      "status": "accepted",
+      "fit_ms": 387,
+      "guard_ms": 16,
+      "guard_checks": 1024,
+      "guard_errors": 0,
+      "fit_calls": 3451,
+      "fit_items": 46238,
+      "guard_calls": 1313,
+      "guard_items": 60573,
+      "counters": {
+        "calls": 9070,
+        "items": 134943,
+        "requested_calls": 19878,
+        "requested_items": 231447,
+        "generated": 8958,
+        "rounds": 2,
+        "total_rounds": 2
+      },
+      "initial_features": [
+        "Q(x)",
+        "length(x)",
+        "Q(-x)",
+        "Q(x+1)",
+        "Q(x+2)",
+        "Q(x+1)-Q(x)",
+        "Q(x+2)-2Q(x+1)+Q(x)",
+        "Q(S++x)-Q(S)",
+        "Q(x++S)-Q(S)",
+        "Q(S++x++S)-Q(S,S)",
+        "Q(S++-x)-Q(S)",
+        "Q(-x++S)-Q(S)",
+        "Q(S++-x++S)-Q(S,S)"
+      ],
+      "rules": [
+        {
+          "j": 0,
+          "feature": "Q(x)",
+          "merge": "max(max(l[0],r[0]),(r[7]+l[8]))",
+          "update": "s[2]"
+        },
+        {
+          "j": 2,
+          "feature": "Q(-x)",
+          "merge": "max(max(l[2],r[2]),(r[12]+l[13]))",
+          "update": "s[0]"
+        },
+        {
+          "j": 7,
+          "feature": "Q(S++x)-Q(S)",
+          "merge": "max((r[7]+l[9]),l[7])",
+          "update": "s[12]"
+        },
+        {
+          "j": 8,
+          "feature": "Q(x++S)-Q(S)",
+          "merge": "max(r[8],(l[8]+r[9]))",
+          "update": "s[13]"
+        },
+        {
+          "j": 9,
+          "feature": "Q(S++x++S)-Q(S,S)",
+          "merge": "(l[9]+r[9])",
+          "update": "s[14]"
+        },
+        {
+          "j": 12,
+          "feature": "Q(S++-x)-Q(S)",
+          "merge": "max((r[12]+l[14]),l[12])",
+          "update": "s[7]"
+        },
+        {
+          "j": 13,
+          "feature": "Q(-x++S)-Q(S)",
+          "merge": "max(r[13],(l[13]+r[14]))",
+          "update": "s[8]"
+        },
+        {
+          "j": 14,
+          "feature": "Q(S++-x++S)-Q(S,S)",
+          "merge": "(l[14]+r[14])",
+          "update": "s[9]"
+        }
+      ],
+      "history": [
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)",
+            "Q(S++x)-Q(S)",
+            "Q(x++S)-Q(S)",
+            "Q(S++x++S)-Q(S,S)",
+            "Q(-S++x)",
+            "Q(-S,-S++x)",
+            "Q(S++-x)-Q(S)",
+            "Q(-x++S)-Q(S)",
+            "Q(S++-x++S)-Q(S,S)",
+            "Q(-S++-x)",
+            "Q(-S,-S++-x)"
+          ],
+          "status": "accepted"
+        }
+      ],
+      "catalog_size": 17,
+      "selected": [
+        "Q(x)",
+        "length(x)",
+        "Q(-x)",
+        "Q(x+1)",
+        "Q(x+2)",
+        "Q(x+1)-Q(x)",
+        "Q(x+2)-2Q(x+1)+Q(x)",
+        "Q(S++x)-Q(S)",
+        "Q(x++S)-Q(S)",
+        "Q(S++x++S)-Q(S,S)",
+        "Q(-S++x)",
+        "Q(-S,-S++x)",
+        "Q(S++-x)-Q(S)",
+        "Q(-x++S)-Q(S)",
+        "Q(S++-x++S)-Q(S,S)",
+        "Q(-S++-x)",
+        "Q(-S,-S++-x)"
+      ],
+      "exhaustive": {
+        "checks": 12480,
+        "errors": 0,
+        "first": null,
+        "lists": 39,
+        "tags": 1,
+        "ms": 23,
+        "calls": 4306,
+        "items": 28132
+      },
+      "eval": {
+        "queries": 192,
+        "correct": 192,
+        "updates": 192,
+        "leaf_calls": 0,
+        "leaf_items": 0,
+        "ms": 16
+      },
+      "job_ms": 442
+    },
+    {
+      "task": "second_min-neg",
+      "seed": 411,
+      "arm": "failure",
+      "status": "accepted",
+      "fit_ms": 766,
+      "guard_ms": 12,
+      "guard_checks": 512,
+      "guard_errors": 0,
+      "fit_calls": 2697,
+      "fit_items": 36060,
+      "guard_calls": 690,
+      "guard_items": 32250,
+      "counters": {
+        "calls": 5544,
+        "items": 81312,
+        "requested_calls": 67182,
+        "requested_items": 808810,
+        "generated": 24780,
+        "rounds": 2,
+        "total_rounds": 13
+      },
+      "initial_features": [
+        "Q(x)",
+        "length(x)",
+        "Q(-x)",
+        "Q(x+1)",
+        "Q(x+2)",
+        "Q(x+1)-Q(x)",
+        "Q(x+2)-2Q(x+1)+Q(x)",
+        "Q(S++x)-Q(S)",
+        "Q(S++x++S)-Q(S,S)",
+        "Q(-S++x)",
+        "Q(-S++-x)"
+      ],
+      "rules": [
+        {
+          "j": 0,
+          "feature": "Q(x)",
+          "merge": "max(min(r[0],l[10]),min(l[0],r[10]))",
+          "update": "s[2]"
+        },
+        {
+          "j": 2,
+          "feature": "Q(-x)",
+          "merge": "max(min(l[2],r[11]),min(r[2],l[11]))",
+          "update": "s[0]"
+        },
+        {
+          "j": 10,
+          "feature": "Q(-S++x)",
+          "merge": "min(l[10],r[10])",
+          "update": "s[11]"
+        },
+        {
+          "j": 11,
+          "feature": "Q(-S++-x)",
+          "merge": "min(l[11],r[11])",
+          "update": "s[10]"
+        }
+      ],
+      "history": [
+        {
+          "features": [
+            "Q(x)",
+            "length(x)"
+          ],
+          "status": "no_closed_rules",
+          "witnesses": 27,
+          "splits": 27,
+          "added": "Q(-x)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)"
+          ],
+          "status": "no_closed_rules",
+          "witnesses": 0,
+          "splits": 0,
+          "added": "Q(x+1)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)"
+          ],
+          "status": "no_closed_rules",
+          "witnesses": 0,
+          "splits": 0,
+          "added": "Q(x+2)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)"
+          ],
+          "status": "no_closed_rules",
+          "witnesses": 0,
+          "splits": 0,
+          "added": "Q(x+1)-Q(x)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)"
+          ],
+          "status": "no_closed_rules",
+          "witnesses": 0,
+          "splits": 0,
+          "added": "Q(x+2)-2Q(x+1)+Q(x)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)"
+          ],
+          "status": "no_closed_rules",
+          "witnesses": 0,
+          "splits": 0,
+          "added": "Q(S++x)-Q(S)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)",
+            "Q(S++x)-Q(S)"
+          ],
+          "status": "no_closed_rules",
+          "witnesses": 0,
+          "splits": 0,
+          "added": "Q(x++S)-Q(S)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)",
+            "Q(S++x)-Q(S)",
+            "Q(x++S)-Q(S)"
+          ],
+          "status": "no_closed_rules",
+          "witnesses": 0,
+          "splits": 0,
+          "added": "Q(S++x++S)-Q(S,S)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)",
+            "Q(S++x)-Q(S)",
+            "Q(x++S)-Q(S)",
+            "Q(S++x++S)-Q(S,S)"
+          ],
+          "status": "no_closed_rules",
+          "witnesses": 0,
+          "splits": 0,
+          "added": "Q(-S++x)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)",
+            "Q(S++x)-Q(S)",
+            "Q(x++S)-Q(S)",
+            "Q(S++x++S)-Q(S,S)",
+            "Q(-S++x)"
+          ],
+          "status": "no_closed_rules",
+          "witnesses": 1,
+          "splits": 1,
+          "added": "Q(-S++-x)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)",
+            "Q(S++x)-Q(S)",
+            "Q(x++S)-Q(S)",
+            "Q(S++x++S)-Q(S,S)",
+            "Q(-S++x)",
+            "Q(-S++-x)"
+          ],
+          "status": "accepted"
+        }
+      ],
+      "catalog_size": 17,
+      "selected": [
+        "Q(x)",
+        "length(x)",
+        "Q(-x)",
+        "Q(x+1)",
+        "Q(x+2)",
+        "Q(x+1)-Q(x)",
+        "Q(x+2)-2Q(x+1)+Q(x)",
+        "Q(S++x)-Q(S)",
+        "Q(x++S)-Q(S)",
+        "Q(S++x++S)-Q(S,S)",
+        "Q(-S++x)",
+        "Q(-S++-x)"
+      ],
+      "exhaustive": {
+        "checks": 6240,
+        "errors": 0,
+        "first": null,
+        "lists": 39,
+        "tags": 1,
+        "ms": 15,
+        "calls": 2154,
+        "items": 12997
+      },
+      "eval": {
+        "queries": 192,
+        "correct": 192,
+        "updates": 192,
+        "leaf_calls": 3,
+        "leaf_items": 5,
+        "ms": 10
+      },
+      "job_ms": 803
+    },
+    {
+      "task": "second_min-neg",
+      "seed": 411,
+      "arm": "eager",
+      "status": "accepted",
+      "fit_ms": 302,
+      "guard_ms": 9,
+      "guard_checks": 512,
+      "guard_errors": 0,
+      "fit_calls": 3569,
+      "fit_items": 49774,
+      "guard_calls": 690,
+      "guard_items": 32250,
+      "counters": {
+        "calls": 6416,
+        "items": 95026,
+        "requested_calls": 13590,
+        "requested_items": 163340,
+        "generated": 9258,
+        "rounds": 2,
+        "total_rounds": 2
+      },
+      "initial_features": [
+        "Q(x)",
+        "length(x)",
+        "Q(-x)",
+        "Q(x+1)",
+        "Q(x+2)",
+        "Q(x+1)-Q(x)",
+        "Q(x+2)-2Q(x+1)+Q(x)",
+        "Q(S++x)-Q(S)",
+        "Q(S++x++S)-Q(S,S)",
+        "Q(-S++x)",
+        "Q(-S,-S++x)",
+        "Q(S++-x)-Q(S)",
+        "Q(S++-x++S)-Q(S,S)",
+        "Q(-S++-x)"
+      ],
+      "rules": [
+        {
+          "j": 0,
+          "feature": "Q(x)",
+          "merge": "max(min(r[0],l[10]),min(l[0],r[10]))",
+          "update": "s[2]"
+        },
+        {
+          "j": 2,
+          "feature": "Q(-x)",
+          "merge": "max(min(l[2],r[15]),min(r[2],l[15]))",
+          "update": "s[0]"
+        },
+        {
+          "j": 10,
+          "feature": "Q(-S++x)",
+          "merge": "min(l[10],r[10])",
+          "update": "s[15]"
+        },
+        {
+          "j": 15,
+          "feature": "Q(-S++-x)",
+          "merge": "min(l[15],r[15])",
+          "update": "s[10]"
+        }
+      ],
+      "history": [
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)",
+            "Q(S++x)-Q(S)",
+            "Q(x++S)-Q(S)",
+            "Q(S++x++S)-Q(S,S)",
+            "Q(-S++x)",
+            "Q(-S,-S++x)",
+            "Q(S++-x)-Q(S)",
+            "Q(-x++S)-Q(S)",
+            "Q(S++-x++S)-Q(S,S)",
+            "Q(-S++-x)",
+            "Q(-S,-S++-x)"
+          ],
+          "status": "accepted"
+        }
+      ],
+      "catalog_size": 17,
+      "selected": [
+        "Q(x)",
+        "length(x)",
+        "Q(-x)",
+        "Q(x+1)",
+        "Q(x+2)",
+        "Q(x+1)-Q(x)",
+        "Q(x+2)-2Q(x+1)+Q(x)",
+        "Q(S++x)-Q(S)",
+        "Q(x++S)-Q(S)",
+        "Q(S++x++S)-Q(S,S)",
+        "Q(-S++x)",
+        "Q(-S,-S++x)",
+        "Q(S++-x)-Q(S)",
+        "Q(-x++S)-Q(S)",
+        "Q(S++-x++S)-Q(S,S)",
+        "Q(-S++-x)",
+        "Q(-S,-S++-x)"
+      ],
+      "exhaustive": {
+        "checks": 6240,
+        "errors": 0,
+        "first": null,
+        "lists": 39,
+        "tags": 1,
+        "ms": 11,
+        "calls": 2154,
+        "items": 12997
+      },
+      "eval": {
+        "queries": 192,
+        "correct": 192,
+        "updates": 192,
+        "leaf_calls": 3,
+        "leaf_items": 5,
+        "ms": 10
+      },
+      "job_ms": 332
+    },
+    {
+      "task": "second_min-neg",
+      "seed": 411,
+      "arm": "fixed",
+      "status": "accepted",
+      "fit_ms": 1733,
+      "guard_ms": 9,
+      "guard_checks": 512,
+      "guard_errors": 0,
+      "fit_calls": 3412,
+      "fit_items": 47158,
+      "guard_calls": 690,
+      "guard_items": 32250,
+      "counters": {
+        "calls": 6259,
+        "items": 92410,
+        "requested_calls": 64278,
+        "requested_items": 784652,
+        "generated": 52644,
+        "rounds": 2,
+        "total_rounds": 21
+      },
+      "initial_features": [
+        "Q(x)",
+        "length(x)",
+        "Q(-x)",
+        "Q(x+1)",
+        "Q(x+2)",
+        "Q(x+1)-Q(x)",
+        "Q(x+2)-2Q(x+1)+Q(x)",
+        "Q(S++x)-Q(S)",
+        "Q(S++x++S)-Q(S,S)",
+        "Q(-S++x)",
+        "Q(-S,-S++x)",
+        "Q(S++-x)-Q(S)",
+        "Q(S++-x++S)-Q(S,S)",
+        "Q(-S++-x)"
+      ],
+      "rules": [
+        {
+          "j": 0,
+          "feature": "Q(x)",
+          "merge": "max(min(r[0],l[10]),min(l[0],r[10]))",
+          "update": "s[2]"
+        },
+        {
+          "j": 2,
+          "feature": "Q(-x)",
+          "merge": "max(min(l[2],r[15]),min(r[2],l[15]))",
+          "update": "s[0]"
+        },
+        {
+          "j": 10,
+          "feature": "Q(-S++x)",
+          "merge": "min(l[10],r[10])",
+          "update": "s[15]"
+        },
+        {
+          "j": 15,
+          "feature": "Q(-S++-x)",
+          "merge": "min(l[15],r[15])",
+          "update": "s[10]"
+        }
+      ],
+      "history": [
+        {
+          "features": [
+            "Q(x)",
+            "length(x)"
+          ],
+          "status": "no_closed_rules",
+          "added": "Q(-x)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)"
+          ],
+          "status": "no_closed_rules",
+          "added": "Q(x+1)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)"
+          ],
+          "status": "no_closed_rules",
+          "added": "Q(x+2)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)"
+          ],
+          "status": "no_closed_rules",
+          "added": "Q(x+1)-Q(x)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)"
+          ],
+          "status": "no_closed_rules",
+          "added": "Q(x+2)-2Q(x+1)+Q(x)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)"
+          ],
+          "status": "no_closed_rules",
+          "added": "Q(S++x)-Q(S)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)",
+            "Q(S++x)-Q(S)"
+          ],
+          "status": "no_closed_rules",
+          "added": "Q(x++S)-Q(S)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)",
+            "Q(S++x)-Q(S)",
+            "Q(x++S)-Q(S)"
+          ],
+          "status": "no_closed_rules",
+          "added": "Q(S++x++S)-Q(S,S)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)",
+            "Q(S++x)-Q(S)",
+            "Q(x++S)-Q(S)",
+            "Q(S++x++S)-Q(S,S)"
+          ],
+          "status": "no_closed_rules",
+          "added": "Q(-S++x)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)",
+            "Q(S++x)-Q(S)",
+            "Q(x++S)-Q(S)",
+            "Q(S++x++S)-Q(S,S)",
+            "Q(-S++x)"
+          ],
+          "status": "no_closed_rules",
+          "added": "Q(-S,-S++x)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)",
+            "Q(S++x)-Q(S)",
+            "Q(x++S)-Q(S)",
+            "Q(S++x++S)-Q(S,S)",
+            "Q(-S++x)",
+            "Q(-S,-S++x)"
+          ],
+          "status": "no_closed_rules",
+          "added": "Q(S++-x)-Q(S)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)",
+            "Q(S++x)-Q(S)",
+            "Q(x++S)-Q(S)",
+            "Q(S++x++S)-Q(S,S)",
+            "Q(-S++x)",
+            "Q(-S,-S++x)",
+            "Q(S++-x)-Q(S)"
+          ],
+          "status": "no_closed_rules",
+          "added": "Q(-x++S)-Q(S)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)",
+            "Q(S++x)-Q(S)",
+            "Q(x++S)-Q(S)",
+            "Q(S++x++S)-Q(S,S)",
+            "Q(-S++x)",
+            "Q(-S,-S++x)",
+            "Q(S++-x)-Q(S)",
+            "Q(-x++S)-Q(S)"
+          ],
+          "status": "no_closed_rules",
+          "added": "Q(S++-x++S)-Q(S,S)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)",
+            "Q(S++x)-Q(S)",
+            "Q(x++S)-Q(S)",
+            "Q(S++x++S)-Q(S,S)",
+            "Q(-S++x)",
+            "Q(-S,-S++x)",
+            "Q(S++-x)-Q(S)",
+            "Q(-x++S)-Q(S)",
+            "Q(S++-x++S)-Q(S,S)"
+          ],
+          "status": "no_closed_rules",
+          "added": "Q(-S++-x)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)",
+            "Q(S++x)-Q(S)",
+            "Q(x++S)-Q(S)",
+            "Q(S++x++S)-Q(S,S)",
+            "Q(-S++x)",
+            "Q(-S,-S++x)",
+            "Q(S++-x)-Q(S)",
+            "Q(-x++S)-Q(S)",
+            "Q(S++-x++S)-Q(S,S)",
+            "Q(-S++-x)"
+          ],
+          "status": "accepted"
+        }
+      ],
+      "catalog_size": 17,
+      "selected": [
+        "Q(x)",
+        "length(x)",
+        "Q(-x)",
+        "Q(x+1)",
+        "Q(x+2)",
+        "Q(x+1)-Q(x)",
+        "Q(x+2)-2Q(x+1)+Q(x)",
+        "Q(S++x)-Q(S)",
+        "Q(x++S)-Q(S)",
+        "Q(S++x++S)-Q(S,S)",
+        "Q(-S++x)",
+        "Q(-S,-S++x)",
+        "Q(S++-x)-Q(S)",
+        "Q(-x++S)-Q(S)",
+        "Q(S++-x++S)-Q(S,S)",
+        "Q(-S++-x)"
+      ],
+      "exhaustive": {
+        "checks": 6240,
+        "errors": 0,
+        "first": null,
+        "lists": 39,
+        "tags": 1,
+        "ms": 11,
+        "calls": 2154,
+        "items": 12997
+      },
+      "eval": {
+        "queries": 192,
+        "correct": 192,
+        "updates": 192,
+        "leaf_calls": 3,
+        "leaf_items": 5,
+        "ms": 11
+      },
+      "job_ms": 1764
+    },
+    {
+      "task": "third_min-neg",
+      "seed": 411,
+      "arm": "eager",
+      "status": "accepted",
+      "fit_ms": 353,
+      "guard_ms": 15,
+      "guard_checks": 768,
+      "guard_errors": 0,
+      "fit_calls": 3598,
+      "fit_items": 49144,
+      "guard_calls": 1030,
+      "guard_items": 50191,
+      "counters": {
+        "calls": 7867,
+        "items": 120499,
+        "requested_calls": 16734,
+        "requested_items": 201380,
+        "generated": 10764,
+        "rounds": 2,
+        "total_rounds": 2
+      },
+      "initial_features": [
+        "Q(x)",
+        "length(x)",
+        "Q(-x)",
+        "Q(x+1)",
+        "Q(x+2)",
+        "Q(x+1)-Q(x)",
+        "Q(x+2)-2Q(x+1)+Q(x)",
+        "Q(S++x)-Q(S)",
+        "Q(S++x++S)-Q(S,S)",
+        "Q(-S++x)",
+        "Q(-S,-S++x)",
+        "Q(S++-x)-Q(S)",
+        "Q(S++-x++S)-Q(S,S)",
+        "Q(-S++-x)",
+        "Q(-S,-S++-x)"
+      ],
+      "rules": [
+        {
+          "j": 0,
+          "feature": "Q(x)",
+          "merge": "max(min(l[0],r[11]),min(r[0],l[11]),min(l[10],r[10]))",
+          "update": "s[2]"
+        },
+        {
+          "j": 2,
+          "feature": "Q(-x)",
+          "merge": "max(min(l[15],r[15]),min(r[2],l[16]),min(l[2],r[16]))",
+          "update": "s[0]"
+        },
+        {
+          "j": 10,
+          "feature": "Q(-S++x)",
+          "merge": "max(min(l[10],r[11]),min(r[10],l[11]))",
+          "update": "s[15]"
+        },
+        {
+          "j": 11,
+          "feature": "Q(-S,-S++x)",
+          "merge": "min(l[11],r[11])",
+          "update": "s[16]"
+        },
+        {
+          "j": 15,
+          "feature": "Q(-S++-x)",
+          "merge": "max(min(r[15],l[16]),min(l[15],r[16]))",
+          "update": "s[10]"
+        },
+        {
+          "j": 16,
+          "feature": "Q(-S,-S++-x)",
+          "merge": "min(l[16],r[16])",
+          "update": "s[11]"
+        }
+      ],
+      "history": [
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)",
+            "Q(S++x)-Q(S)",
+            "Q(x++S)-Q(S)",
+            "Q(S++x++S)-Q(S,S)",
+            "Q(-S++x)",
+            "Q(-S,-S++x)",
+            "Q(S++-x)-Q(S)",
+            "Q(-x++S)-Q(S)",
+            "Q(S++-x++S)-Q(S,S)",
+            "Q(-S++-x)",
+            "Q(-S,-S++-x)"
+          ],
+          "status": "accepted"
+        }
+      ],
+      "catalog_size": 17,
+      "selected": [
+        "Q(x)",
+        "length(x)",
+        "Q(-x)",
+        "Q(x+1)",
+        "Q(x+2)",
+        "Q(x+1)-Q(x)",
+        "Q(x+2)-2Q(x+1)+Q(x)",
+        "Q(S++x)-Q(S)",
+        "Q(x++S)-Q(S)",
+        "Q(S++x++S)-Q(S,S)",
+        "Q(-S++x)",
+        "Q(-S,-S++x)",
+        "Q(S++-x)-Q(S)",
+        "Q(-x++S)-Q(S)",
+        "Q(S++-x++S)-Q(S,S)",
+        "Q(-S++-x)",
+        "Q(-S,-S++-x)"
+      ],
+      "exhaustive": {
+        "checks": 9360,
+        "errors": 0,
+        "first": null,
+        "lists": 39,
+        "tags": 1,
+        "ms": 17,
+        "calls": 3239,
+        "items": 21164
+      },
+      "eval": {
+        "queries": 192,
+        "correct": 192,
+        "updates": 192,
+        "leaf_calls": 0,
+        "leaf_items": 0,
+        "ms": 14
+      },
+      "job_ms": 399
+    },
+    {
+      "task": "third_min-neg",
+      "seed": 411,
+      "arm": "fixed",
+      "status": "accepted",
+      "fit_ms": 2000,
+      "guard_ms": 15,
+      "guard_checks": 768,
+      "guard_errors": 0,
+      "fit_calls": 3598,
+      "fit_items": 49144,
+      "guard_calls": 1030,
+      "guard_items": 50191,
+      "counters": {
+        "calls": 7867,
+        "items": 120499,
+        "requested_calls": 74718,
+        "requested_items": 885416,
+        "generated": 59949,
+        "rounds": 2,
+        "total_rounds": 22
+      },
+      "initial_features": [
+        "Q(x)",
+        "length(x)",
+        "Q(-x)",
+        "Q(x+1)",
+        "Q(x+2)",
+        "Q(x+1)-Q(x)",
+        "Q(x+2)-2Q(x+1)+Q(x)",
+        "Q(S++x)-Q(S)",
+        "Q(S++x++S)-Q(S,S)",
+        "Q(-S++x)",
+        "Q(-S,-S++x)",
+        "Q(S++-x)-Q(S)",
+        "Q(S++-x++S)-Q(S,S)",
+        "Q(-S++-x)",
+        "Q(-S,-S++-x)"
+      ],
+      "rules": [
+        {
+          "j": 0,
+          "feature": "Q(x)",
+          "merge": "max(min(l[0],r[11]),min(r[0],l[11]),min(l[10],r[10]))",
+          "update": "s[2]"
+        },
+        {
+          "j": 2,
+          "feature": "Q(-x)",
+          "merge": "max(min(l[15],r[15]),min(r[2],l[16]),min(l[2],r[16]))",
+          "update": "s[0]"
+        },
+        {
+          "j": 10,
+          "feature": "Q(-S++x)",
+          "merge": "max(min(l[10],r[11]),min(r[10],l[11]))",
+          "update": "s[15]"
+        },
+        {
+          "j": 11,
+          "feature": "Q(-S,-S++x)",
+          "merge": "min(l[11],r[11])",
+          "update": "s[16]"
+        },
+        {
+          "j": 15,
+          "feature": "Q(-S++-x)",
+          "merge": "max(min(r[15],l[16]),min(l[15],r[16]))",
+          "update": "s[10]"
+        },
+        {
+          "j": 16,
+          "feature": "Q(-S,-S++-x)",
+          "merge": "min(l[16],r[16])",
+          "update": "s[11]"
+        }
+      ],
+      "history": [
+        {
+          "features": [
+            "Q(x)",
+            "length(x)"
+          ],
+          "status": "no_closed_rules",
+          "added": "Q(-x)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)"
+          ],
+          "status": "no_closed_rules",
+          "added": "Q(x+1)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)"
+          ],
+          "status": "no_closed_rules",
+          "added": "Q(x+2)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)"
+          ],
+          "status": "no_closed_rules",
+          "added": "Q(x+1)-Q(x)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)"
+          ],
+          "status": "no_closed_rules",
+          "added": "Q(x+2)-2Q(x+1)+Q(x)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)"
+          ],
+          "status": "no_closed_rules",
+          "added": "Q(S++x)-Q(S)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)",
+            "Q(S++x)-Q(S)"
+          ],
+          "status": "no_closed_rules",
+          "added": "Q(x++S)-Q(S)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)",
+            "Q(S++x)-Q(S)",
+            "Q(x++S)-Q(S)"
+          ],
+          "status": "no_closed_rules",
+          "added": "Q(S++x++S)-Q(S,S)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)",
+            "Q(S++x)-Q(S)",
+            "Q(x++S)-Q(S)",
+            "Q(S++x++S)-Q(S,S)"
+          ],
+          "status": "no_closed_rules",
+          "added": "Q(-S++x)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)",
+            "Q(S++x)-Q(S)",
+            "Q(x++S)-Q(S)",
+            "Q(S++x++S)-Q(S,S)",
+            "Q(-S++x)"
+          ],
+          "status": "no_closed_rules",
+          "added": "Q(-S,-S++x)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)",
+            "Q(S++x)-Q(S)",
+            "Q(x++S)-Q(S)",
+            "Q(S++x++S)-Q(S,S)",
+            "Q(-S++x)",
+            "Q(-S,-S++x)"
+          ],
+          "status": "no_closed_rules",
+          "added": "Q(S++-x)-Q(S)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)",
+            "Q(S++x)-Q(S)",
+            "Q(x++S)-Q(S)",
+            "Q(S++x++S)-Q(S,S)",
+            "Q(-S++x)",
+            "Q(-S,-S++x)",
+            "Q(S++-x)-Q(S)"
+          ],
+          "status": "no_closed_rules",
+          "added": "Q(-x++S)-Q(S)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)",
+            "Q(S++x)-Q(S)",
+            "Q(x++S)-Q(S)",
+            "Q(S++x++S)-Q(S,S)",
+            "Q(-S++x)",
+            "Q(-S,-S++x)",
+            "Q(S++-x)-Q(S)",
+            "Q(-x++S)-Q(S)"
+          ],
+          "status": "no_closed_rules",
+          "added": "Q(S++-x++S)-Q(S,S)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)",
+            "Q(S++x)-Q(S)",
+            "Q(x++S)-Q(S)",
+            "Q(S++x++S)-Q(S,S)",
+            "Q(-S++x)",
+            "Q(-S,-S++x)",
+            "Q(S++-x)-Q(S)",
+            "Q(-x++S)-Q(S)",
+            "Q(S++-x++S)-Q(S,S)"
+          ],
+          "status": "no_closed_rules",
+          "added": "Q(-S++-x)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)",
+            "Q(S++x)-Q(S)",
+            "Q(x++S)-Q(S)",
+            "Q(S++x++S)-Q(S,S)",
+            "Q(-S++x)",
+            "Q(-S,-S++x)",
+            "Q(S++-x)-Q(S)",
+            "Q(-x++S)-Q(S)",
+            "Q(S++-x++S)-Q(S,S)",
+            "Q(-S++-x)"
+          ],
+          "status": "no_closed_rules",
+          "added": "Q(-S,-S++-x)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)",
+            "Q(S++x)-Q(S)",
+            "Q(x++S)-Q(S)",
+            "Q(S++x++S)-Q(S,S)",
+            "Q(-S++x)",
+            "Q(-S,-S++x)",
+            "Q(S++-x)-Q(S)",
+            "Q(-x++S)-Q(S)",
+            "Q(S++-x++S)-Q(S,S)",
+            "Q(-S++-x)",
+            "Q(-S,-S++-x)"
+          ],
+          "status": "accepted"
+        }
+      ],
+      "catalog_size": 17,
+      "selected": [
+        "Q(x)",
+        "length(x)",
+        "Q(-x)",
+        "Q(x+1)",
+        "Q(x+2)",
+        "Q(x+1)-Q(x)",
+        "Q(x+2)-2Q(x+1)+Q(x)",
+        "Q(S++x)-Q(S)",
+        "Q(x++S)-Q(S)",
+        "Q(S++x++S)-Q(S,S)",
+        "Q(-S++x)",
+        "Q(-S,-S++x)",
+        "Q(S++-x)-Q(S)",
+        "Q(-x++S)-Q(S)",
+        "Q(S++-x++S)-Q(S,S)",
+        "Q(-S++-x)",
+        "Q(-S,-S++-x)"
+      ],
+      "exhaustive": {
+        "checks": 9360,
+        "errors": 0,
+        "first": null,
+        "lists": 39,
+        "tags": 1,
+        "ms": 18,
+        "calls": 3239,
+        "items": 21164
+      },
+      "eval": {
+        "queries": 192,
+        "correct": 192,
+        "updates": 192,
+        "leaf_calls": 0,
+        "leaf_items": 0,
+        "ms": 14
+      },
+      "job_ms": 2047
+    },
+    {
+      "task": "third_min-neg",
+      "seed": 411,
+      "arm": "failure",
+      "status": "accepted",
+      "fit_ms": 2118,
+      "guard_ms": 15,
+      "guard_checks": 768,
+      "guard_errors": 0,
+      "fit_calls": 3598,
+      "fit_items": 49144,
+      "guard_calls": 1030,
+      "guard_items": 50191,
+      "counters": {
+        "calls": 7867,
+        "items": 120499,
+        "requested_calls": 133434,
+        "requested_items": 1577794,
+        "generated": 60993,
+        "rounds": 2,
+        "total_rounds": 21
+      },
+      "initial_features": [
+        "Q(x)",
+        "length(x)",
+        "Q(-x)",
+        "Q(x+1)",
+        "Q(x+2)",
+        "Q(x+1)-Q(x)",
+        "Q(x+2)-2Q(x+1)+Q(x)",
+        "Q(S++x)-Q(S)",
+        "Q(S++x++S)-Q(S,S)",
+        "Q(-S++x)",
+        "Q(-S,-S++x)",
+        "Q(S++-x)-Q(S)",
+        "Q(S++-x++S)-Q(S,S)",
+        "Q(-S++-x)",
+        "Q(-S,-S++-x)"
+      ],
+      "rules": [
+        {
+          "j": 0,
+          "feature": "Q(x)",
+          "merge": "max(min(l[0],r[11]),min(r[0],l[11]),min(l[10],r[10]))",
+          "update": "s[2]"
+        },
+        {
+          "j": 2,
+          "feature": "Q(-x)",
+          "merge": "max(min(l[15],r[15]),min(r[2],l[16]),min(l[2],r[16]))",
+          "update": "s[0]"
+        },
+        {
+          "j": 10,
+          "feature": "Q(-S++x)",
+          "merge": "max(min(l[10],r[11]),min(r[10],l[11]))",
+          "update": "s[15]"
+        },
+        {
+          "j": 11,
+          "feature": "Q(-S,-S++x)",
+          "merge": "min(l[11],r[11])",
+          "update": "s[16]"
+        },
+        {
+          "j": 15,
+          "feature": "Q(-S++-x)",
+          "merge": "max(min(r[15],l[16]),min(l[15],r[16]))",
+          "update": "s[10]"
+        },
+        {
+          "j": 16,
+          "feature": "Q(-S,-S++-x)",
+          "merge": "min(l[16],r[16])",
+          "update": "s[11]"
+        }
+      ],
+      "history": [
+        {
+          "features": [
+            "Q(x)",
+            "length(x)"
+          ],
+          "status": "no_closed_rules",
+          "witnesses": 20,
+          "splits": 20,
+          "added": "Q(-x)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)"
+          ],
+          "status": "no_closed_rules",
+          "witnesses": 0,
+          "splits": 0,
+          "added": "Q(x+1)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)"
+          ],
+          "status": "no_closed_rules",
+          "witnesses": 0,
+          "splits": 0,
+          "added": "Q(x+2)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)"
+          ],
+          "status": "no_closed_rules",
+          "witnesses": 0,
+          "splits": 0,
+          "added": "Q(x+1)-Q(x)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)"
+          ],
+          "status": "no_closed_rules",
+          "witnesses": 0,
+          "splits": 0,
+          "added": "Q(x+2)-2Q(x+1)+Q(x)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)"
+          ],
+          "status": "no_closed_rules",
+          "witnesses": 0,
+          "splits": 0,
+          "added": "Q(S++x)-Q(S)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)",
+            "Q(S++x)-Q(S)"
+          ],
+          "status": "no_closed_rules",
+          "witnesses": 0,
+          "splits": 0,
+          "added": "Q(x++S)-Q(S)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)",
+            "Q(S++x)-Q(S)",
+            "Q(x++S)-Q(S)"
+          ],
+          "status": "no_closed_rules",
+          "witnesses": 0,
+          "splits": 0,
+          "added": "Q(S++x++S)-Q(S,S)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)",
+            "Q(S++x)-Q(S)",
+            "Q(x++S)-Q(S)",
+            "Q(S++x++S)-Q(S,S)"
+          ],
+          "status": "no_closed_rules",
+          "witnesses": 0,
+          "splits": 0,
+          "added": "Q(-S++x)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)",
+            "Q(S++x)-Q(S)",
+            "Q(x++S)-Q(S)",
+            "Q(S++x++S)-Q(S,S)",
+            "Q(-S++x)"
+          ],
+          "status": "no_closed_rules",
+          "witnesses": 1,
+          "splits": 1,
+          "added": "Q(-S++-x)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)",
+            "Q(S++x)-Q(S)",
+            "Q(x++S)-Q(S)",
+            "Q(S++x++S)-Q(S,S)",
+            "Q(-S++x)",
+            "Q(-S++-x)"
+          ],
+          "status": "no_closed_rules",
+          "witnesses": 0,
+          "splits": 0,
+          "added": "Q(-S,-S++x)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)",
+            "Q(S++x)-Q(S)",
+            "Q(x++S)-Q(S)",
+            "Q(S++x++S)-Q(S,S)",
+            "Q(-S++x)",
+            "Q(-S,-S++x)",
+            "Q(-S++-x)"
+          ],
+          "status": "no_closed_rules",
+          "witnesses": 0,
+          "splits": 0,
+          "added": "Q(S++-x)-Q(S)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)",
+            "Q(S++x)-Q(S)",
+            "Q(x++S)-Q(S)",
+            "Q(S++x++S)-Q(S,S)",
+            "Q(-S++x)",
+            "Q(-S,-S++x)",
+            "Q(S++-x)-Q(S)",
+            "Q(-S++-x)"
+          ],
+          "status": "no_closed_rules",
+          "witnesses": 0,
+          "splits": 0,
+          "added": "Q(-x++S)-Q(S)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)",
+            "Q(S++x)-Q(S)",
+            "Q(x++S)-Q(S)",
+            "Q(S++x++S)-Q(S,S)",
+            "Q(-S++x)",
+            "Q(-S,-S++x)",
+            "Q(S++-x)-Q(S)",
+            "Q(-x++S)-Q(S)",
+            "Q(-S++-x)"
+          ],
+          "status": "no_closed_rules",
+          "witnesses": 0,
+          "splits": 0,
+          "added": "Q(S++-x++S)-Q(S,S)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)",
+            "Q(S++x)-Q(S)",
+            "Q(x++S)-Q(S)",
+            "Q(S++x++S)-Q(S,S)",
+            "Q(-S++x)",
+            "Q(-S,-S++x)",
+            "Q(S++-x)-Q(S)",
+            "Q(-x++S)-Q(S)",
+            "Q(S++-x++S)-Q(S,S)",
+            "Q(-S++-x)"
+          ],
+          "status": "no_closed_rules",
+          "witnesses": 0,
+          "splits": 0,
+          "added": "Q(-S,-S++-x)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(-x)",
+            "Q(x+1)",
+            "Q(x+2)",
+            "Q(x+1)-Q(x)",
+            "Q(x+2)-2Q(x+1)+Q(x)",
+            "Q(S++x)-Q(S)",
+            "Q(x++S)-Q(S)",
+            "Q(S++x++S)-Q(S,S)",
+            "Q(-S++x)",
+            "Q(-S,-S++x)",
+            "Q(S++-x)-Q(S)",
+            "Q(-x++S)-Q(S)",
+            "Q(S++-x++S)-Q(S,S)",
+            "Q(-S++-x)",
+            "Q(-S,-S++-x)"
+          ],
+          "status": "accepted"
+        }
+      ],
+      "catalog_size": 17,
+      "selected": [
+        "Q(x)",
+        "length(x)",
+        "Q(-x)",
+        "Q(x+1)",
+        "Q(x+2)",
+        "Q(x+1)-Q(x)",
+        "Q(x+2)-2Q(x+1)+Q(x)",
+        "Q(S++x)-Q(S)",
+        "Q(x++S)-Q(S)",
+        "Q(S++x++S)-Q(S,S)",
+        "Q(-S++x)",
+        "Q(-S,-S++x)",
+        "Q(S++-x)-Q(S)",
+        "Q(-x++S)-Q(S)",
+        "Q(S++-x++S)-Q(S,S)",
+        "Q(-S++-x)",
+        "Q(-S,-S++-x)"
+      ],
+      "exhaustive": {
+        "checks": 9360,
+        "errors": 0,
+        "first": null,
+        "lists": 39,
+        "tags": 1,
+        "ms": 18,
+        "calls": 3239,
+        "items": 21164
+      },
+      "eval": {
+        "queries": 192,
+        "correct": 192,
+        "updates": 192,
+        "leaf_calls": 0,
+        "leaf_items": 0,
+        "ms": 14
+      },
+      "job_ms": 2165
+    },
+    {
+      "task": "max1s-cover",
+      "seed": 411,
+      "arm": "fixed",
+      "status": "no_closed_rules",
+      "fit_ms": 111,
+      "initial_features": [
+        "Q(x)",
+        "length(x)",
+        "Q(ones++x)-Q(ones)",
+        "Q(x++ones)-Q(ones)"
+      ],
+      "counters": {
+        "calls": 695,
+        "items": 68042,
+        "requested_calls": 2306,
+        "requested_items": 174678,
+        "generated": 4647,
+        "rounds": 2,
+        "total_rounds": 4
+      },
+      "fit_calls": 695,
+      "fit_items": 68042,
+      "history": [
+        {
+          "features": [
+            "Q(x)",
+            "length(x)"
+          ],
+          "status": "no_closed_rules",
+          "added": "Q(ones++x)-Q(ones)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(ones++x)-Q(ones)"
+          ],
+          "status": "no_closed_rules",
+          "added": "Q(x++ones)-Q(ones)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(ones++x)-Q(ones)",
+            "Q(x++ones)-Q(ones)"
+          ],
+          "status": "no_closed_rules"
+        }
+      ],
+      "catalog_size": 4,
+      "selected": [
+        "Q(x)",
+        "length(x)",
+        "Q(ones++x)-Q(ones)",
+        "Q(x++ones)-Q(ones)"
+      ],
+      "exhaustive": {
+        "checks": 0,
+        "errors": 0,
+        "ms": 0,
+        "calls": 0,
+        "items": 0
+      },
+      "eval": {
+        "queries": 0,
+        "correct": 0,
+        "updates": 0,
+        "leaf_calls": 0,
+        "leaf_items": 0,
+        "ms": 0
+      },
+      "job_ms": 111
+    },
+    {
+      "task": "max1s-cover",
+      "seed": 411,
+      "arm": "failure",
+      "status": "no_closed_rules",
+      "fit_ms": 113,
+      "initial_features": [
+        "Q(x)",
+        "length(x)",
+        "Q(ones++x)-Q(ones)",
+        "Q(x++ones)-Q(ones)"
+      ],
+      "counters": {
+        "calls": 695,
+        "items": 68042,
+        "requested_calls": 3458,
+        "requested_items": 237120,
+        "generated": 4647,
+        "rounds": 2,
+        "total_rounds": 4
+      },
+      "fit_calls": 695,
+      "fit_items": 68042,
+      "history": [
+        {
+          "features": [
+            "Q(x)",
+            "length(x)"
+          ],
+          "status": "no_closed_rules",
+          "witnesses": 0,
+          "splits": 0,
+          "added": "Q(ones++x)-Q(ones)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(ones++x)-Q(ones)"
+          ],
+          "status": "no_closed_rules",
+          "witnesses": 0,
+          "splits": 0,
+          "added": "Q(x++ones)-Q(ones)"
+        },
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(ones++x)-Q(ones)",
+            "Q(x++ones)-Q(ones)"
+          ],
+          "status": "no_closed_rules"
+        }
+      ],
+      "catalog_size": 4,
+      "selected": [
+        "Q(x)",
+        "length(x)",
+        "Q(ones++x)-Q(ones)",
+        "Q(x++ones)-Q(ones)"
+      ],
+      "exhaustive": {
+        "checks": 0,
+        "errors": 0,
+        "ms": 0,
+        "calls": 0,
+        "items": 0
+      },
+      "eval": {
+        "queries": 0,
+        "correct": 0,
+        "updates": 0,
+        "leaf_calls": 0,
+        "leaf_items": 0,
+        "ms": 0
+      },
+      "job_ms": 113
+    },
+    {
+      "task": "max1s-cover",
+      "seed": 411,
+      "arm": "eager",
+      "status": "no_closed_rules",
+      "fit_ms": 67,
+      "initial_features": [
+        "Q(x)",
+        "length(x)",
+        "Q(ones++x)-Q(ones)",
+        "Q(x++ones)-Q(ones)"
+      ],
+      "counters": {
+        "calls": 695,
+        "items": 68042,
+        "requested_calls": 1154,
+        "requested_items": 112236,
+        "generated": 2676,
+        "rounds": 2,
+        "total_rounds": 2
+      },
+      "fit_calls": 695,
+      "fit_items": 68042,
+      "history": [
+        {
+          "features": [
+            "Q(x)",
+            "length(x)",
+            "Q(ones++x)-Q(ones)",
+            "Q(x++ones)-Q(ones)"
+          ],
+          "status": "no_closed_rules"
+        }
+      ],
+      "catalog_size": 4,
+      "selected": [
+        "Q(x)",
+        "length(x)",
+        "Q(ones++x)-Q(ones)",
+        "Q(x++ones)-Q(ones)"
+      ],
+      "exhaustive": {
+        "checks": 0,
+        "errors": 0,
+        "ms": 0,
+        "calls": 0,
+        "items": 0
+      },
+      "eval": {
+        "queries": 0,
+        "correct": 0,
+        "updates": 0,
+        "leaf_calls": 0,
+        "leaf_items": 0,
+        "ms": 0
+      },
+      "job_ms": 67
+    }
+  ],
+  "wall_ms": 16517,
+  "scope": "Same bounded context grammar; failure-guided vs eager and fixed; exhaustive finite subset and held-out tree checks; no general proof."
+}
