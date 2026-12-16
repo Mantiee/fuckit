@@ -1,0 +1,1435 @@
+{
+  "runtime": "JS tool Date.now shim",
+  "rows": [
+    {
+      "seed": 601,
+      "arm": "occurrence",
+      "selected": "first",
+      "scores": {
+        "first": 27,
+        "occurrence": 27,
+        "balance": 29
+      },
+      "correct": 17,
+      "total": 17,
+      "nodes": 173,
+      "sourceMs": 0,
+      "targetMs": 2,
+      "details": [
+        {
+          "i": 0,
+          "nodes": 7,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 1,
+          "nodes": 5,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 2,
+          "nodes": 5,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 3,
+          "nodes": 5,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 4,
+          "nodes": 5,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 5,
+          "nodes": 9,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 6,
+          "nodes": 3,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 7,
+          "nodes": 45,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 8,
+          "nodes": 7,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 9,
+          "nodes": 5,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 10,
+          "nodes": 5,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 11,
+          "nodes": 5,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 12,
+          "nodes": 5,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 13,
+          "nodes": 9,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 14,
+          "nodes": 3,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 15,
+          "nodes": 45,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 16,
+          "nodes": 5,
+          "valid": false,
+          "counter": 47
+        }
+      ]
+    },
+    {
+      "seed": 601,
+      "arm": "balance",
+      "selected": "first",
+      "scores": {
+        "first": 27,
+        "occurrence": 27,
+        "balance": 29
+      },
+      "correct": 17,
+      "total": 17,
+      "nodes": 165,
+      "sourceMs": 0,
+      "targetMs": 5,
+      "details": [
+        {
+          "i": 0,
+          "nodes": 9,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 1,
+          "nodes": 5,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 2,
+          "nodes": 5,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 3,
+          "nodes": 5,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 4,
+          "nodes": 5,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 5,
+          "nodes": 7,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 6,
+          "nodes": 3,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 7,
+          "nodes": 41,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 8,
+          "nodes": 9,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 9,
+          "nodes": 5,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 10,
+          "nodes": 5,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 11,
+          "nodes": 5,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 12,
+          "nodes": 5,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 13,
+          "nodes": 7,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 14,
+          "nodes": 3,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 15,
+          "nodes": 41,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 16,
+          "nodes": 5,
+          "valid": false,
+          "counter": 47
+        }
+      ]
+    },
+    {
+      "seed": 601,
+      "arm": "transfer",
+      "selected": "first",
+      "scores": {
+        "first": 27,
+        "occurrence": 27,
+        "balance": 29
+      },
+      "correct": 17,
+      "total": 17,
+      "nodes": 185,
+      "sourceMs": 1,
+      "targetMs": 1,
+      "details": [
+        {
+          "i": 0,
+          "nodes": 7,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 1,
+          "nodes": 5,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 2,
+          "nodes": 5,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 3,
+          "nodes": 5,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 4,
+          "nodes": 5,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 5,
+          "nodes": 7,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 6,
+          "nodes": 3,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 7,
+          "nodes": 53,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 8,
+          "nodes": 7,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 9,
+          "nodes": 5,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 10,
+          "nodes": 5,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 11,
+          "nodes": 5,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 12,
+          "nodes": 5,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 13,
+          "nodes": 7,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 14,
+          "nodes": 3,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 15,
+          "nodes": 53,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 16,
+          "nodes": 5,
+          "valid": false,
+          "counter": 47
+        }
+      ]
+    },
+    {
+      "seed": 601,
+      "arm": "truth_table",
+      "selected": "first",
+      "scores": {
+        "first": 27,
+        "occurrence": 27,
+        "balance": 29
+      },
+      "correct": 17,
+      "total": 17,
+      "nodes": 2159,
+      "sourceMs": 0,
+      "targetMs": 3,
+      "details": [
+        {
+          "i": 0,
+          "nodes": 127,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 1,
+          "nodes": 127,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 2,
+          "nodes": 127,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 3,
+          "nodes": 127,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 4,
+          "nodes": 127,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 5,
+          "nodes": 127,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 6,
+          "nodes": 127,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 7,
+          "nodes": 127,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 8,
+          "nodes": 127,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 9,
+          "nodes": 127,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 10,
+          "nodes": 127,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 11,
+          "nodes": 127,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 12,
+          "nodes": 127,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 13,
+          "nodes": 127,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 14,
+          "nodes": 127,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 15,
+          "nodes": 127,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 16,
+          "nodes": 127,
+          "valid": false,
+          "counter": 47
+        }
+      ]
+    },
+    {
+      "seed": 602,
+      "arm": "occurrence",
+      "selected": "first",
+      "scores": {
+        "first": 27,
+        "occurrence": 27,
+        "balance": 29
+      },
+      "correct": 17,
+      "total": 17,
+      "nodes": 173,
+      "sourceMs": 0,
+      "targetMs": 2,
+      "details": [
+        {
+          "i": 0,
+          "nodes": 7,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 1,
+          "nodes": 5,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 2,
+          "nodes": 5,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 3,
+          "nodes": 5,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 4,
+          "nodes": 5,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 5,
+          "nodes": 9,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 6,
+          "nodes": 3,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 7,
+          "nodes": 45,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 8,
+          "nodes": 7,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 9,
+          "nodes": 5,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 10,
+          "nodes": 5,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 11,
+          "nodes": 5,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 12,
+          "nodes": 5,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 13,
+          "nodes": 9,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 14,
+          "nodes": 3,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 15,
+          "nodes": 45,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 16,
+          "nodes": 5,
+          "valid": false,
+          "counter": 61
+        }
+      ]
+    },
+    {
+      "seed": 602,
+      "arm": "balance",
+      "selected": "first",
+      "scores": {
+        "first": 27,
+        "occurrence": 27,
+        "balance": 29
+      },
+      "correct": 17,
+      "total": 17,
+      "nodes": 165,
+      "sourceMs": 0,
+      "targetMs": 4,
+      "details": [
+        {
+          "i": 0,
+          "nodes": 9,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 1,
+          "nodes": 5,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 2,
+          "nodes": 5,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 3,
+          "nodes": 5,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 4,
+          "nodes": 5,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 5,
+          "nodes": 7,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 6,
+          "nodes": 3,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 7,
+          "nodes": 41,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 8,
+          "nodes": 9,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 9,
+          "nodes": 5,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 10,
+          "nodes": 5,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 11,
+          "nodes": 5,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 12,
+          "nodes": 5,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 13,
+          "nodes": 7,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 14,
+          "nodes": 3,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 15,
+          "nodes": 41,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 16,
+          "nodes": 5,
+          "valid": false,
+          "counter": 61
+        }
+      ]
+    },
+    {
+      "seed": 602,
+      "arm": "transfer",
+      "selected": "first",
+      "scores": {
+        "first": 27,
+        "occurrence": 27,
+        "balance": 29
+      },
+      "correct": 17,
+      "total": 17,
+      "nodes": 185,
+      "sourceMs": 1,
+      "targetMs": 2,
+      "details": [
+        {
+          "i": 0,
+          "nodes": 7,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 1,
+          "nodes": 5,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 2,
+          "nodes": 5,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 3,
+          "nodes": 5,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 4,
+          "nodes": 5,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 5,
+          "nodes": 7,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 6,
+          "nodes": 3,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 7,
+          "nodes": 53,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 8,
+          "nodes": 7,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 9,
+          "nodes": 5,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 10,
+          "nodes": 5,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 11,
+          "nodes": 5,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 12,
+          "nodes": 5,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 13,
+          "nodes": 7,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 14,
+          "nodes": 3,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 15,
+          "nodes": 53,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 16,
+          "nodes": 5,
+          "valid": false,
+          "counter": 61
+        }
+      ]
+    },
+    {
+      "seed": 602,
+      "arm": "truth_table",
+      "selected": "first",
+      "scores": {
+        "first": 27,
+        "occurrence": 27,
+        "balance": 29
+      },
+      "correct": 17,
+      "total": 17,
+      "nodes": 2159,
+      "sourceMs": 0,
+      "targetMs": 2,
+      "details": [
+        {
+          "i": 0,
+          "nodes": 127,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 1,
+          "nodes": 127,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 2,
+          "nodes": 127,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 3,
+          "nodes": 127,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 4,
+          "nodes": 127,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 5,
+          "nodes": 127,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 6,
+          "nodes": 127,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 7,
+          "nodes": 127,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 8,
+          "nodes": 127,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 9,
+          "nodes": 127,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 10,
+          "nodes": 127,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 11,
+          "nodes": 127,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 12,
+          "nodes": 127,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 13,
+          "nodes": 127,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 14,
+          "nodes": 127,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 15,
+          "nodes": 127,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 16,
+          "nodes": 127,
+          "valid": false,
+          "counter": 61
+        }
+      ]
+    },
+    {
+      "seed": 603,
+      "arm": "occurrence",
+      "selected": "first",
+      "scores": {
+        "first": 29,
+        "occurrence": 29,
+        "balance": 29
+      },
+      "correct": 17,
+      "total": 17,
+      "nodes": 177,
+      "sourceMs": 0,
+      "targetMs": 1,
+      "details": [
+        {
+          "i": 0,
+          "nodes": 9,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 1,
+          "nodes": 5,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 2,
+          "nodes": 5,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 3,
+          "nodes": 5,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 4,
+          "nodes": 5,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 5,
+          "nodes": 9,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 6,
+          "nodes": 3,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 7,
+          "nodes": 45,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 8,
+          "nodes": 9,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 9,
+          "nodes": 5,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 10,
+          "nodes": 5,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 11,
+          "nodes": 5,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 12,
+          "nodes": 5,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 13,
+          "nodes": 9,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 14,
+          "nodes": 3,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 15,
+          "nodes": 45,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 16,
+          "nodes": 5,
+          "valid": false,
+          "counter": 31
+        }
+      ]
+    },
+    {
+      "seed": 603,
+      "arm": "balance",
+      "selected": "first",
+      "scores": {
+        "first": 29,
+        "occurrence": 29,
+        "balance": 29
+      },
+      "correct": 17,
+      "total": 17,
+      "nodes": 165,
+      "sourceMs": 0,
+      "targetMs": 5,
+      "details": [
+        {
+          "i": 0,
+          "nodes": 9,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 1,
+          "nodes": 5,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 2,
+          "nodes": 5,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 3,
+          "nodes": 5,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 4,
+          "nodes": 5,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 5,
+          "nodes": 7,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 6,
+          "nodes": 3,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 7,
+          "nodes": 41,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 8,
+          "nodes": 9,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 9,
+          "nodes": 5,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 10,
+          "nodes": 5,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 11,
+          "nodes": 5,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 12,
+          "nodes": 5,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 13,
+          "nodes": 7,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 14,
+          "nodes": 3,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 15,
+          "nodes": 41,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 16,
+          "nodes": 5,
+          "valid": false,
+          "counter": 31
+        }
+      ]
+    },
+    {
+      "seed": 603,
+      "arm": "transfer",
+      "selected": "first",
+      "scores": {
+        "first": 29,
+        "occurrence": 29,
+        "balance": 29
+      },
+      "correct": 17,
+      "total": 17,
+      "nodes": 189,
+      "sourceMs": 1,
+      "targetMs": 1,
+      "details": [
+        {
+          "i": 0,
+          "nodes": 9,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 1,
+          "nodes": 5,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 2,
+          "nodes": 5,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 3,
+          "nodes": 5,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 4,
+          "nodes": 5,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 5,
+          "nodes": 7,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 6,
+          "nodes": 3,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 7,
+          "nodes": 53,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 8,
+          "nodes": 9,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 9,
+          "nodes": 5,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 10,
+          "nodes": 5,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 11,
+          "nodes": 5,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 12,
+          "nodes": 5,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 13,
+          "nodes": 7,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 14,
+          "nodes": 3,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 15,
+          "nodes": 53,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 16,
+          "nodes": 5,
+          "valid": false,
+          "counter": 31
+        }
+      ]
+    },
+    {
+      "seed": 603,
+      "arm": "truth_table",
+      "selected": "first",
+      "scores": {
+        "first": 29,
+        "occurrence": 29,
+        "balance": 29
+      },
+      "correct": 17,
+      "total": 17,
+      "nodes": 2159,
+      "sourceMs": 0,
+      "targetMs": 2,
+      "details": [
+        {
+          "i": 0,
+          "nodes": 127,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 1,
+          "nodes": 127,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 2,
+          "nodes": 127,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 3,
+          "nodes": 127,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 4,
+          "nodes": 127,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 5,
+          "nodes": 127,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 6,
+          "nodes": 127,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 7,
+          "nodes": 127,
+          "valid": true,
+          "counter": null
+        },
+        {
+          "i": 8,
+          "nodes": 127,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 9,
+          "nodes": 127,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 10,
+          "nodes": 127,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 11,
+          "nodes": 127,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 12,
+          "nodes": 127,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 13,
+          "nodes": 127,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 14,
+          "nodes": 127,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 15,
+          "nodes": 127,
+          "valid": false,
+          "counter": 63
+        },
+        {
+          "i": 16,
+          "nodes": 127,
+          "valid": false,
+          "counter": 31
+        }
+      ]
+    }
+  ],
+  "wallMs": 34,
+  "decision": "NO_GO_SCALE"
+}
