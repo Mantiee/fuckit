@@ -69,3 +69,6 @@ See `research/V09_LEARNING_COMPLEXITY_SCREEN.md`: AutoML-Zero, AutoRobotics-Zero
 
 ## v0.9 iteration 5: problem-first evidence
 See `research/V09_PROBLEM_FIRST_SCREEN.md` for current ARC-AGI-3 results, executable world models, SkillCache, compositional continual world models, CLE and InnovationEval. Selected unresolved problem: reusable compositional world knowledge with changing perception and dynamics, preserving earlier competence. No 100x evidence yet. Next measure achievable headroom, not another broad novelty screen.
+
+## v0.9 iteration 6: compositional headroom
+See `research/V09_COMPOSITIONAL_HEADROOM.md` for audited public benchmark budgets and throughput, conditional 1.933x step-count ceiling when only final composition learning is eliminated, and 51.72x minimum primitive-step reduction for a 100x total reference-step target. No matched-quality wall-time/trajectory cost decomposition found; no measured 100x gap. Research only.
