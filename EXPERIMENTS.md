@@ -98,3 +98,6 @@ User console 20261216_090833, RTX 3090, SMOKE PASS cuda, 30 fits on seeds 711–
 
 ### v0.7b pasted full-report checkpoint
 Complete JSON supplied directly in user message, exact wall 7.1238525999942794 s, warmup 0.06782659998862073 s, torch 2.12.1+cu126, CUDA 12.6, RTX 3090. Gate matches console exactly. Raw JSON not archived from direct message (no accessible attachment); local report path recorded above. Owner clarified that further ordinary classifier iteration is off-goal: pursue genuinely new architecture, not neural networks by default. See CURRENT_STATE.md architectural reset.
+
+## v0.8 executable knowledge candidate (prepared only)
+See `experiments/FUCKIT_V08_SPEC.md`; source committed `experiments/fuckit_v08_brain.py`. Public ARC-AGI-2 training split, hash-fixed 160 source +160 held-out, three arms, exact pass@1, actual all-in time. No neural or external model. py_compile, smoke, and full 2-worker technical mock pipeline PASS (500 duplicate easy synthetic fixtures, all arms 160/160, NO_BREAKTHROUGH). NOT scientific results. No real data due container DNS. Preregistered >=20% solved and >=10x all-in wall at equal solved counts vs both internal baselines, otherwise NO_BREAKTHROUGH. Run `python fuckit_v08_brain.py`.
