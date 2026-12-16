@@ -1,0 +1,87 @@
+{
+  "input": "769cd61a93251aacd3e5497a59a7b04e66666857",
+  "runtime": "JS tool Date.now shim",
+  "prime": 65521,
+  "split": [
+    5,
+    5
+  ],
+  "checks": "rank self-test, decimal mapping, row1 all states, row2 five states per condition",
+  "cases": [
+    {
+      "state": 0,
+      "rows": [
+        {
+          "row": 1,
+          "rank": 4
+        },
+        {
+          "row": 2,
+          "rank": 16
+        },
+        {
+          "row": 3,
+          "rank": 32
+        },
+        {
+          "row": 4,
+          "rank": 32
+        },
+        {
+          "row": 5,
+          "rank": 32
+        },
+        {
+          "row": 6,
+          "rank": 32
+        },
+        {
+          "row": 7,
+          "rank": 32
+        },
+        {
+          "row": 8,
+          "rank": 32
+        }
+      ]
+    },
+    {
+      "state": 341,
+      "rows": [
+        {
+          "row": 1,
+          "rank": 4
+        },
+        {
+          "row": 2,
+          "rank": 16
+        },
+        {
+          "row": 3,
+          "rank": 32
+        },
+        {
+          "row": 4,
+          "rank": 32
+        },
+        {
+          "row": 5,
+          "rank": 32
+        },
+        {
+          "row": 6,
+          "rank": 32
+        },
+        {
+          "row": 7,
+          "rank": 32
+        },
+        {
+          "row": 8,
+          "rank": 32
+        }
+      ]
+    }
+  ],
+  "wallMs": 135
+}
