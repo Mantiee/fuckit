@@ -1,0 +1,219 @@
+{
+  "lib": [],
+  "ms": 24370,
+  "devRows": [
+    {
+      "id": "68b16354.json",
+      "sha": "5f7e58e0634d4bc1a85a897a1a1eb3236aee15f5",
+      "solved": true,
+      "program": [
+        [
+          "grid",
+          null,
+          "flipV",
+          null
+        ]
+      ],
+      "trainError": 0,
+      "calls": 9,
+      "ms": 1
+    },
+    {
+      "id": "e26a3af2.json",
+      "sha": "a3ca80a8e015b01e7bfbc299516b90a6c0de2263",
+      "solved": false,
+      "program": [
+        [
+          "min",
+          null,
+          "paint",
+          "other"
+        ],
+        [
+          "min",
+          null,
+          "paint",
+          "near"
+        ]
+      ],
+      "trainError": 20,
+      "calls": 12000,
+      "ms": 12149
+    },
+    {
+      "id": "444801d8.json",
+      "sha": "527d29feafb6b8d316a3dd8a73d1787b155c51be",
+      "solved": false,
+      "program": [
+        [
+          "all",
+          null,
+          "fill",
+          2
+        ],
+        [
+          "color",
+          2,
+          "paint",
+          "single"
+        ]
+      ],
+      "trainError": 25,
+      "calls": 12000,
+      "ms": 913
+    },
+    {
+      "id": "868de0fa.json",
+      "sha": "2c14a0c03e79e53b924a8c70572e789e191674d0",
+      "solved": false,
+      "program": [
+        [
+          "size",
+          24,
+          "fill",
+          7
+        ],
+        [
+          "all",
+          null,
+          "fill",
+          2
+        ]
+      ],
+      "trainError": 30,
+      "calls": 12000,
+      "ms": 3519
+    },
+    {
+      "id": "7ddcd7ec.json",
+      "sha": "43f6c12703a2e06728b5f336a91e83fd61e99e0c",
+      "solved": false,
+      "program": [],
+      "trainError": 14,
+      "calls": 12000,
+      "ms": 306
+    },
+    {
+      "id": "447fd412.json",
+      "sha": "abb827a62ab0563f6d35673497fa7a4c75932f2d",
+      "solved": false,
+      "program": [
+        [
+          "size",
+          9,
+          "extend",
+          2
+        ],
+        [
+          "max",
+          null,
+          "paint",
+          1
+        ]
+      ],
+      "trainError": 41,
+      "calls": 12000,
+      "ms": 673
+    },
+    {
+      "id": "776ffc46.json",
+      "sha": "c3befd075e1ce355115f3703b5b345f10920106c",
+      "solved": false,
+      "program": [
+        [
+          "size",
+          6,
+          "paint",
+          2
+        ],
+        [
+          "size",
+          9,
+          "paint",
+          3
+        ]
+      ],
+      "trainError": 28,
+      "calls": 12000,
+      "ms": 3169
+    },
+    {
+      "id": "4093f84a.json",
+      "sha": "9298ba45dc8c0c440c67ac9fb11798c2096ba9d1",
+      "solved": false,
+      "program": [
+        [
+          "all",
+          null,
+          "moveMax",
+          "other"
+        ],
+        [
+          "all",
+          null,
+          "paint",
+          5
+        ]
+      ],
+      "trainError": 4,
+      "calls": 12000,
+      "ms": 1767
+    },
+    {
+      "id": "5521c0d9.json",
+      "sha": "1aae991e02889ed899a9eab67eec7da87ed3efaa",
+      "solved": false,
+      "program": [
+        [
+          "all",
+          null,
+          "remove",
+          null
+        ]
+      ],
+      "trainError": 84,
+      "calls": 12000,
+      "ms": 977
+    },
+    {
+      "id": "3618c87e.json",
+      "sha": "7b2810d7f230c41c3259772384df17ba08594994",
+      "solved": false,
+      "program": [
+        [
+          "min",
+          null,
+          "remove",
+          null
+        ]
+      ],
+      "trainError": 5,
+      "calls": 12000,
+      "ms": 219
+    },
+    {
+      "id": "ba26e723.json",
+      "sha": "4cad9cd34af21cafb2bcb1116b932ba02b116e78",
+      "solved": false,
+      "program": [],
+      "trainError": 44,
+      "calls": 12000,
+      "ms": 383
+    },
+    {
+      "id": "22233c11.json",
+      "sha": "ac29f2438b2459f1441233701321b32b596eed7b",
+      "solved": false,
+      "program": [],
+      "trainError": 12,
+      "calls": 12000,
+      "ms": 292
+    }
+  ],
+  "teacher": [
+    [
+      "[\"all\",\"paint\",\"slot\",\"slot\"]",
+      "[\"size\",\"paint\",\"slot\",\"slot\"]"
+    ]
+  ]
+}
