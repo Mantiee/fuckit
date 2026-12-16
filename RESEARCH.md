@@ -66,3 +66,6 @@ See `research/V09_SELF_INVENTED_SENSES_SCREEN.md`. Metasensor (2025), earlier se
 
 ## v0.9 iteration 4: changing learning complexity
 See `research/V09_LEARNING_COMPLEXITY_SCREEN.md`: AutoML-Zero, AutoRobotics-Zero, DiscoRL, SynPlexity, AlphaEvolve, OOPS, Goedel Machines and PowerPlay. Disco103 discovery required 122,880 TPUv3 core-hours as reported, not comparable GPU-hours. Asymptotic improvements can have negligible practical gains; amortization filter rejects unsupported 100x claims. Research only.
+
+## v0.9 iteration 5: problem-first evidence
+See `research/V09_PROBLEM_FIRST_SCREEN.md` for current ARC-AGI-3 results, executable world models, SkillCache, compositional continual world models, CLE and InnovationEval. Selected unresolved problem: reusable compositional world knowledge with changing perception and dynamics, preserving earlier competence. No 100x evidence yet. Next measure achievable headroom, not another broad novelty screen.
