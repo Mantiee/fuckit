@@ -1,0 +1,107 @@
+{
+  "rows": [
+    {
+      "name": "Grids_11",
+      "threads": 1,
+      "sweep": "row",
+      "seconds": 0.27819025200005854,
+      "hash": "4907004e",
+      "residue": 37282
+    },
+    {
+      "name": "Grids_11",
+      "threads": 1,
+      "sweep": "column",
+      "seconds": 0.28436657699990064,
+      "hash": "df73f4c8",
+      "residue": 37282
+    },
+    {
+      "name": "Grids_13",
+      "threads": 1,
+      "sweep": "row",
+      "seconds": 0.2869279600001846,
+      "hash": "cd6778ea",
+      "residue": 57303
+    },
+    {
+      "name": "Grids_13",
+      "threads": 1,
+      "sweep": "column",
+      "seconds": 0.3727883460001067,
+      "hash": "e1f63532",
+      "residue": 57303
+    },
+    {
+      "name": "Grids_14",
+      "threads": 1,
+      "sweep": "row",
+      "seconds": 0.3065341180001724,
+      "hash": "dd04be0b",
+      "residue": 16419
+    },
+    {
+      "name": "Grids_14",
+      "threads": 1,
+      "sweep": "column",
+      "seconds": 0.3078017949999321,
+      "hash": "1f8a244e",
+      "residue": 16419
+    },
+    {
+      "name": "Grids_11",
+      "threads": 5,
+      "sweep": "row",
+      "seconds": 0.0970608310001353,
+      "hash": "4907004e",
+      "residue": 37282
+    },
+    {
+      "name": "Grids_11",
+      "threads": 5,
+      "sweep": "column",
+      "seconds": 0.10975077299985969,
+      "hash": "df73f4c8",
+      "residue": 37282
+    },
+    {
+      "name": "Grids_13",
+      "threads": 5,
+      "sweep": "row",
+      "seconds": 0.11611987299988868,
+      "hash": "cd6778ea",
+      "residue": 57303
+    },
+    {
+      "name": "Grids_13",
+      "threads": 5,
+      "sweep": "column",
+      "seconds": 0.12964083900010337,
+      "hash": "e1f63532",
+      "residue": 57303
+    },
+    {
+      "name": "Grids_14",
+      "threads": 5,
+      "sweep": "row",
+      "seconds": 0.11376460999986193,
+      "hash": "dd04be0b",
+      "residue": 16419
+    },
+    {
+      "name": "Grids_14",
+      "threads": 5,
+      "sweep": "column",
+      "seconds": 0.11203156299984585,
+      "hash": "1f8a244e",
+      "residue": 16419
+    }
+  ],
+  "load_s": 0.0012221080000927032,
+  "compile_selftest_s": 1.9282253940000373,
+  "trial_wall_s": 2.526639937000027,
+  "input_sha256": "67c35bc271efc9848aea1683340ab842f2f31d9902a6c6a337788da7e159dfb8",
+  "numpy": "2.3.5",
+  "numba": "0.65.1",
+  "prime": 65521
+}
