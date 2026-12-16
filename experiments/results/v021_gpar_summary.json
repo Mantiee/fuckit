@@ -1,0 +1,322 @@
+{
+  "ids": [
+    "6aa20dc0",
+    "39e1d7f9",
+    "8d510a79",
+    "6c434453",
+    "a1570a43",
+    "3c9b0459",
+    "dc433765",
+    "4093f84a",
+    "25d8a9c8",
+    "e509e548",
+    "0d3d703e",
+    "7447852a"
+  ],
+  "baseline_count": 0,
+  "counts": null,
+  "wall": {
+    "prep": 60.05223939,
+    "base": 19.596458443000003,
+    "verify": 0.0011002020000034918
+  },
+  "total_s": 79.663561911,
+  "transfer_skipped": "baseline <3/12 or no templates",
+  "teacher": {
+    "templates": [
+      {
+        "ab": "cc4",
+        "ptr": "no1:node",
+        "seq": [
+          "check-condition(node-color(no1,$color0$))",
+          "goto(3,!(( zf = 1 )))",
+          "hollow-rectangle(no1,$color1$)",
+          "inc(no1)",
+          "goto(0,!(( zf = 1 )))",
+          "end"
+        ],
+        "support": [
+          "50cb2852",
+          "bb43febb"
+        ],
+        "examples": [
+          [
+            "color-0",
+            "color-8"
+          ],
+          [
+            "color-0",
+            "color-2"
+          ]
+        ]
+      },
+      {
+        "ab": "cc4_background_removed_corner_check",
+        "ptr": "no1:node,no2:node",
+        "seq": [
+          "check-condition(node-color(no1,$color0$))",
+          "goto(3,!(( zf = 0 )))",
+          "mirror(no2,no1)",
+          "inc(no1)",
+          "goto(0,!(( zf = 1 )))",
+          "clear(no1)",
+          "inc(no2)",
+          "goto(0,!(( zf = 1 )))",
+          "end"
+        ],
+        "support": [
+          "6855a6e4",
+          "f8a8fe49"
+        ],
+        "examples": [
+          [
+            "color-2"
+          ],
+          [
+            "color-2"
+          ]
+        ]
+      },
+      {
+        "ab": "pixels",
+        "ptr": "no1:node,co1:color",
+        "seq": [
+          "check-condition(node-similar(no1,co1))",
+          "goto(3,!(( zf = 1 )))",
+          "update-color(no1,co1,$color0$)",
+          "inc(no1)",
+          "goto(0,!(( zf = 1 )))",
+          "clear(no1)",
+          "inc(co1)",
+          "goto(0,!(( zf = 1 )))",
+          "end"
+        ],
+        "support": [
+          "7f4411dc",
+          "91714a58"
+        ],
+        "examples": [
+          [
+            "color-0"
+          ],
+          [
+            "color-0"
+          ]
+        ]
+      },
+      {
+        "ab": "cc4",
+        "ptr": "no1:node",
+        "seq": [
+          "check-condition(node-size(no1,$size0$))",
+          "goto(5,!(( zf = 1 )))",
+          "check-condition(node-size(no1,$size1$))",
+          "goto(6,!(( zf = 0 )))",
+          "update-color(no1,$color2$,$color3$)",
+          "update-color(no1,$color2$,$color4$)",
+          "update-color(no1,$color2$,$color5$)",
+          "inc(no1)",
+          "goto(0,!(( zf = 1 )))",
+          "end"
+        ],
+        "support": [
+          "6e82a1ae",
+          "e8593010"
+        ],
+        "examples": [
+          [
+            "size-3",
+            "size-2",
+            "color-5",
+            "color-3",
+            "color-2",
+            "color-1"
+          ],
+          [
+            "size-1",
+            "size-2",
+            "color-0",
+            "color-2",
+            "color-3",
+            "color-1"
+          ]
+        ]
+      }
+    ],
+    "seconds": 0.0034206580000031295,
+    "teacher_reported_seconds": 4004
+  },
+  "setup": {
+    "6aa20dc0": {
+      "rc": 0,
+      "tail": "\n  0%|          | 0/1 [00:00<?, ?it/s]\n100%|██████████| 1/1 [00:04<00:00,  4.14s/it]\n100%|██████████| 1/1 [00:04<00:00,  4.14s/it]\n",
+      "seconds": 21.003727194999996
+    },
+    "39e1d7f9": {
+      "rc": null,
+      "tail": "TIMEOUT",
+      "seconds": 60.046846839
+    },
+    "8d510a79": {
+      "rc": 0,
+      "tail": "\n  0%|          | 0/1 [00:00<?, ?it/s]\n100%|██████████| 1/1 [00:00<00:00,  1.33it/s]\n100%|██████████| 1/1 [00:00<00:00,  1.33it/s]\n",
+      "seconds": 17.584255836000004
+    },
+    "6c434453": {
+      "rc": 0,
+      "tail": "\n  0%|          | 0/1 [00:00<?, ?it/s]\n100%|██████████| 1/1 [00:00<00:00,  2.18it/s]\n100%|██████████| 1/1 [00:00<00:00,  2.18it/s]\n",
+      "seconds": 17.264967874
+    },
+    "a1570a43": {
+      "rc": 0,
+      "tail": "\n  0%|          | 0/1 [00:00<?, ?it/s]\n100%|██████████| 1/1 [00:00<00:00,  1.79it/s]\n100%|██████████| 1/1 [00:00<00:00,  1.79it/s]\n",
+      "seconds": 1.1460949349999936
+    },
+    "3c9b0459": {
+      "rc": 0,
+      "tail": "\n  0%|          | 0/1 [00:00<?, ?it/s]\n100%|██████████| 1/1 [00:00<00:00,  8.11it/s]\n100%|██████████| 1/1 [00:00<00:00,  8.09it/s]\n",
+      "seconds": 0.7099189609999996
+    },
+    "dc433765": {
+      "rc": 0,
+      "tail": "\n  0%|          | 0/1 [00:00<?, ?it/s]\n100%|██████████| 1/1 [00:00<00:00,  3.74it/s]\n100%|██████████| 1/1 [00:00<00:00,  3.73it/s]\n",
+      "seconds": 0.8019164889999999
+    },
+    "4093f84a": {
+      "rc": 0,
+      "tail": "\n  0%|          | 0/1 [00:00<?, ?it/s]\n100%|██████████| 1/1 [00:01<00:00,  1.38s/it]\n100%|██████████| 1/1 [00:01<00:00,  1.38s/it]\n",
+      "seconds": 1.958817302
+    },
+    "25d8a9c8": {
+      "rc": 0,
+      "tail": "\n  0%|          | 0/1 [00:00<?, ?it/s]\n100%|██████████| 1/1 [00:00<00:00, 10.97it/s]\n",
+      "seconds": 0.6242254630000019
+    },
+    "e509e548": {
+      "rc": 0,
+      "tail": "\n  0%|          | 0/1 [00:00<?, ?it/s]\n100%|██████████| 1/1 [00:01<00:00,  1.03s/it]\n100%|██████████| 1/1 [00:01<00:00,  1.03s/it]\n",
+      "seconds": 1.5693230189999952
+    },
+    "0d3d703e": {
+      "rc": 0,
+      "tail": "\n  0%|          | 0/1 [00:00<?, ?it/s]\n100%|██████████| 1/1 [00:00<00:00, 11.85it/s]\n",
+      "seconds": 0.7164986599999992
+    },
+    "7447852a": {
+      "rc": 0,
+      "tail": "\n  0%|          | 0/1 [00:00<?, ?it/s]\n100%|██████████| 1/1 [00:01<00:00,  1.27s/it]\n100%|██████████| 1/1 [00:01<00:00,  1.27s/it]\n",
+      "seconds": 1.7950958730000082
+    }
+  },
+  "base": {
+    "8d510a79": {
+      "program": null,
+      "seconds": 5.759045082,
+      "attempts": 20,
+      "error": null
+    },
+    "6aa20dc0": {
+      "program": null,
+      "seconds": 7.259590371000002,
+      "attempts": 26,
+      "error": null
+    },
+    "a1570a43": {
+      "program": null,
+      "seconds": 9.468802883999999,
+      "attempts": 32,
+      "error": null
+    },
+    "6c434453": {
+      "program": null,
+      "seconds": 9.706870979000001,
+      "attempts": 34,
+      "error": null
+    },
+    "dc433765": {
+      "program": null,
+      "seconds": 4.6217075829999885,
+      "attempts": 16,
+      "error": null
+    },
+    "3c9b0459": {
+      "program": null,
+      "seconds": 8.322278884,
+      "attempts": 28,
+      "error": null
+    },
+    "25d8a9c8": {
+      "program": null,
+      "seconds": 6.462164900000005,
+      "attempts": 22,
+      "error": null
+    },
+    "4093f84a": {
+      "program": null,
+      "seconds": 7.142992154000012,
+      "attempts": 24,
+      "error": null
+    },
+    "e509e548": {
+      "program": null,
+      "seconds": 6.110710384000001,
+      "attempts": 22,
+      "error": null
+    },
+    "0d3d703e": {
+      "program": null,
+      "seconds": 4.424692441000005,
+      "attempts": 18,
+      "error": null
+    },
+    "7447852a": {
+      "program": null,
+      "seconds": 3.4251243070000044,
+      "attempts": 24,
+      "error": null
+    }
+  },
+  "scores": {
+    "3c9b0459": {
+      "base": false
+    },
+    "6aa20dc0": {
+      "base": false
+    },
+    "6c434453": {
+      "base": false
+    },
+    "25d8a9c8": {
+      "base": false
+    },
+    "dc433765": {
+      "base": false
+    },
+    "e509e548": {
+      "base": false
+    },
+    "8d510a79": {
+      "base": false
+    },
+    "4093f84a": {
+      "base": false
+    },
+    "39e1d7f9": {
+      "base": false
+    },
+    "a1570a43": {
+      "base": false
+    },
+    "7447852a": {
+      "base": false
+    },
+    "0d3d703e": {
+      "base": false
+    }
+  },
+  "transfer": {},
+  "transfer_scores": {},
+  "run": 49934854195,
+  "job": 153907567001,
+  "workflow": "18bc1a98521a3b7496406e65dd8e9d90ad3b813c"
+}
