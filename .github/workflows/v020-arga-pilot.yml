@@ -1,4 +1,4 @@
-name: v020 ARGA bounded pilot corrected split
+name: v020 ARGA stronger budget
 on:
   push:
     branches: [v020-arga-pilot]
@@ -17,7 +17,7 @@ jobs:
         with:
           python-version: '3.11'
       - run: python -m pip install numpy==1.26.4 networkx==2.6.3 matplotlib==3.8.4 psutil==6.1.1
-      - run: python experiments/fuckit_v020a_arga.py --budget 2 --workers 4 --out v020a_report.json
+      - run: python experiments/fuckit_v020a_arga.py --budget 20 --workers 6 --out v020a_report.json
         env:
           MPLBACKEND: Agg
           OPENBLAS_NUM_THREADS: '1'
