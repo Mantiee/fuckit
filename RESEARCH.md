@@ -38,3 +38,6 @@ This is a historical research index, not a newly exhaustive literature review. R
 
 ## v0.7 transfer across goals
 Primary literature reviewed: [Environmental variability shapes the representational format of cultural learning](https://pmc.ncbi.nlm.nih.gov/articles/PMC12280920/), [Trade-offs and control conditions](https://pmc.ncbi.nlm.nih.gov/articles/PMC11621820/), [Avoidance learning](https://papers.nips.cc/paper_files/paper/2025/hash/292451739ffc63510bc8aac64c9ad23f-Abstract-Conference.html), [Successor features/GPI](https://proceedings.mlr.press/v80/barreto18a.html), [Doubly robust policy evaluation and learning](https://arxiv.org/abs/1103.4601). Outcome models and negative examples are established, not novel. See v0.7 spec for rationale and limitations.
+
+## v0.7b complementary-label controls
+[Cour et al. 2011](https://jmlr.org/papers/v12/cour11a.html), [Ishida et al. 2017](https://proceedings.neurips.cc/paper/2017/hash/1dba5eed8838571e1c80af145184e515-Abstract.html), [Ishida et al. 2019](https://proceedings.mlr.press/v97/ishida19a.html), [Wang et al. 2024](https://proceedings.mlr.press/v235/wang24ac.html). Complementary-label learning is established; source goals 0/1 make uniform complementary-label assumptions invalid here. Compare full label and exact observed-event marginal likelihood with classical kernel logistic regression.
