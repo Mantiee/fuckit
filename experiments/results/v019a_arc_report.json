@@ -1,0 +1,1287 @@
+{
+  "runtime": "JS tool Date.now shim; separately executed batches",
+  "learn": {
+    "lib": [
+      {
+        "pred": [
+          [
+            0,
+            8,
+            true
+          ],
+          [
+            14,
+            5,
+            true
+          ]
+        ],
+        "support": 1
+      },
+      {
+        "pred": [
+          [
+            2,
+            0,
+            true
+          ],
+          [
+            10,
+            4,
+            true
+          ]
+        ],
+        "support": 1
+      },
+      {
+        "pred": [
+          [
+            6,
+            0,
+            true
+          ],
+          [
+            20,
+            1,
+            true
+          ]
+        ],
+        "support": 1
+      },
+      {
+        "pred": [
+          [
+            1,
+            -1,
+            true
+          ],
+          [
+            24,
+            2,
+            true
+          ]
+        ],
+        "support": 1
+      },
+      {
+        "pred": [
+          [
+            10,
+            2,
+            true
+          ],
+          [
+            24,
+            7,
+            true
+          ]
+        ],
+        "support": 1
+      },
+      {
+        "pred": [
+          [
+            10,
+            3,
+            true
+          ],
+          [
+            17,
+            1,
+            true
+          ]
+        ],
+        "support": 1
+      },
+      {
+        "pred": [
+          [
+            10,
+            3,
+            true
+          ],
+          [
+            20,
+            4,
+            true
+          ]
+        ],
+        "support": 1
+      },
+      {
+        "pred": [
+          [
+            13,
+            2,
+            true
+          ],
+          [
+            22,
+            4,
+            true
+          ]
+        ],
+        "support": 1
+      },
+      {
+        "pred": [
+          [
+            13,
+            6,
+            true
+          ],
+          [
+            14,
+            1,
+            true
+          ]
+        ],
+        "support": 1
+      },
+      {
+        "pred": [
+          [
+            14,
+            1,
+            true
+          ],
+          [
+            22,
+            3,
+            true
+          ]
+        ],
+        "support": 1
+      },
+      {
+        "pred": [
+          [
+            17,
+            1,
+            true
+          ],
+          [
+            20,
+            8,
+            true
+          ]
+        ],
+        "support": 1
+      },
+      {
+        "pred": [
+          [
+            19,
+            8,
+            true
+          ],
+          [
+            29,
+            0,
+            true
+          ]
+        ],
+        "support": 1
+      },
+      {
+        "pred": [
+          [
+            2,
+            0,
+            false
+          ],
+          [
+            10,
+            4,
+            true
+          ]
+        ],
+        "support": 1
+      },
+      {
+        "pred": [
+          [
+            3,
+            -1,
+            true
+          ],
+          [
+            13,
+            6,
+            true
+          ]
+        ],
+        "support": 1
+      },
+      {
+        "pred": [
+          [
+            3,
+            0,
+            true
+          ],
+          [
+            13,
+            3,
+            false
+          ]
+        ],
+        "support": 1
+      },
+      {
+        "pred": [
+          [
+            6,
+            0,
+            false
+          ],
+          [
+            20,
+            1,
+            true
+          ]
+        ],
+        "support": 1
+      },
+      {
+        "pred": [
+          [
+            1,
+            -1,
+            false
+          ],
+          [
+            24,
+            2,
+            true
+          ]
+        ],
+        "support": 1
+      },
+      {
+        "pred": [
+          [
+            10,
+            3,
+            false
+          ],
+          [
+            20,
+            4,
+            true
+          ]
+        ],
+        "support": 1
+      },
+      {
+        "pred": [
+          [
+            13,
+            1,
+            true
+          ],
+          [
+            17,
+            1,
+            false
+          ]
+        ],
+        "support": 1
+      },
+      {
+        "pred": [
+          [
+            13,
+            2,
+            true
+          ],
+          [
+            14,
+            1,
+            false
+          ]
+        ],
+        "support": 1
+      },
+      {
+        "pred": [
+          [
+            13,
+            3,
+            true
+          ],
+          [
+            29,
+            0,
+            false
+          ]
+        ],
+        "support": 1
+      },
+      {
+        "pred": [
+          [
+            13,
+            6,
+            false
+          ],
+          [
+            14,
+            1,
+            true
+          ]
+        ],
+        "support": 1
+      },
+      {
+        "pred": [
+          [
+            13,
+            6,
+            false
+          ],
+          [
+            32,
+            1,
+            true
+          ]
+        ],
+        "support": 1
+      },
+      {
+        "pred": [
+          [
+            14,
+            1,
+            true
+          ],
+          [
+            22,
+            3,
+            false
+          ]
+        ],
+        "support": 1
+      }
+    ],
+    "rows": [
+      {
+        "id": "2013d3e2.json",
+        "sha": "aa164dea1a0cc24b6d97297d035585ed0edc5c22",
+        "eligible": false,
+        "global": false,
+        "paths": 0,
+        "ms": 0
+      },
+      {
+        "id": "a8c38be5.json",
+        "sha": "f3ed9e34d2099b8c1ef70b46c7d01803a7adfbd6",
+        "eligible": false,
+        "global": false,
+        "paths": 0,
+        "ms": 1
+      },
+      {
+        "id": "b1948b0a.json",
+        "sha": "9a65ed383165741ccf2317e7f5457c36c278e1f5",
+        "eligible": true,
+        "global": true,
+        "paths": 0,
+        "ms": 1
+      },
+      {
+        "id": "41e4d17e.json",
+        "sha": "053132e02de79ac95f2d0d838247689b25c54c7d",
+        "eligible": true,
+        "global": false,
+        "paths": 12,
+        "ms": 24
+      },
+      {
+        "id": "b8cdaf2b.json",
+        "sha": "20c6b5417d6a6f2bbb91ec0de0fe6ca66140b99a",
+        "eligible": true,
+        "global": false,
+        "paths": 15,
+        "ms": 5
+      },
+      {
+        "id": "ded97339.json",
+        "sha": "65b90a7e96b1f0f5c99409bccb3e2198f9e1bf44",
+        "eligible": true,
+        "global": false,
+        "paths": 20,
+        "ms": 12
+      },
+      {
+        "id": "47c1f68c.json",
+        "sha": "38e3ac34942242c86830dbec1d41ebeacf9328da",
+        "eligible": false,
+        "global": false,
+        "paths": 0,
+        "ms": 1
+      },
+      {
+        "id": "f8a8fe49.json",
+        "sha": "69887496a772e98507bc3542cec6bbfa1a203548",
+        "eligible": true,
+        "global": false,
+        "paths": 19,
+        "ms": 28
+      },
+      {
+        "id": "8731374e.json",
+        "sha": "2281f479eda38f7b56664c5bd53ae89fb053e5c5",
+        "eligible": false,
+        "global": false,
+        "paths": 0,
+        "ms": 1
+      },
+      {
+        "id": "e509e548.json",
+        "sha": "ad07d13e9688413f5e1ac9f55da251d6053caad5",
+        "eligible": true,
+        "global": false,
+        "paths": 16,
+        "ms": 14
+      },
+      {
+        "id": "9dfd6313.json",
+        "sha": "ad54e26ed65486fb769482864982b964816429b3",
+        "eligible": true,
+        "global": true,
+        "paths": 0,
+        "ms": 1
+      },
+      {
+        "id": "29623171.json",
+        "sha": "fd7102a5f6fde5069649183f28dfc7813844feb6",
+        "eligible": true,
+        "global": false,
+        "paths": 16,
+        "ms": 15
+      }
+    ],
+    "ms": 115,
+    "unique": 98
+  },
+  "summary": {
+    "atomic6": {
+      "solved": 0,
+      "trainExact": 0,
+      "unsupported": 6,
+      "ms": 617,
+      "nodes": 424,
+      "checks": 26722
+    },
+    "atomic10": {
+      "solved": 0,
+      "trainExact": 5,
+      "unsupported": 6,
+      "ms": 713,
+      "nodes": 720,
+      "checks": 38085
+    },
+    "invented6": {
+      "solved": 0,
+      "trainExact": 0,
+      "unsupported": 6,
+      "ms": 1147,
+      "nodes": 422,
+      "checks": 30507
+    }
+  },
+  "rows": [
+    {
+      "id": "69889d6e.json",
+      "sha": "afbfb69ee4783ea2497ebca1127dd81895808d17",
+      "arms": {
+        "atomic6": {
+          "trainExact": false,
+          "nodes": 13,
+          "checks": 644,
+          "kind": "tree",
+          "ms": 23,
+          "exact": [
+            false
+          ],
+          "solved": false
+        },
+        "atomic10": {
+          "trainExact": false,
+          "nodes": 21,
+          "checks": 1011,
+          "kind": "tree",
+          "ms": 27,
+          "exact": [
+            false
+          ],
+          "solved": false
+        },
+        "invented6": {
+          "trainExact": false,
+          "nodes": 13,
+          "checks": 780,
+          "kind": "tree",
+          "ms": 32,
+          "exact": [
+            false
+          ],
+          "solved": false
+        }
+      }
+    },
+    {
+      "id": "4b6b68e5.json",
+      "sha": "5ec746df32e49b78e52bb7cd5fb7a36eb9c44062",
+      "arms": {
+        "atomic6": {
+          "trainExact": false,
+          "nodes": 27,
+          "checks": 2396,
+          "kind": "tree",
+          "ms": 52,
+          "exact": [
+            false
+          ],
+          "solved": false
+        },
+        "atomic10": {
+          "trainExact": false,
+          "nodes": 39,
+          "checks": 2799,
+          "kind": "tree",
+          "ms": 61,
+          "exact": [
+            false
+          ],
+          "solved": false
+        },
+        "invented6": {
+          "trainExact": false,
+          "nodes": 27,
+          "checks": 2658,
+          "kind": "tree",
+          "ms": 79,
+          "exact": [
+            false
+          ],
+          "solved": false
+        }
+      }
+    },
+    {
+      "id": "1a6449f1.json",
+      "sha": "94bef7cb178572809b6ea813eb65adbc7e83588e",
+      "arms": {
+        "atomic6": {
+          "trainExact": false,
+          "nodes": 0,
+          "checks": 0,
+          "kind": "unsupported_shape",
+          "ms": 0,
+          "exact": [
+            false
+          ],
+          "solved": false
+        },
+        "atomic10": {
+          "trainExact": false,
+          "nodes": 0,
+          "checks": 0,
+          "kind": "unsupported_shape",
+          "ms": 1,
+          "exact": [
+            false
+          ],
+          "solved": false
+        },
+        "invented6": {
+          "trainExact": false,
+          "nodes": 0,
+          "checks": 0,
+          "kind": "unsupported_shape",
+          "ms": 0,
+          "exact": [
+            false
+          ],
+          "solved": false
+        }
+      }
+    },
+    {
+      "id": "2753e76c.json",
+      "sha": "bd4a6e9e39c2bbbb4b6614ab5fbae8bda11220fc",
+      "arms": {
+        "atomic6": {
+          "trainExact": false,
+          "nodes": 0,
+          "checks": 0,
+          "kind": "unsupported_shape",
+          "ms": 1,
+          "exact": [
+            false
+          ],
+          "solved": false
+        },
+        "atomic10": {
+          "trainExact": false,
+          "nodes": 0,
+          "checks": 0,
+          "kind": "unsupported_shape",
+          "ms": 0,
+          "exact": [
+            false
+          ],
+          "solved": false
+        },
+        "invented6": {
+          "trainExact": false,
+          "nodes": 0,
+          "checks": 0,
+          "kind": "unsupported_shape",
+          "ms": 0,
+          "exact": [
+            false
+          ],
+          "solved": false
+        }
+      }
+    },
+    {
+      "id": "79369cc6.json",
+      "sha": "6a6eab10a251258362009152035cfbf59f91d6bb",
+      "arms": {
+        "atomic6": {
+          "trainExact": false,
+          "nodes": 49,
+          "checks": 3797,
+          "kind": "tree",
+          "ms": 41,
+          "exact": [
+            false
+          ],
+          "solved": false
+        },
+        "atomic10": {
+          "trainExact": true,
+          "nodes": 51,
+          "checks": 3916,
+          "kind": "tree",
+          "ms": 45,
+          "exact": [
+            false
+          ],
+          "solved": false
+        },
+        "invented6": {
+          "trainExact": false,
+          "nodes": 47,
+          "checks": 4277,
+          "kind": "tree",
+          "ms": 68,
+          "exact": [
+            false
+          ],
+          "solved": false
+        }
+      }
+    },
+    {
+      "id": "3ee1011a.json",
+      "sha": "ef6888273f7b0b95576669f80630ca9fb0aee1b6",
+      "arms": {
+        "atomic6": {
+          "trainExact": false,
+          "nodes": 0,
+          "checks": 0,
+          "kind": "unsupported_shape",
+          "ms": 2,
+          "exact": [
+            false
+          ],
+          "solved": false
+        },
+        "atomic10": {
+          "trainExact": false,
+          "nodes": 0,
+          "checks": 0,
+          "kind": "unsupported_shape",
+          "ms": 1,
+          "exact": [
+            false
+          ],
+          "solved": false
+        },
+        "invented6": {
+          "trainExact": false,
+          "nodes": 0,
+          "checks": 0,
+          "kind": "unsupported_shape",
+          "ms": 0,
+          "exact": [
+            false
+          ],
+          "solved": false
+        }
+      }
+    },
+    {
+      "id": "692cd3b6.json",
+      "sha": "78cfd81f456393aa54525861f6aa6322a5911c41",
+      "arms": {
+        "atomic6": {
+          "trainExact": false,
+          "nodes": 45,
+          "checks": 1838,
+          "kind": "tree",
+          "ms": 33,
+          "exact": [
+            false
+          ],
+          "solved": false
+        },
+        "atomic10": {
+          "trainExact": false,
+          "nodes": 105,
+          "checks": 3055,
+          "kind": "tree",
+          "ms": 40,
+          "exact": [
+            false
+          ],
+          "solved": false
+        },
+        "invented6": {
+          "trainExact": false,
+          "nodes": 45,
+          "checks": 2104,
+          "kind": "tree",
+          "ms": 48,
+          "exact": [
+            false
+          ],
+          "solved": false
+        }
+      }
+    },
+    {
+      "id": "b0722778.json",
+      "sha": "0a7d1c2de043acbc70dbd1b6598d36191d997a32",
+      "arms": {
+        "atomic6": {
+          "trainExact": false,
+          "nodes": 0,
+          "checks": 0,
+          "kind": "unsupported_shape",
+          "ms": 0,
+          "exact": [
+            false
+          ],
+          "solved": false
+        },
+        "atomic10": {
+          "trainExact": false,
+          "nodes": 0,
+          "checks": 0,
+          "kind": "unsupported_shape",
+          "ms": 0,
+          "exact": [
+            false
+          ],
+          "solved": false
+        },
+        "invented6": {
+          "trainExact": false,
+          "nodes": 0,
+          "checks": 0,
+          "kind": "unsupported_shape",
+          "ms": 1,
+          "exact": [
+            false
+          ],
+          "solved": false
+        }
+      }
+    },
+    {
+      "id": "f3cdc58f.json",
+      "sha": "1051e14c13507a06e471e85d0cd928af5955dd01",
+      "arms": {
+        "atomic6": {
+          "trainExact": false,
+          "nodes": 43,
+          "checks": 2301,
+          "kind": "tree",
+          "ms": 15,
+          "exact": [
+            false
+          ],
+          "solved": false
+        },
+        "atomic10": {
+          "trainExact": true,
+          "nodes": 55,
+          "checks": 2791,
+          "kind": "tree",
+          "ms": 19,
+          "exact": [
+            false
+          ],
+          "solved": false
+        },
+        "invented6": {
+          "trainExact": false,
+          "nodes": 43,
+          "checks": 2701,
+          "kind": "tree",
+          "ms": 26,
+          "exact": [
+            false
+          ],
+          "solved": false
+        }
+      }
+    },
+    {
+      "id": "bcb3040b.json",
+      "sha": "8c786bc3d14137dc1da4df265c0da1d4e0edfb31",
+      "arms": {
+        "atomic6": {
+          "trainExact": false,
+          "nodes": 37,
+          "checks": 2375,
+          "kind": "tree",
+          "ms": 29,
+          "exact": [
+            false
+          ],
+          "solved": false
+        },
+        "atomic10": {
+          "trainExact": false,
+          "nodes": 47,
+          "checks": 2949,
+          "kind": "tree",
+          "ms": 29,
+          "exact": [
+            false
+          ],
+          "solved": false
+        },
+        "invented6": {
+          "trainExact": false,
+          "nodes": 37,
+          "checks": 2737,
+          "kind": "tree",
+          "ms": 45,
+          "exact": [
+            false
+          ],
+          "solved": false
+        }
+      }
+    },
+    {
+      "id": "cf133acc.json",
+      "sha": "d1d07df2fa10135a51584362ada6f0cc5e78d256",
+      "arms": {
+        "atomic6": {
+          "trainExact": false,
+          "nodes": 37,
+          "checks": 1979,
+          "kind": "tree",
+          "ms": 28,
+          "exact": [
+            false
+          ],
+          "solved": false
+        },
+        "atomic10": {
+          "trainExact": false,
+          "nodes": 61,
+          "checks": 2695,
+          "kind": "tree",
+          "ms": 25,
+          "exact": [
+            false
+          ],
+          "solved": false
+        },
+        "invented6": {
+          "trainExact": false,
+          "nodes": 37,
+          "checks": 2544,
+          "kind": "tree",
+          "ms": 46,
+          "exact": [
+            false
+          ],
+          "solved": false
+        }
+      }
+    },
+    {
+      "id": "c3202e5a.json",
+      "sha": "004bde603118184cc81005f771fe2cb61e2d396d",
+      "arms": {
+        "atomic6": {
+          "trainExact": false,
+          "nodes": 0,
+          "checks": 0,
+          "kind": "unsupported_shape",
+          "ms": 0,
+          "exact": [
+            false
+          ],
+          "solved": false
+        },
+        "atomic10": {
+          "trainExact": false,
+          "nodes": 0,
+          "checks": 0,
+          "kind": "unsupported_shape",
+          "ms": 1,
+          "exact": [
+            false
+          ],
+          "solved": false
+        },
+        "invented6": {
+          "trainExact": false,
+          "nodes": 0,
+          "checks": 0,
+          "kind": "unsupported_shape",
+          "ms": 1,
+          "exact": [
+            false
+          ],
+          "solved": false
+        }
+      }
+    },
+    {
+      "id": "ac0c5833.json",
+      "sha": "7258ea1e08fb4c831d2babc42473264df6b90d6e",
+      "arms": {
+        "atomic6": {
+          "trainExact": false,
+          "nodes": 47,
+          "checks": 3273,
+          "kind": "tree",
+          "ms": 100,
+          "exact": [
+            false
+          ],
+          "solved": false
+        },
+        "atomic10": {
+          "trainExact": false,
+          "nodes": 131,
+          "checks": 7077,
+          "kind": "tree",
+          "ms": 146,
+          "exact": [
+            false
+          ],
+          "solved": false
+        },
+        "invented6": {
+          "trainExact": false,
+          "nodes": 47,
+          "checks": 3581,
+          "kind": "tree",
+          "ms": 169,
+          "exact": [
+            false
+          ],
+          "solved": false
+        }
+      }
+    },
+    {
+      "id": "575b1a71.json",
+      "sha": "5f619bf1143a962c05d60bae41ef6125e3db9ff5",
+      "arms": {
+        "atomic6": {
+          "trainExact": false,
+          "nodes": 15,
+          "checks": 580,
+          "kind": "tree",
+          "ms": 7,
+          "exact": [
+            false
+          ],
+          "solved": false
+        },
+        "atomic10": {
+          "trainExact": true,
+          "nodes": 19,
+          "checks": 674,
+          "kind": "tree",
+          "ms": 8,
+          "exact": [
+            false
+          ],
+          "solved": false
+        },
+        "invented6": {
+          "trainExact": false,
+          "nodes": 15,
+          "checks": 714,
+          "kind": "tree",
+          "ms": 14,
+          "exact": [
+            false
+          ],
+          "solved": false
+        }
+      }
+    },
+    {
+      "id": "bd14c3bf.json",
+      "sha": "f10a890360237497c5235d85ea11dd2872989822",
+      "arms": {
+        "atomic6": {
+          "trainExact": false,
+          "nodes": 17,
+          "checks": 1215,
+          "kind": "tree",
+          "ms": 28,
+          "exact": [
+            false
+          ],
+          "solved": false
+        },
+        "atomic10": {
+          "trainExact": false,
+          "nodes": 33,
+          "checks": 2122,
+          "kind": "tree",
+          "ms": 35,
+          "exact": [
+            false
+          ],
+          "solved": false
+        },
+        "invented6": {
+          "trainExact": false,
+          "nodes": 17,
+          "checks": 1403,
+          "kind": "tree",
+          "ms": 49,
+          "exact": [
+            false
+          ],
+          "solved": false
+        }
+      }
+    },
+    {
+      "id": "e1d2900e.json",
+      "sha": "4d61efb93da234bee08940574f74d3630f836bd6",
+      "arms": {
+        "atomic6": {
+          "trainExact": false,
+          "nodes": 33,
+          "checks": 2122,
+          "kind": "tree",
+          "ms": 87,
+          "exact": [
+            false
+          ],
+          "solved": false
+        },
+        "atomic10": {
+          "trainExact": true,
+          "nodes": 57,
+          "checks": 2766,
+          "kind": "tree",
+          "ms": 104,
+          "exact": [
+            false
+          ],
+          "solved": false
+        },
+        "invented6": {
+          "trainExact": false,
+          "nodes": 33,
+          "checks": 2362,
+          "kind": "tree",
+          "ms": 162,
+          "exact": [
+            false
+          ],
+          "solved": false
+        }
+      }
+    },
+    {
+      "id": "af22c60d.json",
+      "sha": "624e64b284310bc8a8b6c495ed5868f71ca8a416",
+      "arms": {
+        "atomic6": {
+          "trainExact": false,
+          "nodes": 13,
+          "checks": 2174,
+          "kind": "tree",
+          "ms": 145,
+          "exact": [
+            false
+          ],
+          "solved": false
+        },
+        "atomic10": {
+          "trainExact": false,
+          "nodes": 21,
+          "checks": 3429,
+          "kind": "tree",
+          "ms": 145,
+          "exact": [
+            false
+          ],
+          "solved": false
+        },
+        "invented6": {
+          "trainExact": false,
+          "nodes": 13,
+          "checks": 2364,
+          "kind": "tree",
+          "ms": 240,
+          "exact": [
+            false
+          ],
+          "solved": false
+        }
+      }
+    },
+    {
+      "id": "070dd51e.json",
+      "sha": "fb9a9c7432f630287bde547e9ba6dd1a9d9cc86a",
+      "arms": {
+        "atomic6": {
+          "trainExact": false,
+          "nodes": 21,
+          "checks": 972,
+          "kind": "tree",
+          "ms": 16,
+          "exact": [
+            false
+          ],
+          "solved": false
+        },
+        "atomic10": {
+          "trainExact": true,
+          "nodes": 27,
+          "checks": 1159,
+          "kind": "tree",
+          "ms": 15,
+          "exact": [
+            false
+          ],
+          "solved": false
+        },
+        "invented6": {
+          "trainExact": false,
+          "nodes": 21,
+          "checks": 1044,
+          "kind": "tree",
+          "ms": 34,
+          "exact": [
+            false
+          ],
+          "solved": false
+        }
+      }
+    },
+    {
+      "id": "817e6c09.json",
+      "sha": "61c8ed353954b554ace6b2ce41bc04488934f850",
+      "arms": {
+        "atomic6": {
+          "trainExact": false,
+          "nodes": 27,
+          "checks": 1056,
+          "kind": "tree",
+          "ms": 10,
+          "exact": [
+            false
+          ],
+          "solved": false
+        },
+        "atomic10": {
+          "trainExact": false,
+          "nodes": 53,
+          "checks": 1642,
+          "kind": "tree",
+          "ms": 11,
+          "exact": [
+            false
+          ],
+          "solved": false
+        },
+        "invented6": {
+          "trainExact": false,
+          "nodes": 27,
+          "checks": 1238,
+          "kind": "tree",
+          "ms": 18,
+          "exact": [
+            false
+          ],
+          "solved": false
+        }
+      }
+    },
+    {
+      "id": "8b28cd80.json",
+      "sha": "8f7a1eb2129fd0df015dc7adc148f5c8e2cb023d",
+      "arms": {
+        "atomic6": {
+          "trainExact": false,
+          "nodes": 0,
+          "checks": 0,
+          "kind": "unsupported_shape",
+          "ms": 0,
+          "exact": [
+            false,
+            false
+          ],
+          "solved": false
+        },
+        "atomic10": {
+          "trainExact": false,
+          "nodes": 0,
+          "checks": 0,
+          "kind": "unsupported_shape",
+          "ms": 0,
+          "exact": [
+            false,
+            false
+          ],
+          "solved": false
+        },
+        "invented6": {
+          "trainExact": false,
+          "nodes": 0,
+          "checks": 0,
+          "kind": "unsupported_shape",
+          "ms": 0,
+          "exact": [
+            false,
+            false
+          ],
+          "solved": false
+        }
+      }
+    }
+  ],
+  "evaluationWallMs": 2369,
+  "observedDiscoveryAndEvaluationMs": 2484,
+  "fullPredictions": [
+    "v019a_eval_part1.json",
+    "v019a_eval_part2.json",
+    "v019a_eval_part3.json",
+    "v019a_eval_part4.json"
+  ],
+  "decision": "NO_GO_SCALE; floor effect; no evidence transfer helps"
+}
