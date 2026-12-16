@@ -1,0 +1,30 @@
+{
+  "input": "d9d99945ab73d2750e2493093fff4d4155ac5cab",
+  "runtime": "JS tool Date.now shim",
+  "selfTest": {
+    "brute": 5.987727364933804,
+    "row": 5.9877273649338045,
+    "column": 5.9877273649338045
+  },
+  "row": {
+    "zero": false,
+    "logZ": 671.7392570126933,
+    "ms": 19417,
+    "pairs": 199229440,
+    "vectorEntries": 1048576,
+    "vectorBytes": 8388608,
+    "workingVectors": 2
+  },
+  "column": {
+    "zero": false,
+    "logZ": 671.7392570126932,
+    "ms": 19273,
+    "pairs": 199229440,
+    "vectorEntries": 1048576,
+    "vectorBytes": 8388608,
+    "workingVectors": 2
+  },
+  "agreement": true,
+  "delta": 1.1368683772161603e-13,
+  "wallMs": 38691
+}
