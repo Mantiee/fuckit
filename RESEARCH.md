@@ -84,3 +84,6 @@ See `research/V09_HYPOTHESIS_FAMILIES.md`: VSA, EGG-SR, SymRegg, knowledge compi
 
 ## v0.9 evidence architecture design
 See `research/V09_EVIDENCE_ARCHITECTURE.md`: evidence, partial mechanisms, revocable decision certificates, reusable experiment programs and verified culture. DRD, ABCI, ATMS, Adapton, incremental proof repair, cross-task active learning and unknown-structure causal learning are direct prior art. Explicit silent-change detection bound and all-in cost gate. No novelty or 100x claim.
+
+## v0.9 evidence architecture headroom
+See `research/V09_EVIDENCE_ARCHITECTURE_HEADROOM.md`: ABCI reported 120s per utility evaluation and 1200s estimated design phase (20 nodes, 500 observations, CPU); ArCO-GP, CAASL and GO-CBED already attack the bottleneck. CAASL training budget 216 A100 GPU-hours/model; no all-in matched timing. Blackwell equivalence is prior art. No 100x evidence.
