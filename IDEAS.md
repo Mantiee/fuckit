@@ -16,3 +16,6 @@ Self-revising units of reasoning with cost-aware verification and revision acros
 
 ## v0.9 iteration 2
 Research question only: self-invented measurement/intervention interfaces that create new observables, rather than selecting existing features or experiments. Prior art and all-in cost bound unresolved; do not implement before adversarial screen. See `research/V09_ACTIVE_INFORMATION_SCREEN.md`.
+
+## v0.9 iteration 3
+Self-invented sensing overlaps Metasensor and learned measurement operators. Research-only next question: can a learner discover a structural property that changes the asymptotic complexity of its own learning algorithm, rather than merely selecting a predefined optimizer? Novelty and cost bounds unresolved. See `research/V09_SELF_INVENTED_SENSES_SCREEN.md`.
