@@ -1,0 +1,56 @@
+{
+  "source_blob": "d9d99945ab73d2750e2493093fff4d4155ac5cab",
+  "input_fingerprint": "3bc58c3c",
+  "load_s": 0.001560858999937409,
+  "compile_and_selftest_s": 1.6152123749998282,
+  "selftest_error": 8.881784197001252e-16,
+  "trials": [
+    {
+      "threads": 1,
+      "sweep": "row",
+      "logZ": 671.7392570126934,
+      "seconds": 0.8201419780000379,
+      "error": 1.1368683772161603e-13
+    },
+    {
+      "threads": 1,
+      "sweep": "column",
+      "logZ": 671.7392570126933,
+      "seconds": 0.9375996149999537,
+      "error": 0
+    },
+    {
+      "threads": 1,
+      "sweep": "row",
+      "logZ": 671.7392570126934,
+      "seconds": 0.7771804750000229,
+      "error": 1.1368683772161603e-13
+    },
+    {
+      "threads": 5,
+      "sweep": "row",
+      "logZ": 671.7392570126934,
+      "seconds": 0.35989585900006205,
+      "error": 1.1368683772161603e-13
+    },
+    {
+      "threads": 5,
+      "sweep": "column",
+      "logZ": 671.7392570126933,
+      "seconds": 0.38653756600001543,
+      "error": 0
+    },
+    {
+      "threads": 5,
+      "sweep": "row",
+      "logZ": 671.7392570126934,
+      "seconds": 0.33742430699999204,
+      "error": 1.1368683772161603e-13
+    }
+  ],
+  "trial_wall_s": 3.6218318780001937,
+  "numba": "0.65.1",
+  "numpy": "2.3.5",
+  "max_threads": 5,
+  "reference_logZ": 671.7392570126933
+}
