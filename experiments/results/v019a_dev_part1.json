@@ -1,0 +1,243 @@
+{
+  "counts": [
+    [
+      "[[0,8,true],[14,5,true]]",
+      1
+    ],
+    [
+      "[[14,10,true],[20,15,true]]",
+      1
+    ],
+    [
+      "[[14,10,true],[20,15,true],[32,0,true]]",
+      1
+    ],
+    [
+      "[[14,10,true],[20,15,false]]",
+      1
+    ],
+    [
+      "[[14,10,true],[20,15,false],[32,0,true]]",
+      1
+    ],
+    [
+      "[[14,10,false],[32,0,true]]",
+      1
+    ],
+    [
+      "[[14,10,false],[19,13,true],[32,0,true]]",
+      1
+    ],
+    [
+      "[[19,13,true],[32,0,false]]",
+      1
+    ],
+    [
+      "[[14,5,false],[19,13,true],[32,0,false]]",
+      1
+    ],
+    [
+      "[[14,10,true],[19,13,false],[20,15,true]]",
+      1
+    ],
+    [
+      "[[14,10,true],[19,13,false],[20,15,false]]",
+      1
+    ],
+    [
+      "[[14,10,false],[19,13,false]]",
+      1
+    ],
+    [
+      "[[10,3,true],[20,4,true]]",
+      1
+    ],
+    [
+      "[[10,3,true],[20,4,true],[22,3,true]]",
+      1
+    ],
+    [
+      "[[10,3,false],[20,4,true]]",
+      1
+    ],
+    [
+      "[[10,3,false],[20,4,true],[22,3,true]]",
+      1
+    ],
+    [
+      "[[20,4,false],[22,3,true]]",
+      1
+    ],
+    [
+      "[[15,2,true],[20,4,false],[22,3,true]]",
+      1
+    ],
+    [
+      "[[2,0,true],[10,4,true]]",
+      1
+    ],
+    [
+      "[[2,0,true],[10,4,true],[22,3,false]]",
+      1
+    ],
+    [
+      "[[2,0,false],[10,4,true]]",
+      1
+    ],
+    [
+      "[[2,0,false],[10,4,true],[22,3,false]]",
+      1
+    ],
+    [
+      "[[10,4,false],[22,3,false]]",
+      1
+    ],
+    [
+      "[[10,4,false],[15,2,true],[22,3,false]]",
+      1
+    ],
+    [
+      "[[10,3,true],[17,1,true]]",
+      1
+    ],
+    [
+      "[[10,3,true],[15,3,true],[17,1,true]]",
+      1
+    ],
+    [
+      "[[15,3,true],[17,1,false]]",
+      1
+    ],
+    [
+      "[[17,1,true],[20,8,true]]",
+      1
+    ],
+    [
+      "[[0,0,true],[17,1,true],[20,8,true]]",
+      1
+    ],
+    [
+      "[[13,1,true],[17,1,false]]",
+      1
+    ],
+    [
+      "[[13,1,true],[17,1,false],[20,8,true]]",
+      1
+    ],
+    [
+      "[[14,1,true],[22,3,true]]",
+      1
+    ],
+    [
+      "[[13,1,false],[14,1,true],[22,3,true]]",
+      1
+    ],
+    [
+      "[[14,1,true],[22,3,false]]",
+      1
+    ],
+    [
+      "[[13,1,false],[14,1,true],[22,3,false]]",
+      1
+    ],
+    [
+      "[[13,2,true],[14,1,false]]",
+      1
+    ],
+    [
+      "[[13,2,false],[14,1,false]]",
+      1
+    ],
+    [
+      "[[19,8,true],[29,0,true]]",
+      1
+    ],
+    [
+      "[[19,8,true],[20,8,false],[29,0,true]]",
+      1
+    ],
+    [
+      "[[13,3,true],[29,0,false]]",
+      1
+    ],
+    [
+      "[[13,3,true],[19,8,true],[29,0,false]]",
+      1
+    ],
+    [
+      "[[3,0,true],[13,3,false]]",
+      1
+    ],
+    [
+      "[[3,0,true],[13,3,false],[29,0,false]]",
+      1
+    ],
+    [
+      "[[3,0,false],[13,3,false]]",
+      1
+    ],
+    [
+      "[[3,0,false],[13,3,false],[29,0,false]]",
+      1
+    ],
+    [
+      "[[19,8,false],[20,8,false]]",
+      1
+    ],
+    [
+      "[[0,0,true],[19,8,false],[20,8,false]]",
+      1
+    ]
+  ],
+  "rows": [
+    {
+      "id": "2013d3e2.json",
+      "sha": "aa164dea1a0cc24b6d97297d035585ed0edc5c22",
+      "eligible": false,
+      "global": false,
+      "paths": 0,
+      "ms": 0
+    },
+    {
+      "id": "a8c38be5.json",
+      "sha": "f3ed9e34d2099b8c1ef70b46c7d01803a7adfbd6",
+      "eligible": false,
+      "global": false,
+      "paths": 0,
+      "ms": 1
+    },
+    {
+      "id": "b1948b0a.json",
+      "sha": "9a65ed383165741ccf2317e7f5457c36c278e1f5",
+      "eligible": true,
+      "global": true,
+      "paths": 0,
+      "ms": 1
+    },
+    {
+      "id": "41e4d17e.json",
+      "sha": "053132e02de79ac95f2d0d838247689b25c54c7d",
+      "eligible": true,
+      "global": false,
+      "paths": 12,
+      "ms": 24
+    },
+    {
+      "id": "b8cdaf2b.json",
+      "sha": "20c6b5417d6a6f2bbb91ec0de0fe6ca66140b99a",
+      "eligible": true,
+      "global": false,
+      "paths": 15,
+      "ms": 5
+    },
+    {
+      "id": "ded97339.json",
+      "sha": "65b90a7e96b1f0f5c99409bccb3e2198f9e1bf44",
+      "eligible": true,
+      "global": false,
+      "paths": 20,
+      "ms": 12
+    }
+  ],
+  "ms": 43
+}
