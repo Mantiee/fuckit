@@ -83,3 +83,6 @@ Both raw JSON artifacts archived and read-back verified: `experiments/results/v0
 
 ## Latest: v0.9 iteration 7 (research only)
 `research/V09_ACQUISITION_COST_SCREEN.md` documents actual acquisition-related gains and limits. PSE's ~10,000x component improvement is not its ~10x reported end-to-end improvement. Strong symbolic/sparse/active alternatives already exist. No accepted 100x candidate. Next concrete action: qualify official PSE baseline within native Windows/22GB VRAM/10-minute initial budget, checking release/dependencies and small published tasks before any user run. Compare direct regression/SINDy if applicable, identify a measured remaining bottleneck; no custom brute-force prototype and no hardware action yet.
+
+## Latest: PSE external baseline installation preflight
+`research/V09_PSE_QUALIFICATION.md` records official source inspection, pinned PyPI 0.1.3 wheel, Windows dependency wheel checks and qualification limitations. No experiment yet. Next concrete action: run isolated native CMD installation/import preflight reusing existing CUDA torch; send console output. Then bounded cold/warm GPU smoke with independent validation, 22,000 MiB/600 s budget. Do not run original A100 configuration blindly.
