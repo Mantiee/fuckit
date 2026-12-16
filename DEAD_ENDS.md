@@ -25,3 +25,6 @@ Do not repeat these unchanged. A rejected experiment is not necessarily a reject
 | v0.8 fixed grid DSL plus learned macros/contextual search priorities | NO_BREAKTHROUGH. Real ARC-AGI-2 training holdout, 5/160 solved for all arms; learned brain ~2.35x slower parallel wall than static at same solved count. Reject unchanged direction; DSL expressivity vs search failure not yet separated. |
 
 | v0.9 reuse-only 100x on compositional continual learning | REJECT conditional hypothesis: published reference budgets 7.5M primitive + 7M composition agent steps; removing all latter with former unchanged gives 1.933x step reduction, not 100x. Not a wall-time bound or general refutation of compositional learning. See research/V09_COMPOSITIONAL_HEADROOM.md. |
+
+## v0.9 current architecture implementation gate
+Rejected launching evidence architecture as breakthrough on the basis of faster experiment selection alone. Modern CAASL/GO-CBED already amortize selection, and old ABCI CPU timings do not establish matched 100x advantage. Conditional rejection, not refutation of evidence-based organization. See `research/V09_EVIDENCE_ARCHITECTURE_HEADROOM.md`.
