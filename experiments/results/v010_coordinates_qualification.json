@@ -1,0 +1,1064 @@
+{
+  "status": "TECHNICAL_PASS",
+  "n": 10,
+  "seeds": [
+    101,
+    102,
+    103
+  ],
+  "source": [
+    {
+      "seed": 101,
+      "acquisition_ms": 4,
+      "observations": 960,
+      "ok": true,
+      "degree": 2,
+      "dictionary": 55,
+      "nullity": 10,
+      "rank": 45,
+      "fit_ms": 6,
+      "goals": 32,
+      "success": 32,
+      "execution_steps": 156,
+      "verification_ms": 1
+    },
+    {
+      "seed": 102,
+      "acquisition_ms": 2,
+      "observations": 960,
+      "ok": true,
+      "degree": 2,
+      "dictionary": 55,
+      "nullity": 10,
+      "rank": 45,
+      "fit_ms": 4,
+      "goals": 32,
+      "success": 32,
+      "execution_steps": 159,
+      "verification_ms": 1
+    },
+    {
+      "seed": 103,
+      "acquisition_ms": 2,
+      "observations": 960,
+      "ok": true,
+      "degree": 2,
+      "dictionary": 55,
+      "nullity": 10,
+      "rank": 45,
+      "fit_ms": 5,
+      "goals": 32,
+      "success": 32,
+      "execution_steps": 171,
+      "verification_ms": 0
+    }
+  ],
+  "targets": [
+    {
+      "seed": 101,
+      "family": "shear",
+      "rep": 0,
+      "acquisition_ms": 5,
+      "observations": 960,
+      "results": {
+        "direct_degree4": {
+          "ok": true,
+          "degree": 4,
+          "dictionary": 385,
+          "nullity": 10,
+          "rank": 375,
+          "fit_ms": 26,
+          "goals": 32,
+          "success": 32,
+          "execution_steps": 149,
+          "verification_ms": 1
+        },
+        "reuse_only": {
+          "ok": false,
+          "reason": "fit_counterexample",
+          "fit_ms": 0,
+          "goals": 32,
+          "success": 0,
+          "execution_steps": 0,
+          "verification_ms": 0
+        },
+        "composed": {
+          "ok": true,
+          "degree": 2,
+          "dictionary": 55,
+          "nullity": 10,
+          "rank": 45,
+          "fit_ms": 6,
+          "goals": 32,
+          "success": 32,
+          "execution_steps": 149,
+          "verification_ms": 1
+        },
+        "direct_degree2": {
+          "ok": false,
+          "reason": "coordinate_dimension",
+          "degree": 2,
+          "dictionary": 55,
+          "nullity": 8,
+          "rank": 47,
+          "fit_ms": 4,
+          "goals": 32,
+          "success": 0,
+          "execution_steps": 0,
+          "verification_ms": 0
+        }
+      }
+    },
+    {
+      "seed": 101,
+      "family": "shear",
+      "rep": 1,
+      "acquisition_ms": 5,
+      "observations": 960,
+      "results": {
+        "reuse_only": {
+          "ok": false,
+          "reason": "fit_counterexample",
+          "fit_ms": 0,
+          "goals": 32,
+          "success": 0,
+          "execution_steps": 0,
+          "verification_ms": 0
+        },
+        "composed": {
+          "ok": true,
+          "degree": 2,
+          "dictionary": 55,
+          "nullity": 10,
+          "rank": 45,
+          "fit_ms": 7,
+          "goals": 32,
+          "success": 32,
+          "execution_steps": 155,
+          "verification_ms": 1
+        },
+        "direct_degree2": {
+          "ok": false,
+          "reason": "coordinate_dimension",
+          "degree": 2,
+          "dictionary": 55,
+          "nullity": 5,
+          "rank": 50,
+          "fit_ms": 4,
+          "goals": 32,
+          "success": 0,
+          "execution_steps": 0,
+          "verification_ms": 0
+        },
+        "direct_degree4": {
+          "ok": true,
+          "degree": 4,
+          "dictionary": 385,
+          "nullity": 10,
+          "rank": 375,
+          "fit_ms": 28,
+          "goals": 32,
+          "success": 32,
+          "execution_steps": 155,
+          "verification_ms": 0
+        }
+      }
+    },
+    {
+      "seed": 101,
+      "family": "fredkin",
+      "rep": 0,
+      "acquisition_ms": 3,
+      "observations": 960,
+      "results": {
+        "reuse_only": {
+          "ok": false,
+          "reason": "fit_counterexample",
+          "fit_ms": 1,
+          "goals": 32,
+          "success": 0,
+          "execution_steps": 0,
+          "verification_ms": 0
+        },
+        "composed": {
+          "ok": true,
+          "degree": 2,
+          "dictionary": 55,
+          "nullity": 10,
+          "rank": 45,
+          "fit_ms": 5,
+          "goals": 32,
+          "success": 32,
+          "execution_steps": 163,
+          "verification_ms": 1
+        },
+        "direct_degree2": {
+          "ok": false,
+          "reason": "coordinate_dimension",
+          "degree": 2,
+          "dictionary": 55,
+          "nullity": 6,
+          "rank": 49,
+          "fit_ms": 3,
+          "goals": 32,
+          "success": 0,
+          "execution_steps": 0,
+          "verification_ms": 0
+        },
+        "direct_degree4": {
+          "ok": true,
+          "degree": 4,
+          "dictionary": 385,
+          "nullity": 10,
+          "rank": 375,
+          "fit_ms": 23,
+          "goals": 32,
+          "success": 32,
+          "execution_steps": 163,
+          "verification_ms": 1
+        }
+      }
+    },
+    {
+      "seed": 101,
+      "family": "fredkin",
+      "rep": 1,
+      "acquisition_ms": 3,
+      "observations": 960,
+      "results": {
+        "composed": {
+          "ok": true,
+          "degree": 2,
+          "dictionary": 55,
+          "nullity": 10,
+          "rank": 45,
+          "fit_ms": 5,
+          "goals": 32,
+          "success": 32,
+          "execution_steps": 165,
+          "verification_ms": 1
+        },
+        "direct_degree2": {
+          "ok": false,
+          "reason": "coordinate_dimension",
+          "degree": 2,
+          "dictionary": 55,
+          "nullity": 9,
+          "rank": 46,
+          "fit_ms": 4,
+          "goals": 32,
+          "success": 0,
+          "execution_steps": 0,
+          "verification_ms": 0
+        },
+        "direct_degree4": {
+          "ok": true,
+          "degree": 4,
+          "dictionary": 385,
+          "nullity": 10,
+          "rank": 375,
+          "fit_ms": 24,
+          "goals": 32,
+          "success": 32,
+          "execution_steps": 165,
+          "verification_ms": 1
+        },
+        "reuse_only": {
+          "ok": false,
+          "reason": "fit_counterexample",
+          "fit_ms": 0,
+          "goals": 32,
+          "success": 0,
+          "execution_steps": 0,
+          "verification_ms": 0
+        }
+      }
+    },
+    {
+      "seed": 102,
+      "family": "shear",
+      "rep": 0,
+      "acquisition_ms": 5,
+      "observations": 960,
+      "results": {
+        "reuse_only": {
+          "ok": false,
+          "reason": "fit_counterexample",
+          "fit_ms": 0,
+          "goals": 32,
+          "success": 0,
+          "execution_steps": 0,
+          "verification_ms": 0
+        },
+        "composed": {
+          "ok": true,
+          "degree": 2,
+          "dictionary": 55,
+          "nullity": 10,
+          "rank": 45,
+          "fit_ms": 6,
+          "goals": 32,
+          "success": 32,
+          "execution_steps": 156,
+          "verification_ms": 0
+        },
+        "direct_degree2": {
+          "ok": false,
+          "reason": "coordinate_dimension",
+          "degree": 2,
+          "dictionary": 55,
+          "nullity": 8,
+          "rank": 47,
+          "fit_ms": 4,
+          "goals": 32,
+          "success": 0,
+          "execution_steps": 0,
+          "verification_ms": 0
+        },
+        "direct_degree4": {
+          "ok": true,
+          "degree": 4,
+          "dictionary": 385,
+          "nullity": 10,
+          "rank": 375,
+          "fit_ms": 25,
+          "goals": 32,
+          "success": 32,
+          "execution_steps": 156,
+          "verification_ms": 1
+        }
+      }
+    },
+    {
+      "seed": 102,
+      "family": "shear",
+      "rep": 1,
+      "acquisition_ms": 6,
+      "observations": 960,
+      "results": {
+        "composed": {
+          "ok": true,
+          "degree": 2,
+          "dictionary": 55,
+          "nullity": 10,
+          "rank": 45,
+          "fit_ms": 8,
+          "goals": 32,
+          "success": 32,
+          "execution_steps": 171,
+          "verification_ms": 2
+        },
+        "direct_degree2": {
+          "ok": false,
+          "reason": "coordinate_dimension",
+          "degree": 2,
+          "dictionary": 55,
+          "nullity": 8,
+          "rank": 47,
+          "fit_ms": 3,
+          "goals": 32,
+          "success": 0,
+          "execution_steps": 0,
+          "verification_ms": 0
+        },
+        "direct_degree4": {
+          "ok": true,
+          "degree": 4,
+          "dictionary": 385,
+          "nullity": 10,
+          "rank": 375,
+          "fit_ms": 36,
+          "goals": 32,
+          "success": 32,
+          "execution_steps": 171,
+          "verification_ms": 1
+        },
+        "reuse_only": {
+          "ok": false,
+          "reason": "fit_counterexample",
+          "fit_ms": 0,
+          "goals": 32,
+          "success": 0,
+          "execution_steps": 0,
+          "verification_ms": 0
+        }
+      }
+    },
+    {
+      "seed": 102,
+      "family": "fredkin",
+      "rep": 0,
+      "acquisition_ms": 3,
+      "observations": 960,
+      "results": {
+        "composed": {
+          "ok": true,
+          "degree": 2,
+          "dictionary": 55,
+          "nullity": 10,
+          "rank": 45,
+          "fit_ms": 5,
+          "goals": 32,
+          "success": 32,
+          "execution_steps": 158,
+          "verification_ms": 1
+        },
+        "direct_degree2": {
+          "ok": false,
+          "reason": "coordinate_dimension",
+          "degree": 2,
+          "dictionary": 55,
+          "nullity": 8,
+          "rank": 47,
+          "fit_ms": 3,
+          "goals": 32,
+          "success": 0,
+          "execution_steps": 0,
+          "verification_ms": 0
+        },
+        "direct_degree4": {
+          "ok": true,
+          "degree": 4,
+          "dictionary": 385,
+          "nullity": 10,
+          "rank": 375,
+          "fit_ms": 25,
+          "goals": 32,
+          "success": 32,
+          "execution_steps": 158,
+          "verification_ms": 0
+        },
+        "reuse_only": {
+          "ok": false,
+          "reason": "fit_counterexample",
+          "fit_ms": 0,
+          "goals": 32,
+          "success": 0,
+          "execution_steps": 0,
+          "verification_ms": 0
+        }
+      }
+    },
+    {
+      "seed": 102,
+      "family": "fredkin",
+      "rep": 1,
+      "acquisition_ms": 4,
+      "observations": 960,
+      "results": {
+        "direct_degree2": {
+          "ok": false,
+          "reason": "coordinate_dimension",
+          "degree": 2,
+          "dictionary": 55,
+          "nullity": 8,
+          "rank": 47,
+          "fit_ms": 4,
+          "goals": 32,
+          "success": 0,
+          "execution_steps": 0,
+          "verification_ms": 0
+        },
+        "direct_degree4": {
+          "ok": true,
+          "degree": 4,
+          "dictionary": 385,
+          "nullity": 10,
+          "rank": 375,
+          "fit_ms": 33,
+          "goals": 32,
+          "success": 32,
+          "execution_steps": 154,
+          "verification_ms": 1
+        },
+        "reuse_only": {
+          "ok": false,
+          "reason": "fit_counterexample",
+          "fit_ms": 0,
+          "goals": 32,
+          "success": 0,
+          "execution_steps": 0,
+          "verification_ms": 0
+        },
+        "composed": {
+          "ok": true,
+          "degree": 2,
+          "dictionary": 55,
+          "nullity": 10,
+          "rank": 45,
+          "fit_ms": 7,
+          "goals": 32,
+          "success": 32,
+          "execution_steps": 154,
+          "verification_ms": 1
+        }
+      }
+    },
+    {
+      "seed": 103,
+      "family": "shear",
+      "rep": 0,
+      "acquisition_ms": 5,
+      "observations": 960,
+      "results": {
+        "composed": {
+          "ok": true,
+          "degree": 2,
+          "dictionary": 55,
+          "nullity": 10,
+          "rank": 45,
+          "fit_ms": 6,
+          "goals": 32,
+          "success": 32,
+          "execution_steps": 182,
+          "verification_ms": 1
+        },
+        "direct_degree2": {
+          "ok": false,
+          "reason": "coordinate_dimension",
+          "degree": 2,
+          "dictionary": 55,
+          "nullity": 8,
+          "rank": 47,
+          "fit_ms": 3,
+          "goals": 32,
+          "success": 0,
+          "execution_steps": 0,
+          "verification_ms": 0
+        },
+        "direct_degree4": {
+          "ok": true,
+          "degree": 4,
+          "dictionary": 385,
+          "nullity": 10,
+          "rank": 375,
+          "fit_ms": 23,
+          "goals": 32,
+          "success": 32,
+          "execution_steps": 182,
+          "verification_ms": 1
+        },
+        "reuse_only": {
+          "ok": false,
+          "reason": "fit_counterexample",
+          "fit_ms": 0,
+          "goals": 32,
+          "success": 0,
+          "execution_steps": 0,
+          "verification_ms": 0
+        }
+      }
+    },
+    {
+      "seed": 103,
+      "family": "shear",
+      "rep": 1,
+      "acquisition_ms": 4,
+      "observations": 960,
+      "results": {
+        "direct_degree2": {
+          "ok": false,
+          "reason": "coordinate_dimension",
+          "degree": 2,
+          "dictionary": 55,
+          "nullity": 7,
+          "rank": 48,
+          "fit_ms": 4,
+          "goals": 32,
+          "success": 0,
+          "execution_steps": 0,
+          "verification_ms": 0
+        },
+        "direct_degree4": {
+          "ok": true,
+          "degree": 4,
+          "dictionary": 385,
+          "nullity": 10,
+          "rank": 375,
+          "fit_ms": 24,
+          "goals": 32,
+          "success": 32,
+          "execution_steps": 153,
+          "verification_ms": 1
+        },
+        "reuse_only": {
+          "ok": false,
+          "reason": "fit_counterexample",
+          "fit_ms": 0,
+          "goals": 32,
+          "success": 0,
+          "execution_steps": 0,
+          "verification_ms": 0
+        },
+        "composed": {
+          "ok": true,
+          "degree": 2,
+          "dictionary": 55,
+          "nullity": 10,
+          "rank": 45,
+          "fit_ms": 7,
+          "goals": 32,
+          "success": 32,
+          "execution_steps": 153,
+          "verification_ms": 0
+        }
+      }
+    },
+    {
+      "seed": 103,
+      "family": "fredkin",
+      "rep": 0,
+      "acquisition_ms": 3,
+      "observations": 960,
+      "results": {
+        "direct_degree2": {
+          "ok": false,
+          "reason": "coordinate_dimension",
+          "degree": 2,
+          "dictionary": 55,
+          "nullity": 6,
+          "rank": 49,
+          "fit_ms": 4,
+          "goals": 32,
+          "success": 0,
+          "execution_steps": 0,
+          "verification_ms": 0
+        },
+        "direct_degree4": {
+          "ok": true,
+          "degree": 4,
+          "dictionary": 385,
+          "nullity": 10,
+          "rank": 375,
+          "fit_ms": 25,
+          "goals": 32,
+          "success": 32,
+          "execution_steps": 163,
+          "verification_ms": 1
+        },
+        "reuse_only": {
+          "ok": false,
+          "reason": "fit_counterexample",
+          "fit_ms": 1,
+          "goals": 32,
+          "success": 0,
+          "execution_steps": 0,
+          "verification_ms": 0
+        },
+        "composed": {
+          "ok": true,
+          "degree": 2,
+          "dictionary": 55,
+          "nullity": 10,
+          "rank": 45,
+          "fit_ms": 6,
+          "goals": 32,
+          "success": 32,
+          "execution_steps": 163,
+          "verification_ms": 0
+        }
+      }
+    },
+    {
+      "seed": 103,
+      "family": "fredkin",
+      "rep": 1,
+      "acquisition_ms": 4,
+      "observations": 960,
+      "results": {
+        "direct_degree4": {
+          "ok": true,
+          "degree": 4,
+          "dictionary": 385,
+          "nullity": 10,
+          "rank": 375,
+          "fit_ms": 28,
+          "goals": 32,
+          "success": 32,
+          "execution_steps": 167,
+          "verification_ms": 1
+        },
+        "reuse_only": {
+          "ok": false,
+          "reason": "fit_counterexample",
+          "fit_ms": 0,
+          "goals": 32,
+          "success": 0,
+          "execution_steps": 0,
+          "verification_ms": 0
+        },
+        "composed": {
+          "ok": true,
+          "degree": 2,
+          "dictionary": 55,
+          "nullity": 10,
+          "rank": 45,
+          "fit_ms": 5,
+          "goals": 32,
+          "success": 32,
+          "execution_steps": 167,
+          "verification_ms": 0
+        },
+        "direct_degree2": {
+          "ok": false,
+          "reason": "coordinate_dimension",
+          "degree": 2,
+          "dictionary": 55,
+          "nullity": 7,
+          "rank": 48,
+          "fit_ms": 4,
+          "goals": 32,
+          "success": 0,
+          "execution_steps": 0,
+          "verification_ms": 0
+        }
+      }
+    }
+  ],
+  "negative": [
+    {
+      "seed": 101,
+      "family": "shear",
+      "rep": 2,
+      "acquisition_ms": 4,
+      "observations": 960,
+      "results": {
+        "composed": {
+          "ok": false,
+          "reason": "coordinate_dimension",
+          "degree": 2,
+          "dictionary": 55,
+          "nullity": 9,
+          "rank": 46,
+          "fit_ms": 4,
+          "goals": 32,
+          "success": 0,
+          "execution_steps": 0,
+          "verification_ms": 0
+        },
+        "direct_degree2": {
+          "ok": false,
+          "reason": "coordinate_dimension",
+          "degree": 2,
+          "dictionary": 55,
+          "nullity": 7,
+          "rank": 48,
+          "fit_ms": 3,
+          "goals": 32,
+          "success": 0,
+          "execution_steps": 0,
+          "verification_ms": 0
+        },
+        "direct_degree4": {
+          "ok": false,
+          "reason": "coordinate_dimension",
+          "degree": 4,
+          "dictionary": 385,
+          "nullity": 9,
+          "rank": 376,
+          "fit_ms": 19,
+          "goals": 32,
+          "success": 0,
+          "execution_steps": 0,
+          "verification_ms": 0
+        },
+        "reuse_only": {
+          "ok": false,
+          "reason": "fit_counterexample",
+          "fit_ms": 0,
+          "goals": 32,
+          "success": 0,
+          "execution_steps": 0,
+          "verification_ms": 0
+        }
+      }
+    },
+    {
+      "seed": 101,
+      "family": "fredkin",
+      "rep": 2,
+      "acquisition_ms": 3,
+      "observations": 960,
+      "results": {
+        "direct_degree2": {
+          "ok": false,
+          "reason": "coordinate_dimension",
+          "degree": 2,
+          "dictionary": 55,
+          "nullity": 8,
+          "rank": 47,
+          "fit_ms": 5,
+          "goals": 32,
+          "success": 0,
+          "execution_steps": 0,
+          "verification_ms": 0
+        },
+        "direct_degree4": {
+          "ok": false,
+          "reason": "coordinate_dimension",
+          "degree": 4,
+          "dictionary": 385,
+          "nullity": 9,
+          "rank": 376,
+          "fit_ms": 22,
+          "goals": 32,
+          "success": 0,
+          "execution_steps": 0,
+          "verification_ms": 0
+        },
+        "reuse_only": {
+          "ok": false,
+          "reason": "fit_counterexample",
+          "fit_ms": 0,
+          "goals": 32,
+          "success": 0,
+          "execution_steps": 0,
+          "verification_ms": 0
+        },
+        "composed": {
+          "ok": false,
+          "reason": "coordinate_dimension",
+          "degree": 2,
+          "dictionary": 55,
+          "nullity": 9,
+          "rank": 46,
+          "fit_ms": 6,
+          "goals": 32,
+          "success": 0,
+          "execution_steps": 0,
+          "verification_ms": 0
+        }
+      }
+    },
+    {
+      "seed": 102,
+      "family": "shear",
+      "rep": 2,
+      "acquisition_ms": 5,
+      "observations": 960,
+      "results": {
+        "direct_degree2": {
+          "ok": false,
+          "reason": "coordinate_dimension",
+          "degree": 2,
+          "dictionary": 55,
+          "nullity": 7,
+          "rank": 48,
+          "fit_ms": 3,
+          "goals": 32,
+          "success": 0,
+          "execution_steps": 0,
+          "verification_ms": 0
+        },
+        "direct_degree4": {
+          "ok": false,
+          "reason": "coordinate_dimension",
+          "degree": 4,
+          "dictionary": 385,
+          "nullity": 9,
+          "rank": 376,
+          "fit_ms": 20,
+          "goals": 32,
+          "success": 0,
+          "execution_steps": 0,
+          "verification_ms": 0
+        },
+        "reuse_only": {
+          "ok": false,
+          "reason": "fit_counterexample",
+          "fit_ms": 0,
+          "goals": 32,
+          "success": 0,
+          "execution_steps": 0,
+          "verification_ms": 0
+        },
+        "composed": {
+          "ok": false,
+          "reason": "coordinate_dimension",
+          "degree": 2,
+          "dictionary": 55,
+          "nullity": 9,
+          "rank": 46,
+          "fit_ms": 4,
+          "goals": 32,
+          "success": 0,
+          "execution_steps": 0,
+          "verification_ms": 0
+        }
+      }
+    },
+    {
+      "seed": 102,
+      "family": "fredkin",
+      "rep": 2,
+      "acquisition_ms": 4,
+      "observations": 960,
+      "results": {
+        "direct_degree4": {
+          "ok": false,
+          "reason": "coordinate_dimension",
+          "degree": 4,
+          "dictionary": 385,
+          "nullity": 9,
+          "rank": 376,
+          "fit_ms": 20,
+          "goals": 32,
+          "success": 0,
+          "execution_steps": 0,
+          "verification_ms": 0
+        },
+        "reuse_only": {
+          "ok": false,
+          "reason": "fit_counterexample",
+          "fit_ms": 0,
+          "goals": 32,
+          "success": 0,
+          "execution_steps": 0,
+          "verification_ms": 0
+        },
+        "composed": {
+          "ok": false,
+          "reason": "coordinate_dimension",
+          "degree": 2,
+          "dictionary": 55,
+          "nullity": 9,
+          "rank": 46,
+          "fit_ms": 4,
+          "goals": 32,
+          "success": 0,
+          "execution_steps": 0,
+          "verification_ms": 0
+        },
+        "direct_degree2": {
+          "ok": false,
+          "reason": "coordinate_dimension",
+          "degree": 2,
+          "dictionary": 55,
+          "nullity": 7,
+          "rank": 48,
+          "fit_ms": 4,
+          "goals": 32,
+          "success": 0,
+          "execution_steps": 0,
+          "verification_ms": 0
+        }
+      }
+    },
+    {
+      "seed": 103,
+      "family": "shear",
+      "rep": 2,
+      "acquisition_ms": 4,
+      "observations": 960,
+      "results": {
+        "direct_degree4": {
+          "ok": false,
+          "reason": "coordinate_dimension",
+          "degree": 4,
+          "dictionary": 385,
+          "nullity": 9,
+          "rank": 376,
+          "fit_ms": 21,
+          "goals": 32,
+          "success": 0,
+          "execution_steps": 0,
+          "verification_ms": 0
+        },
+        "reuse_only": {
+          "ok": false,
+          "reason": "fit_counterexample",
+          "fit_ms": 0,
+          "goals": 32,
+          "success": 0,
+          "execution_steps": 0,
+          "verification_ms": 0
+        },
+        "composed": {
+          "ok": false,
+          "reason": "coordinate_dimension",
+          "degree": 2,
+          "dictionary": 55,
+          "nullity": 9,
+          "rank": 46,
+          "fit_ms": 4,
+          "goals": 32,
+          "success": 0,
+          "execution_steps": 0,
+          "verification_ms": 0
+        },
+        "direct_degree2": {
+          "ok": false,
+          "reason": "coordinate_dimension",
+          "degree": 2,
+          "dictionary": 55,
+          "nullity": 6,
+          "rank": 49,
+          "fit_ms": 3,
+          "goals": 32,
+          "success": 0,
+          "execution_steps": 0,
+          "verification_ms": 0
+        }
+      }
+    },
+    {
+      "seed": 103,
+      "family": "fredkin",
+      "rep": 2,
+      "acquisition_ms": 3,
+      "observations": 960,
+      "results": {
+        "reuse_only": {
+          "ok": false,
+          "reason": "fit_counterexample",
+          "fit_ms": 0,
+          "goals": 32,
+          "success": 0,
+          "execution_steps": 0,
+          "verification_ms": 0
+        },
+        "composed": {
+          "ok": false,
+          "reason": "coordinate_dimension",
+          "degree": 2,
+          "dictionary": 55,
+          "nullity": 9,
+          "rank": 46,
+          "fit_ms": 4,
+          "goals": 32,
+          "success": 0,
+          "execution_steps": 0,
+          "verification_ms": 0
+        },
+        "direct_degree2": {
+          "ok": false,
+          "reason": "coordinate_dimension",
+          "degree": 2,
+          "dictionary": 55,
+          "nullity": 9,
+          "rank": 46,
+          "fit_ms": 3,
+          "goals": 32,
+          "success": 0,
+          "execution_steps": 0,
+          "verification_ms": 0
+        },
+        "direct_degree4": {
+          "ok": false,
+          "reason": "coordinate_dimension",
+          "degree": 4,
+          "dictionary": 385,
+          "nullity": 9,
+          "rank": 376,
+          "fit_ms": 19,
+          "goals": 32,
+          "success": 0,
+          "execution_steps": 0,
+          "verification_ms": 0
+        }
+      }
+    }
+  ],
+  "scope": "Synthetic exact finite-field technical qualification; not benchmark superiority. JS coarse wall times, no GPU.",
+  "wall_ms": 727
+}
