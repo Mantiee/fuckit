@@ -68,3 +68,6 @@ Both raw JSON artifacts archived and read-back verified: `experiments/results/v0
 
 ## Latest: v0.9 iteration 2 (research only)
 `research/V09_ACTIVE_INFORMATION_SCREEN.md` rejects ordinary automatic reformulation and active experiment selection as standalone novelty. Balanced binary tests can reduce ideal query counts by >25000x vs singleton tests at 2^20 hypotheses, but binary search already achieves the bound and charged query execution can erase the gain. No algorithm, code or hardware run. Next concrete research action: assess autonomous creation of executable measurement/intervention interfaces across heterogeneous worlds, checking active perception, sensor/actuator abstractions and experiment-language discovery before any prototype. No accepted 100x candidate yet.
+
+## Latest: v0.9 iteration 3 (research only)
+`research/V09_SELF_INVENTED_SENSES_SCREEN.md` rejects ordinary self-invented sensors as standalone novelty; Metasensor is a direct precedent. Specialized optical hardware can reduce classification energy by ~123x in reported comparison, not a result on user's GPU. No defensible 100x digital mechanism, code, or run. Next concrete research action: assess autonomous changes in asymptotic learning-algorithm complexity against algorithm synthesis, learned optimizers, meta-learning and adaptive algorithm selection. No user hardware action needed.
