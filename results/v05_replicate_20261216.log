@@ -1,0 +1,217 @@
+<Downloads>>python fuckit_v05_replicate.py
+NVIDIA GeForce RTX 3090 2.12.1+cu126 12.6
+REPLICATION: seeds=[1, 2, 3]; 6144 training interactions/arm/seed; 16 fresh worlds/arm/seed; unchanged architecture.
+[seed 1 initialization] train 0/144 (0.0%) | eval 0/192 (0.0%) | elapsed=0.0s ETA=0.0s + unmeasured stages eval steps=0 | CPU 0% process 0% RAM 57% RSS 535 MiB | GPU 4% VRAM 1252/24576 MiB 50 C 147.51 W
+[seed 1 initialization] train 0/144 (0.0%) | eval 0/192 (0.0%) | elapsed=5.2s ETA=0.0s + unmeasured stages eval steps=0 | CPU 25% process 143% RAM 58% RSS 763 MiB | GPU 4% VRAM 1524/24576 MiB 51 C 144.48 W
+seed 1 round 1/24 recurrent: steps=256 reward/step=0.0195 loss=0.0654 update=1.18s steps/s=216.0 torch=19 MiB
+seed 1 round 1/24 plastic: steps=256 reward/step=0.0195 loss=0.0648 update=0.90s steps/s=284.1 torch=20 MiB
+seed 1 round 2/24 plastic: steps=512 reward/step=0.0328 loss=0.0941 update=0.91s steps/s=281.1 torch=20 MiB
+seed 1 round 2/24 recurrent: steps=512 reward/step=0.0328 loss=0.0932 update=0.78s steps/s=327.3 torch=20 MiB
+seed 1 round 3/24 recurrent: steps=768 reward/step=0.0066 loss=-0.0108 update=0.81s steps/s=314.9 torch=20 MiB
+[seed 1 round 3/24 plastic] train 5/144 (3.5%) | eval 0/192 (0.0%) | elapsed=10.9s ETA=2m 07s + unmeasured stages eval steps=0 | CPU 19% process 100% RAM 60% RSS 1682 MiB | GPU 15% VRAM 1565/24576 MiB 44 C 52.85 W
+seed 1 round 3/24 plastic: steps=768 reward/step=0.0027 loss=0.0127 update=0.97s steps/s=264.9 torch=20 MiB
+seed 1 round 4/24 plastic: steps=1024 reward/step=-0.0023 loss=-0.0108 update=0.85s steps/s=301.9 torch=20 MiB
+seed 1 round 4/24 recurrent: steps=1024 reward/step=0.0031 loss=-0.0183 update=0.79s steps/s=322.3 torch=20 MiB
+seed 1 round 5/24 recurrent: steps=1280 reward/step=-0.0012 loss=0.0201 update=0.99s steps/s=258.9 torch=20 MiB
+seed 1 round 5/24 plastic: steps=1280 reward/step=0.0094 loss=0.1982 update=1.14s steps/s=224.4 torch=20 MiB
+[seed 1 round 6/24 plastic] train 10/144 (6.9%) | eval 0/192 (0.0%) | elapsed=16.0s ETA=2m 05s + unmeasured stages eval steps=0 | CPU 20% process 100% RAM 60% RSS 1683 MiB | GPU 18% VRAM 1579/24576 MiB 47 C 86.73 W
+seed 1 round 6/24 plastic: steps=1536 reward/step=-0.0008 loss=0.1608 update=1.22s steps/s=210.4 torch=20 MiB
+seed 1 round 6/24 recurrent: steps=1536 reward/step=0.0125 loss=0.0752 update=1.26s steps/s=202.7 torch=20 MiB
+seed 1 round 7/24 recurrent: steps=1792 reward/step=0.0160 loss=0.0894 update=0.81s steps/s=316.1 torch=20 MiB
+seed 1 round 7/24 plastic: steps=1792 reward/step=0.0184 loss=0.1134 update=0.94s steps/s=273.6 torch=20 MiB
+seed 1 round 8/24 plastic: steps=2048 reward/step=0.0059 loss=0.0242 update=0.91s steps/s=281.3 torch=20 MiB
+seed 1 round 8/24 recurrent: steps=2048 reward/step=0.0195 loss=0.0460 update=0.73s steps/s=352.3 torch=20 MiB
+[seed 1 round 9/24 recurrent] train 16/144 (11.1%) | eval 0/192 (0.0%) | elapsed=21.2s ETA=2m 01s + unmeasured stages eval steps=0 | CPU 17% process 100% RAM 60% RSS 1684 MiB | GPU 31% VRAM 1562/24576 MiB 44 C 53.90 W
+seed 1 round 9/24 recurrent: steps=2304 reward/step=0.0117 loss=0.0040 update=0.80s steps/s=318.2 torch=20 MiB
+seed 1 round 9/24 plastic: steps=2304 reward/step=0.0168 loss=0.0143 update=0.87s steps/s=294.3 torch=20 MiB
+seed 1 round 10/24 plastic: steps=2560 reward/step=0.0078 loss=0.1232 update=1.09s steps/s=235.8 torch=20 MiB
+seed 1 round 10/24 recurrent: steps=2560 reward/step=0.0082 loss=0.0261 update=0.83s steps/s=307.7 torch=20 MiB
+seed 1 round 11/24 recurrent: steps=2816 reward/step=0.0004 loss=0.0710 update=1.02s steps/s=251.0 torch=20 MiB
+[seed 1 round 11/24 plastic] train 21/144 (14.6%) | eval 0/192 (0.0%) | elapsed=26.3s ETA=1m 55s + unmeasured stages eval steps=0 | CPU 13% process 100% RAM 60% RSS 1684 MiB | GPU 19% VRAM 1562/24576 MiB 43 C 51.85 W
+seed 1 round 11/24 plastic: steps=2816 reward/step=0.0043 loss=0.0513 update=1.00s steps/s=254.7 torch=20 MiB
+seed 1 round 12/24 plastic: steps=3072 reward/step=0.0234 loss=0.0775 update=0.89s steps/s=289.2 torch=20 MiB
+seed 1 round 12/24 recurrent: steps=3072 reward/step=0.0172 loss=0.0928 update=0.96s steps/s=267.0 torch=20 MiB
+seed 1 round 13/24 recurrent: steps=3328 reward/step=0.0098 loss=0.0590 update=0.92s steps/s=278.7 torch=20 MiB
+seed 1 round 13/24 plastic: steps=3328 reward/step=0.0188 loss=0.1199 update=1.21s steps/s=211.8 torch=20 MiB
+[seed 1 round 14/24 plastic] train 26/144 (18.1%) | eval 0/192 (0.0%) | elapsed=31.5s ETA=1m 52s + unmeasured stages eval steps=0 | CPU 22% process 100% RAM 61% RSS 1685 MiB | GPU 30% VRAM 1746/24576 MiB 43 C 52.62 W
+seed 1 round 14/24 plastic: steps=3584 reward/step=0.0168 loss=0.0532 update=1.06s steps/s=242.4 torch=20 MiB
+seed 1 round 14/24 recurrent: steps=3584 reward/step=0.0027 loss=0.0045 update=0.93s steps/s=276.4 torch=20 MiB
+seed 1 round 15/24 recurrent: steps=3840 reward/step=0.0039 loss=0.0283 update=0.89s steps/s=288.9 torch=20 MiB
+seed 1 round 15/24 plastic: steps=3840 reward/step=0.0047 loss=0.1123 update=1.08s steps/s=238.0 torch=20 MiB
+seed 1 round 16/24 plastic: steps=4096 reward/step=0.0066 loss=0.1300 update=1.08s steps/s=238.0 torch=20 MiB
+seed 1 round 16/24 recurrent: steps=4096 reward/step=0.0199 loss=0.0974 update=1.04s steps/s=246.1 torch=20 MiB
+[seed 1 round 17/24 recurrent] train 31/144 (21.5%) | eval 0/192 (0.0%) | elapsed=36.6s ETA=1m 48s + unmeasured stages eval steps=0 | CPU 23% process 100% RAM 61% RSS 1685 MiB | GPU 36% VRAM 1586/24576 MiB 44 C 51.99 W
+seed 1 round 17/24 recurrent: steps=4352 reward/step=0.0012 loss=0.0406 update=0.95s steps/s=268.2 torch=20 MiB
+seed 1 round 17/24 plastic: steps=4352 reward/step=0.0137 loss=0.0519 update=0.95s steps/s=270.2 torch=20 MiB
+seed 1 round 18/24 plastic: steps=4608 reward/step=0.0102 loss=0.1508 update=1.08s steps/s=236.6 torch=20 MiB
+seed 1 round 18/24 recurrent: steps=4608 reward/step=0.0090 loss=0.0326 update=0.91s steps/s=282.8 torch=20 MiB
+seed 1 round 19/24 recurrent: steps=4864 reward/step=0.0098 loss=0.0720 update=0.87s steps/s=293.9 torch=20 MiB
+[seed 1 round 19/24 plastic] train 37/144 (25.7%) | eval 0/192 (0.0%) | elapsed=41.8s ETA=1m 42s + unmeasured stages eval steps=0 | CPU 14% process 100% RAM 61% RSS 1685 MiB | GPU 17% VRAM 1567/24576 MiB 44 C 51.55 W
+seed 1 round 19/24 plastic: steps=4864 reward/step=0.0227 loss=0.0398 update=0.92s steps/s=279.6 torch=20 MiB
+seed 1 round 20/24 plastic: steps=5120 reward/step=0.0012 loss=0.0656 update=1.02s steps/s=251.2 torch=20 MiB
+seed 1 round 20/24 recurrent: steps=5120 reward/step=0.0258 loss=0.0888 update=0.87s steps/s=295.1 torch=20 MiB
+seed 1 round 21/24 recurrent: steps=5376 reward/step=0.0098 loss=0.0595 update=0.86s steps/s=297.4 torch=20 MiB
+seed 1 round 21/24 plastic: steps=5376 reward/step=0.0273 loss=0.1577 update=1.10s steps/s=232.7 torch=20 MiB
+[seed 1 round 22/24 plastic] train 42/144 (29.2%) | eval 0/192 (0.0%) | elapsed=46.9s ETA=1m 38s + unmeasured stages eval steps=0 | CPU 21% process 101% RAM 61% RSS 1685 MiB | GPU 25% VRAM 1588/24576 MiB 48 C 89.63 W
+seed 1 round 22/24 plastic: steps=5632 reward/step=0.0133 loss=0.0123 update=0.92s steps/s=278.4 torch=20 MiB
+seed 1 round 22/24 recurrent: steps=5632 reward/step=0.0133 loss=0.0444 update=0.82s steps/s=312.0 torch=20 MiB
+seed 1 round 23/24 recurrent: steps=5888 reward/step=-0.0070 loss=0.0488 update=0.93s steps/s=274.4 torch=20 MiB
+seed 1 round 23/24 plastic: steps=5888 reward/step=0.0191 loss=0.1487 update=0.99s steps/s=258.4 torch=20 MiB
+seed 1 round 24/24 plastic: steps=6144 reward/step=0.0047 loss=0.2197 update=1.19s steps/s=215.8 torch=20 MiB
+[seed 1 round 24/24 recurrent] train 47/144 (32.6%) | eval 0/192 (0.0%) | elapsed=52.1s ETA=1m 33s + unmeasured stages eval steps=0 | CPU 16% process 101% RAM 61% RSS 1685 MiB | GPU 41% VRAM 1563/24576 MiB 45 C 52.20 W
+seed 1 round 24/24 recurrent: steps=6144 reward/step=0.0207 loss=0.1257 update=1.06s steps/s=240.8 torch=20 MiB
+[seed 1 eval random] train 48/144 (33.3%) | eval 8/192 (4.2%) | elapsed=57.2s ETA=1m 32s + unmeasured stages eval steps=1511 | CPU 11% process 100% RAM 61% RSS 1686 MiB | GPU 24% VRAM 1569/24576 MiB 44 C 45.72 W
+seed 1 random            score=1.5439 achievements=2.500 reward=1.600 seconds=8.19
+[seed 1 eval recurrent] train 48/144 (33.3%) | eval 16/192 (8.3%) | elapsed=1m 02s ETA=3m 02s eval steps=3028 | CPU 15% process 101% RAM 61% RSS 1691 MiB | GPU 34% VRAM 1576/24576 MiB 45 C 45.89 W
+[seed 1 eval recurrent] train 48/144 (33.3%) | eval 24/192 (12.5%) | elapsed=1m 07s ETA=2m 29s eval steps=4772 | CPU 12% process 101% RAM 61% RSS 1693 MiB | GPU 34% VRAM 1568/24576 MiB 45 C 45.99 W
+seed 1 recurrent         score=1.4091 achievements=2.688 reward=1.787 seconds=9.59
+[seed 1 eval plastic] train 48/144 (33.3%) | eval 32/192 (16.7%) | elapsed=1m 12s ETA=3m 01s eval steps=6415 | CPU 12% process 100% RAM 61% RSS 1693 MiB | GPU 32% VRAM 1568/24576 MiB 45 C 47.07 W
+[seed 1 eval plastic] train 48/144 (33.3%) | eval 40/192 (20.8%) | elapsed=1m 17s ETA=2m 40s eval steps=7910 | CPU 23% process 101% RAM 61% RSS 1694 MiB | GPU 28% VRAM 1579/24576 MiB 46 C 52.23 W
+seed 1 plastic           score=1.3570 achievements=2.812 reward=1.912 seconds=9.45
+[seed 1 eval plastic_disabled] train 48/144 (33.3%) | eval 48/192 (25.0%) | elapsed=1m 22s ETA=2m 54s eval steps=9553 | CPU 19% process 101% RAM 61% RSS 1694 MiB | GPU 33% VRAM 1775/24576 MiB 46 C 47.94 W
+[seed 1 eval plastic_disabled] train 48/144 (33.3%) | eval 56/192 (29.2%) | elapsed=1m 28s ETA=2m 38s eval steps=11117 | CPU 20% process 100% RAM 62% RSS 1694 MiB | GPU 30% VRAM 1705/24576 MiB 46 C 46.99 W
+seed 1 plastic_disabled  score=1.6241 achievements=2.938 reward=2.037 seconds=10.06
+[seed 2 round 1/24 recurrent] train 48/144 (33.3%) | eval 64/192 (33.3%) | elapsed=1m 33s ETA=2m 47s eval steps=11574 | CPU 20% process 155% RAM 61% RSS 1695 MiB | GPU 82% VRAM 1679/24576 MiB 50 C 55.52 W
+seed 2 round 1/24 recurrent: steps=256 reward/step=-0.0004 loss=-0.0253 update=0.87s steps/s=293.8 torch=21 MiB
+seed 2 round 1/24 plastic: steps=256 reward/step=-0.0004 loss=-0.0261 update=0.84s steps/s=303.6 torch=22 MiB
+seed 2 round 2/24 plastic: steps=512 reward/step=0.0316 loss=0.1036 update=0.81s steps/s=317.0 torch=22 MiB
+seed 2 round 2/24 recurrent: steps=512 reward/step=0.0316 loss=0.1068 update=0.73s steps/s=350.5 torch=22 MiB
+seed 2 round 3/24 recurrent: steps=768 reward/step=0.0156 loss=0.0232 update=0.75s steps/s=343.3 torch=22 MiB
+seed 2 round 3/24 plastic: steps=768 reward/step=0.0156 loss=0.0523 update=0.84s steps/s=304.8 torch=22 MiB
+seed 2 round 4/24 plastic: steps=1024 reward/step=0.0070 loss=0.0090 update=0.83s steps/s=309.9 torch=22 MiB
+[seed 2 round 4/24 recurrent] train 55/144 (38.2%) | eval 64/192 (33.3%) | elapsed=1m 38s ETA=2m 38s eval steps=11574 | CPU 14% process 99% RAM 61% RSS 1697 MiB | GPU 14% VRAM 1600/24576 MiB 47 C 53.67 W
+seed 2 round 4/24 recurrent: steps=1024 reward/step=0.0078 loss=-0.0028 update=0.84s steps/s=305.6 torch=22 MiB
+seed 2 round 5/24 recurrent: steps=1280 reward/step=-0.0066 loss=0.0011 update=0.89s steps/s=286.1 torch=22 MiB
+seed 2 round 5/24 plastic: steps=1280 reward/step=-0.0160 loss=0.1756 update=1.12s steps/s=228.2 torch=22 MiB
+seed 2 round 6/24 plastic: steps=1536 reward/step=-0.0078 loss=0.0763 update=1.19s steps/s=215.0 torch=22 MiB
+seed 2 round 6/24 recurrent: steps=1536 reward/step=-0.0043 loss=-0.0058 update=1.11s steps/s=230.0 torch=22 MiB
+[seed 2 round 7/24 recurrent] train 60/144 (41.7%) | eval 64/192 (33.3%) | elapsed=1m 43s ETA=2m 34s eval steps=11574 | CPU 20% process 101% RAM 60% RSS 1698 MiB | GPU 17% VRAM 1628/24576 MiB 49 C 66.02 W
+seed 2 round 7/24 recurrent: steps=1792 reward/step=0.0059 loss=0.0663 update=1.20s steps/s=213.8 torch=22 MiB
+seed 2 round 7/24 plastic: steps=1792 reward/step=0.0230 loss=0.1298 update=1.00s steps/s=257.0 torch=22 MiB
+seed 2 round 8/24 plastic: steps=2048 reward/step=0.0156 loss=0.0556 update=0.92s steps/s=279.6 torch=22 MiB
+seed 2 round 8/24 recurrent: steps=2048 reward/step=0.0074 loss=0.0506 update=0.96s steps/s=266.8 torch=22 MiB
+seed 2 round 9/24 recurrent: steps=2304 reward/step=0.0344 loss=0.1346 update=0.75s steps/s=343.6 torch=22 MiB
+[seed 2 round 9/24 plastic] train 65/144 (45.1%) | eval 64/192 (33.3%) | elapsed=1m 48s ETA=2m 29s eval steps=11574 | CPU 25% process 100% RAM 60% RSS 1698 MiB | GPU 14% VRAM 1592/24576 MiB 52 C 97.29 W
+seed 2 round 9/24 plastic: steps=2304 reward/step=0.0074 loss=0.0023 update=0.97s steps/s=265.2 torch=22 MiB
+seed 2 round 10/24 plastic: steps=2560 reward/step=0.0098 loss=0.1526 update=1.10s steps/s=232.1 torch=22 MiB
+seed 2 round 10/24 recurrent: steps=2560 reward/step=0.0086 loss=0.0705 update=0.86s steps/s=297.9 torch=22 MiB
+seed 2 round 11/24 recurrent: steps=2816 reward/step=-0.0051 loss=-0.0089 update=1.02s steps/s=250.0 torch=22 MiB
+seed 2 round 11/24 plastic: steps=2816 reward/step=0.0023 loss=0.0104 update=0.98s steps/s=262.2 torch=22 MiB
+[seed 2 round 12/24 plastic] train 70/144 (48.6%) | eval 64/192 (33.3%) | elapsed=1m 54s ETA=2m 25s eval steps=11574 | CPU 19% process 100% RAM 60% RSS 1698 MiB | GPU 16% VRAM 1627/24576 MiB 51 C 89.26 W
+seed 2 round 12/24 plastic: steps=3072 reward/step=0.0063 loss=0.0973 update=1.28s steps/s=200.1 torch=22 MiB
+seed 2 round 12/24 recurrent: steps=3072 reward/step=0.0070 loss=0.0894 update=1.23s steps/s=207.8 torch=22 MiB
+seed 2 round 13/24 recurrent: steps=3328 reward/step=0.0117 loss=0.0244 update=0.84s steps/s=303.7 torch=22 MiB
+seed 2 round 13/24 plastic: steps=3328 reward/step=0.0102 loss=0.1125 update=1.10s steps/s=232.6 torch=22 MiB
+seed 2 round 14/24 plastic: steps=3584 reward/step=0.0305 loss=0.0919 update=0.85s steps/s=302.4 torch=22 MiB
+[seed 2 round 14/24 recurrent] train 75/144 (52.1%) | eval 64/192 (33.3%) | elapsed=1m 59s ETA=2m 20s eval steps=11574 | CPU 23% process 101% RAM 60% RSS 1698 MiB | GPU 20% VRAM 1616/24576 MiB 49 C 55.49 W
+seed 2 round 14/24 recurrent: steps=3584 reward/step=0.0066 loss=0.0397 update=1.02s steps/s=250.3 torch=22 MiB
+seed 2 round 15/24 recurrent: steps=3840 reward/step=0.0195 loss=0.0585 update=0.74s steps/s=345.0 torch=22 MiB
+seed 2 round 15/24 plastic: steps=3840 reward/step=0.0016 loss=0.0498 update=1.02s steps/s=251.8 torch=22 MiB
+seed 2 round 16/24 plastic: steps=4096 reward/step=-0.0055 loss=0.1122 update=1.03s steps/s=247.6 torch=22 MiB
+seed 2 round 16/24 recurrent: steps=4096 reward/step=0.0137 loss=0.0213 update=0.76s steps/s=336.0 torch=22 MiB
+seed 2 round 17/24 recurrent: steps=4352 reward/step=-0.0047 loss=0.0261 update=0.99s steps/s=258.2 torch=22 MiB
+[seed 2 round 17/24 plastic] train 81/144 (56.2%) | eval 64/192 (33.3%) | elapsed=2m 04s ETA=2m 15s eval steps=11574 | CPU 17% process 101% RAM 60% RSS 1698 MiB | GPU 14% VRAM 1629/24576 MiB 49 C 54.45 W
+seed 2 round 17/24 plastic: steps=4352 reward/step=0.0184 loss=0.0545 update=0.97s steps/s=264.7 torch=22 MiB
+seed 2 round 18/24 plastic: steps=4608 reward/step=0.0117 loss=0.1338 update=1.04s steps/s=245.9 torch=22 MiB
+seed 2 round 18/24 recurrent: steps=4608 reward/step=0.0043 loss=0.0614 update=0.93s steps/s=276.3 torch=22 MiB
+seed 2 round 19/24 recurrent: steps=4864 reward/step=0.0148 loss=0.0604 update=0.85s steps/s=300.8 torch=22 MiB
+seed 2 round 19/24 plastic: steps=4864 reward/step=0.0090 loss=0.0167 update=0.95s steps/s=269.5 torch=22 MiB
+[seed 2 round 20/24 plastic] train 86/144 (59.7%) | eval 64/192 (33.3%) | elapsed=2m 09s ETA=2m 10s eval steps=11574 | CPU 15% process 100% RAM 60% RSS 1698 MiB | GPU 23% VRAM 1611/24576 MiB 49 C 55.07 W
+seed 2 round 20/24 plastic: steps=5120 reward/step=0.0258 loss=0.0844 update=1.00s steps/s=256.4 torch=22 MiB
+seed 2 round 20/24 recurrent: steps=5120 reward/step=0.0047 loss=0.0117 update=0.82s steps/s=310.7 torch=22 MiB
+seed 2 round 21/24 recurrent: steps=5376 reward/step=0.0031 loss=0.0229 update=0.84s steps/s=304.3 torch=22 MiB
+seed 2 round 21/24 plastic: steps=5376 reward/step=-0.0027 loss=0.1308 update=1.20s steps/s=212.7 torch=22 MiB
+seed 2 round 22/24 plastic: steps=5632 reward/step=0.0109 loss=0.0374 update=0.86s steps/s=297.3 torch=22 MiB
+seed 2 round 22/24 recurrent: steps=5632 reward/step=0.0117 loss=0.1040 update=1.01s steps/s=254.3 torch=22 MiB
+[seed 2 round 23/24 recurrent] train 92/144 (63.9%) | eval 64/192 (33.3%) | elapsed=2m 14s ETA=2m 04s eval steps=11574 | CPU 17% process 100% RAM 60% RSS 1698 MiB | GPU 23% VRAM 1591/24576 MiB 52 C 95.31 W
+seed 2 round 23/24 recurrent: steps=5888 reward/step=0.0094 loss=0.0590 update=1.02s steps/s=249.9 torch=22 MiB
+seed 2 round 23/24 plastic: steps=5888 reward/step=0.0121 loss=0.1111 update=1.16s steps/s=220.2 torch=22 MiB
+seed 2 round 24/24 plastic: steps=6144 reward/step=0.0059 loss=0.0485 update=0.94s steps/s=273.4 torch=22 MiB
+seed 2 round 24/24 recurrent: steps=6144 reward/step=0.0066 loss=0.0000 update=0.85s steps/s=300.6 torch=22 MiB
+[seed 2 eval random] train 96/144 (66.7%) | eval 64/192 (33.3%) | elapsed=2m 19s ETA=2m 00s eval steps=11639 | CPU 19% process 100% RAM 60% RSS 1698 MiB | GPU 11% VRAM 1574/24576 MiB 50 C 53.34 W
+[seed 2 eval random] train 96/144 (66.7%) | eval 72/192 (37.5%) | elapsed=2m 25s ETA=1m 48s eval steps=13625 | CPU 11% process 101% RAM 60% RSS 1698 MiB | GPU 30% VRAM 1573/24576 MiB 48 C 47.92 W
+seed 2 random            score=1.4507 achievements=2.188 reward=1.225 seconds=8.26
+[seed 2 eval recurrent] train 96/144 (66.7%) | eval 80/192 (41.7%) | elapsed=2m 30s ETA=1m 49s eval steps=15434 | CPU 15% process 100% RAM 60% RSS 1698 MiB | GPU 31% VRAM 1578/24576 MiB 48 C 48.17 W
+[seed 2 eval recurrent] train 96/144 (66.7%) | eval 92/192 (47.9%) | elapsed=2m 35s ETA=1m 35s eval steps=17136 | CPU 10% process 100% RAM 60% RSS 1698 MiB | GPU 36% VRAM 1573/24576 MiB 47 C 48.02 W
+seed 2 recurrent         score=1.4282 achievements=2.062 reward=1.162 seconds=8.98
+[seed 2 eval plastic] train 96/144 (66.7%) | eval 104/192 (54.2%) | elapsed=2m 40s ETA=1m 32s eval steps=18497 | CPU 10% process 101% RAM 60% RSS 1698 MiB | GPU 23% VRAM 1573/24576 MiB 46 C 47.15 W
+seed 2 plastic           score=1.8100 achievements=2.750 reward=1.850 seconds=9.57
+[seed 2 eval plastic_disabled] train 96/144 (66.7%) | eval 112/192 (58.3%) | elapsed=2m 45s ETA=1m 31s eval steps=20137 | CPU 17% process 101% RAM 60% RSS 1698 MiB | GPU 25% VRAM 1590/24576 MiB 46 C 54.03 W
+[seed 2 eval plastic_disabled] train 96/144 (66.7%) | eval 120/192 (62.5%) | elapsed=2m 51s ETA=1m 24s eval steps=21638 | CPU 15% process 100% RAM 60% RSS 1698 MiB | GPU 21% VRAM 1573/24576 MiB 46 C 46.87 W
+seed 2 plastic_disabled  score=1.4045 achievements=2.625 reward=1.725 seconds=9.07
+[seed 3 initialization] train 96/144 (66.7%) | eval 128/192 (66.7%) | elapsed=2m 56s ETA=1m 22s eval steps=22939 | CPU 16% process 149% RAM 60% RSS 1699 MiB | GPU 25% VRAM 1595/24576 MiB 45 C 48.30 W
+seed 3 round 1/24 recurrent: steps=256 reward/step=0.0078 loss=0.0131 update=0.85s steps/s=300.6 torch=21 MiB
+seed 3 round 1/24 plastic: steps=256 reward/step=0.0078 loss=0.0131 update=0.81s steps/s=315.0 torch=22 MiB
+seed 3 round 2/24 plastic: steps=512 reward/step=0.0180 loss=0.0474 update=0.84s steps/s=305.7 torch=22 MiB
+seed 3 round 2/24 recurrent: steps=512 reward/step=0.0180 loss=0.0458 update=0.76s steps/s=335.0 torch=22 MiB
+seed 3 round 3/24 recurrent: steps=768 reward/step=0.0020 loss=-0.0165 update=0.82s steps/s=313.0 torch=22 MiB
+[seed 3 round 3/24 plastic] train 101/144 (70.1%) | eval 128/192 (66.7%) | elapsed=3m 01s ETA=1m 17s eval steps=22939 | CPU 15% process 100% RAM 60% RSS 1699 MiB | GPU 13% VRAM 1573/24576 MiB 46 C 64.72 W
+seed 3 round 3/24 plastic: steps=768 reward/step=0.0059 loss=-0.0058 update=0.97s steps/s=263.2 torch=22 MiB
+seed 3 round 4/24 plastic: steps=1024 reward/step=0.0117 loss=0.0374 update=0.84s steps/s=305.7 torch=22 MiB
+seed 3 round 4/24 recurrent: steps=1024 reward/step=0.0188 loss=0.0750 update=0.73s steps/s=349.0 torch=22 MiB
+seed 3 round 5/24 recurrent: steps=1280 reward/step=-0.0023 loss=0.0368 update=1.00s steps/s=255.6 torch=22 MiB
+seed 3 round 5/24 plastic: steps=1280 reward/step=-0.0035 loss=0.0421 update=1.11s steps/s=231.4 torch=22 MiB
+[seed 3 round 6/24 plastic] train 106/144 (73.6%) | eval 128/192 (66.7%) | elapsed=3m 07s ETA=1m 12s eval steps=22939 | CPU 12% process 101% RAM 60% RSS 1700 MiB | GPU 23% VRAM 1570/24576 MiB 45 C 55.29 W
+seed 3 round 6/24 plastic: steps=1536 reward/step=0.0043 loss=-0.0045 update=1.01s steps/s=252.4 torch=22 MiB
+seed 3 round 6/24 recurrent: steps=1536 reward/step=0.0086 loss=0.0571 update=0.93s steps/s=274.3 torch=22 MiB
+seed 3 round 7/24 recurrent: steps=1792 reward/step=0.0023 loss=0.0153 update=0.85s steps/s=302.4 torch=22 MiB
+seed 3 round 7/24 plastic: steps=1792 reward/step=0.0207 loss=0.0661 update=0.94s steps/s=271.3 torch=22 MiB
+seed 3 round 8/24 plastic: steps=2048 reward/step=0.0105 loss=0.0590 update=0.99s steps/s=259.7 torch=22 MiB
+seed 3 round 8/24 recurrent: steps=2048 reward/step=0.0078 loss=0.0154 update=0.81s steps/s=314.8 torch=22 MiB
+[seed 3 round 9/24 recurrent] train 112/144 (77.8%) | eval 128/192 (66.7%) | elapsed=3m 12s ETA=1m 06s eval steps=22939 | CPU 14% process 99% RAM 60% RSS 1700 MiB | GPU 13% VRAM 1579/24576 MiB 45 C 52.82 W
+seed 3 round 9/24 recurrent: steps=2304 reward/step=0.0039 loss=0.0084 update=1.13s steps/s=227.2 torch=22 MiB
+seed 3 round 9/24 plastic: steps=2304 reward/step=0.0141 loss=0.0691 update=1.08s steps/s=237.2 torch=22 MiB
+seed 3 round 10/24 plastic: steps=2560 reward/step=0.0242 loss=0.1388 update=1.04s steps/s=246.1 torch=22 MiB
+seed 3 round 10/24 recurrent: steps=2560 reward/step=0.0020 loss=0.0149 update=0.97s steps/s=262.7 torch=22 MiB
+seed 3 round 11/24 recurrent: steps=2816 reward/step=0.0180 loss=0.0391 update=0.77s steps/s=331.0 torch=22 MiB
+[seed 3 round 11/24 plastic] train 117/144 (81.2%) | eval 128/192 (66.7%) | elapsed=3m 17s ETA=1m 02s eval steps=22939 | CPU 20% process 100% RAM 60% RSS 1700 MiB | GPU 11% VRAM 1574/24576 MiB 49 C 97.38 W
+seed 3 round 11/24 plastic: steps=2816 reward/step=0.0086 loss=0.0617 update=1.07s steps/s=239.0 torch=22 MiB
+seed 3 round 12/24 plastic: steps=3072 reward/step=0.0035 loss=-0.0048 update=0.92s steps/s=278.3 torch=22 MiB
+seed 3 round 12/24 recurrent: steps=3072 reward/step=0.0012 loss=0.0223 update=0.89s steps/s=287.1 torch=22 MiB
+seed 3 round 13/24 recurrent: steps=3328 reward/step=0.0094 loss=0.0095 update=0.82s steps/s=310.4 torch=22 MiB
+seed 3 round 13/24 plastic: steps=3328 reward/step=0.0180 loss=0.0587 update=0.85s steps/s=301.6 torch=22 MiB
+seed 3 round 14/24 plastic: steps=3584 reward/step=0.0133 loss=0.0572 update=1.02s steps/s=252.0 torch=22 MiB
+[seed 3 round 14/24 recurrent] train 123/144 (85.4%) | eval 128/192 (66.7%) | elapsed=3m 22s ETA=56.6s eval steps=22939 | CPU 14% process 100% RAM 60% RSS 1700 MiB | GPU 17% VRAM 1566/24576 MiB 46 C 54.07 W
+seed 3 round 14/24 recurrent: steps=3584 reward/step=0.0160 loss=0.0629 update=0.98s steps/s=261.3 torch=22 MiB
+seed 3 round 15/24 recurrent: steps=3840 reward/step=0.0117 loss=0.0135 update=0.92s steps/s=278.2 torch=22 MiB
+seed 3 round 15/24 plastic: steps=3840 reward/step=0.0105 loss=0.0310 update=1.04s steps/s=245.4 torch=22 MiB
+seed 3 round 16/24 plastic: steps=4096 reward/step=0.0113 loss=0.0525 update=1.01s steps/s=252.2 torch=22 MiB
+seed 3 round 16/24 recurrent: steps=4096 reward/step=0.0160 loss=0.0829 update=0.93s steps/s=275.3 torch=22 MiB
+[seed 3 round 17/24 recurrent] train 128/144 (88.9%) | eval 128/192 (66.7%) | elapsed=3m 27s ETA=51.8s eval steps=22939 | CPU 15% process 100% RAM 60% RSS 1700 MiB | GPU 16% VRAM 1566/24576 MiB 46 C 53.27 W
+seed 3 round 17/24 recurrent: steps=4352 reward/step=0.0082 loss=0.0018 update=0.92s steps/s=277.7 torch=22 MiB
+seed 3 round 17/24 plastic: steps=4352 reward/step=0.0129 loss=0.0553 update=0.92s steps/s=278.1 torch=22 MiB
+seed 3 round 18/24 plastic: steps=4608 reward/step=0.0020 loss=-0.0110 update=0.88s steps/s=289.6 torch=22 MiB
+seed 3 round 18/24 recurrent: steps=4608 reward/step=0.0086 loss=0.0359 update=0.81s steps/s=315.5 torch=22 MiB
+seed 3 round 19/24 recurrent: steps=4864 reward/step=0.0008 loss=0.0634 update=0.92s steps/s=279.5 torch=22 MiB
+seed 3 round 19/24 plastic: steps=4864 reward/step=0.0074 loss=0.1087 update=1.12s steps/s=229.3 torch=22 MiB
+[seed 3 round 20/24 plastic] train 134/144 (93.1%) | eval 128/192 (66.7%) | elapsed=3m 33s ETA=46.1s eval steps=22939 | CPU 15% process 100% RAM 60% RSS 1700 MiB | GPU 30% VRAM 1566/24576 MiB 47 C 53.64 W
+seed 3 round 20/24 plastic: steps=5120 reward/step=0.0230 loss=0.1242 update=1.06s steps/s=241.8 torch=22 MiB
+seed 3 round 20/24 recurrent: steps=5120 reward/step=0.0188 loss=0.0435 update=0.85s steps/s=300.2 torch=22 MiB
+seed 3 round 21/24 recurrent: steps=5376 reward/step=0.0074 loss=0.0230 update=0.76s steps/s=335.6 torch=22 MiB
+seed 3 round 21/24 plastic: steps=5376 reward/step=0.0117 loss=0.0018 update=0.87s steps/s=293.4 torch=22 MiB
+seed 3 round 22/24 plastic: steps=5632 reward/step=0.0191 loss=0.1519 update=1.08s steps/s=236.6 torch=22 MiB
+[seed 3 round 22/24 recurrent] train 139/144 (96.5%) | eval 128/192 (66.7%) | elapsed=3m 38s ETA=41.3s eval steps=22939 | CPU 12% process 100% RAM 60% RSS 1700 MiB | GPU 16% VRAM 1566/24576 MiB 47 C 54.69 W
+seed 3 round 22/24 recurrent: steps=5632 reward/step=0.0121 loss=0.0841 update=0.84s steps/s=305.5 torch=22 MiB
+seed 3 round 23/24 recurrent: steps=5888 reward/step=-0.0062 loss=0.0544 update=1.11s steps/s=230.0 torch=22 MiB
+seed 3 round 23/24 plastic: steps=5888 reward/step=-0.0031 loss=0.0716 update=1.05s steps/s=243.1 torch=22 MiB
+seed 3 round 24/24 plastic: steps=6144 reward/step=0.0020 loss=0.0265 update=1.08s steps/s=237.0 torch=22 MiB
+seed 3 round 24/24 recurrent: steps=6144 reward/step=0.0070 loss=0.0482 update=0.88s steps/s=292.0 torch=22 MiB
+[seed 3 eval random] train 144/144 (100.0%) | eval 128/192 (66.7%) | elapsed=3m 43s ETA=36.6s eval steps=22939 | CPU 15% process 100% RAM 60% RSS 1700 MiB | GPU 14% VRAM 1574/24576 MiB 50 C 86.00 W
+[seed 3 eval random] train 144/144 (100.0%) | eval 136/192 (70.8%) | elapsed=3m 48s ETA=30.1s eval steps=24606 | CPU 17% process 100% RAM 60% RSS 1700 MiB | GPU 24% VRAM 1565/24576 MiB 47 C 47.66 W
+seed 3 random            score=1.1896 achievements=2.062 reward=1.162 seconds=8.79
+[seed 3 eval recurrent] train 144/144 (100.0%) | eval 144/192 (75.0%) | elapsed=3m 53s ETA=27.3s eval steps=26575 | CPU 12% process 101% RAM 60% RSS 1701 MiB | GPU 7% VRAM 1565/24576 MiB 55 C 149.49 W
+[seed 3 eval recurrent] train 144/144 (100.0%) | eval 152/192 (79.2%) | elapsed=3m 59s ETA=21.6s eval steps=28359 | CPU 15% process 101% RAM 60% RSS 1701 MiB | GPU 32% VRAM 1565/24576 MiB 48 C 48.28 W
+seed 3 recurrent         score=1.2097 achievements=2.250 reward=1.350 seconds=8.80
+[seed 3 eval plastic] train 144/144 (100.0%) | eval 167/192 (87.0%) | elapsed=4m 04s ETA=13.6s eval steps=29985 | CPU 14% process 101% RAM 60% RSS 1702 MiB | GPU 47% VRAM 1575/24576 MiB 47 C 48.46 W
+seed 3 plastic           score=1.2211 achievements=2.438 reward=1.537 seconds=8.61
+[seed 3 eval plastic_disabled] train 144/144 (100.0%) | eval 176/192 (91.7%) | elapsed=4m 09s ETA=9.0s eval steps=31331 | CPU 12% process 101% RAM 59% RSS 1702 MiB | GPU 4% VRAM 1596/24576 MiB 53 C 147.45 W
+[seed 3 eval plastic_disabled] train 144/144 (100.0%) | eval 184/192 (95.8%) | elapsed=4m 14s ETA=4.3s eval steps=32832 | CPU 15% process 101% RAM 60% RSS 1702 MiB | GPU 30% VRAM 1614/24576 MiB 47 C 53.90 W
+seed 3 plastic_disabled  score=1.0860 achievements=2.500 reward=1.600 seconds=9.53
+INDEPENDENT TRAINING SEED SUMMARY: ['1', '2', '3']
+plastic_vs_random {"per_seed_deltas": [-0.18695201228110925, 0.3593196989230627, 0.03152036595835206], "mean_delta": 0.06796268420010183, "wins": 2, "n": 3}
+plastic_vs_recurrent {"per_seed_deltas": [-0.05213883993023316, 0.3818360311184623, 0.011439819645188809], "mean_delta": 0.11371233694447265, "wins": 2, "n": 3}
+plastic_vs_plastic_disabled {"per_seed_deltas": [-0.26707460033427477, 0.40555217082129413, 0.13516348945027357], "mean_delta": 0.0912136866457643, "wins": 2, "n": 3}
+complete not_consistently_positive_or_incomplete
+Report: fuckit_v05_runs\20261216_081545_replicate\report.json
+
+<Downloads>>

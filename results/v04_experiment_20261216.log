@@ -1,0 +1,546 @@
+
+<Downloads>>python fuckit_v04_experiment.py
+NVIDIA GeForce RTX 3090 2.12.1+cu126 12.6
+CULTURAL ARTIFACT GATE; finite maps, hidden targets; no teacher, no ecological duels or lifetime structural growth.
+Seed 0 private
+  dev 1/12: fit=2/16 heldout=0.000 trials=1024 0.144s
+  dev 2/12: fit=1/16 heldout=0.004 trials=1024 0.053s
+  dev 3/12: fit=1/16 heldout=0.000 trials=1024 0.053s
+  dev 4/12: fit=1/16 heldout=0.013 trials=1024 0.053s
+  dev 5/12: fit=2/16 heldout=0.008 trials=1024 0.055s
+  dev 6/12: fit=1/16 heldout=0.000 trials=1024 0.054s
+  dev 7/12: fit=2/16 heldout=0.000 trials=1024 0.050s
+  dev 8/12: fit=1/16 heldout=0.004 trials=1024 0.052s
+  dev 9/12: fit=2/16 heldout=0.025 trials=1024 0.053s
+  dev 10/12: fit=1/16 heldout=0.000 trials=1024 0.053s
+  dev 11/12: fit=1/16 heldout=0.000 trials=1024 0.052s
+  dev 12/12: fit=1/16 heldout=0.000 trials=1024 0.053s
+  test 1/8: fit=10/16 heldout=0.492 trials=1024 0.047s
+  test 2/8: fit=3/16 heldout=0.254 trials=1024 0.047s
+  test 3/8: fit=1/16 heldout=0.013 trials=1024 0.049s
+  test 4/8: fit=3/16 heldout=0.121 trials=1024 0.049s
+  test 5/8: fit=6/16 heldout=0.375 trials=1024 0.048s
+  test 6/8: fit=4/16 heldout=0.250 trials=1024 0.050s
+  test 7/8: fit=2/16 heldout=0.058 trials=1024 0.049s
+  test 8/8: fit=2/16 heldout=0.004 trials=1024 0.049s
+  TEST {"all":{"n":8,"solved":0,"accuracy":0.1958333461661823},"linked":{"n":6,"solved":0,"accuracy":0.11666667251847684},"unlinked":{"n":2,"solved":0,"accuracy":0.4333333671092987},"candidates":8192,"seconds":0.38637170000583865,"archive_offers":0,"archive_reads":0,"failure_reads":0,"reused_winners":0,"failure_ancestry_winners":0}
+Seed 0 success
+  dev 1/12: fit=1/16 heldout=0.021 trials=1024 0.088s
+  dev 2/12: fit=1/16 heldout=0.000 trials=1024 0.060s
+  dev 3/12: fit=1/16 heldout=0.000 trials=1024 0.063s
+  dev 4/12: fit=1/16 heldout=0.013 trials=1024 0.061s
+  dev 5/12: fit=2/16 heldout=0.008 trials=1024 0.064s
+  dev 6/12: fit=1/16 heldout=0.004 trials=1024 0.060s
+  dev 7/12: fit=1/16 heldout=0.000 trials=1024 0.058s
+  dev 8/12: fit=1/16 heldout=0.000 trials=1024 0.066s
+  dev 9/12: fit=1/16 heldout=0.000 trials=1024 0.057s
+  dev 10/12: fit=1/16 heldout=0.004 trials=1024 0.059s
+  dev 11/12: fit=1/16 heldout=0.017 trials=1024 0.062s
+  dev 12/12: fit=1/16 heldout=0.000 trials=1024 0.059s
+  test 1/8: fit=2/16 heldout=0.058 trials=1024 0.054s
+  test 2/8: fit=3/16 heldout=0.254 trials=1024 0.054s
+  test 3/8: fit=1/16 heldout=0.000 trials=1024 0.053s
+  test 4/8: fit=1/16 heldout=0.013 trials=1024 0.056s
+  test 5/8: fit=2/16 heldout=0.125 trials=1024 0.053s
+  test 6/8: fit=1/16 heldout=0.013 trials=1024 0.056s
+  test 7/8: fit=3/16 heldout=0.071 trials=1024 0.055s
+  test 8/8: fit=1/16 heldout=0.004 trials=1024 0.084s
+  TEST {"all":{"n":8,"solved":0,"accuracy":0.06718750490108505},"linked":{"n":6,"solved":0,"accuracy":0.059027783650284014},"unlinked":{"n":2,"solved":0,"accuracy":0.09166666865348816},"candidates":8192,"seconds":0.463596299989149,"archive_offers":0,"archive_reads":0,"failure_reads":0,"reused_winners":0,"failure_ancestry_winners":0}
+Seed 0 success_failure
+  dev 1/12: fit=1/16 heldout=0.021 trials=1024 0.090s
+  dev 2/12: fit=2/16 heldout=0.000 trials=1024 0.103s
+  dev 3/12: fit=2/16 heldout=0.000 trials=1024 0.070s
+  dev 4/12: fit=1/16 heldout=0.004 trials=1024 0.068s
+  dev 5/12: fit=2/16 heldout=0.008 trials=1024 0.068s
+  dev 6/12: fit=2/16 heldout=0.000 trials=1024 0.070s
+  dev 7/12: fit=2/16 heldout=0.004 trials=1024 0.071s
+  dev 8/12: fit=3/16 heldout=0.050 trials=1024 0.071s
+  dev 9/12: fit=2/16 heldout=0.013 trials=1024 0.069s
+  dev 10/12: fit=1/16 heldout=0.004 trials=1024 0.071s
+  dev 11/12: fit=1/16 heldout=0.013 trials=1024 0.069s
+  dev 12/12: fit=2/16 heldout=0.000 trials=1024 0.072s
+  test 1/8: fit=10/16 heldout=0.492 trials=1024 0.066s
+  test 2/8: fit=3/16 heldout=0.121 trials=1024 0.062s
+  test 3/8: fit=1/16 heldout=0.013 trials=1024 0.066s
+  test 4/8: fit=1/16 heldout=0.029 trials=1024 0.063s
+  test 5/8: fit=5/16 heldout=0.246 trials=1024 0.063s
+  test 6/8: fit=2/16 heldout=0.125 trials=1024 0.065s
+  test 7/8: fit=2/16 heldout=0.025 trials=1024 0.062s
+  test 8/8: fit=2/16 heldout=0.000 trials=1024 0.065s
+  TEST {"all":{"n":8,"solved":0,"accuracy":0.13125000824220479},"linked":{"n":6,"solved":0,"accuracy":0.052083334885537624},"unlinked":{"n":2,"solved":0,"accuracy":0.36875002831220627},"candidates":8192,"seconds":0.5105143999680877,"archive_offers":8192,"archive_reads":2560,"failure_reads":2560,"reused_winners":4,"failure_ancestry_winners":4}
+Seed 0 selective
+  dev 1/12: fit=1/16 heldout=0.021 trials=1024 0.060s
+  dev 2/12: fit=1/16 heldout=0.000 trials=1024 0.060s
+  dev 3/12: fit=1/16 heldout=0.000 trials=1024 0.064s
+  dev 4/12: fit=1/16 heldout=0.013 trials=1024 0.063s
+  dev 5/12: fit=2/16 heldout=0.008 trials=1024 0.067s
+  dev 6/12: fit=1/16 heldout=0.004 trials=1024 0.062s
+  dev 7/12: fit=1/16 heldout=0.000 trials=1024 0.059s
+  dev 8/12: fit=1/16 heldout=0.000 trials=1024 0.062s
+  dev 9/12: fit=1/16 heldout=0.000 trials=1024 0.063s
+  dev 10/12: fit=1/16 heldout=0.004 trials=1024 0.063s
+  dev 11/12: fit=1/16 heldout=0.017 trials=1024 0.060s
+  dev 12/12: fit=1/16 heldout=0.000 trials=1024 0.061s
+  test 1/8: fit=2/16 heldout=0.058 trials=1024 0.066s
+  test 2/8: fit=3/16 heldout=0.254 trials=1024 0.053s
+  test 3/8: fit=1/16 heldout=0.000 trials=1024 0.053s
+  test 4/8: fit=1/16 heldout=0.013 trials=1024 0.067s
+  test 5/8: fit=2/16 heldout=0.125 trials=1024 0.055s
+  test 6/8: fit=1/16 heldout=0.013 trials=1024 0.053s
+  test 7/8: fit=3/16 heldout=0.071 trials=1024 0.054s
+  test 8/8: fit=1/16 heldout=0.004 trials=1024 0.054s
+  TEST {"all":{"n":8,"solved":0,"accuracy":0.06718750490108505},"linked":{"n":6,"solved":0,"accuracy":0.059027783650284014},"unlinked":{"n":2,"solved":0,"accuracy":0.09166666865348816},"candidates":8192,"seconds":0.4557074999611359,"archive_offers":0,"archive_reads":0,"failure_reads":0,"reused_winners":0,"failure_ancestry_winners":0}
+Seed 0 fixed_social
+  dev 1/12: fit=1/16 heldout=0.021 trials=1024 0.055s
+  dev 2/12: fit=1/16 heldout=0.000 trials=1024 0.063s
+  dev 3/12: fit=2/16 heldout=0.000 trials=1024 0.063s
+  dev 4/12: fit=2/16 heldout=0.008 trials=1024 0.064s
+  dev 5/12: fit=2/16 heldout=0.008 trials=1024 0.063s
+  dev 6/12: fit=1/16 heldout=0.008 trials=1024 0.068s
+  dev 7/12: fit=1/16 heldout=0.004 trials=1024 0.076s
+  dev 8/12: fit=1/16 heldout=0.050 trials=1024 0.069s
+  dev 9/12: fit=1/16 heldout=0.013 trials=1024 0.066s
+  dev 10/12: fit=1/16 heldout=0.004 trials=1024 0.063s
+  dev 11/12: fit=1/16 heldout=0.000 trials=1024 0.062s
+  dev 12/12: fit=2/16 heldout=0.004 trials=1024 0.064s
+  test 1/8: fit=16/16 heldout=1.000 trials=1024 0.063s
+  test 2/8: fit=4/16 heldout=0.250 trials=1024 0.062s
+  test 3/8: fit=2/16 heldout=0.025 trials=1024 0.065s
+  test 4/8: fit=1/16 heldout=0.062 trials=1024 0.065s
+  test 5/8: fit=3/16 heldout=0.121 trials=1024 0.064s
+  test 6/8: fit=2/16 heldout=0.125 trials=1024 0.064s
+  test 7/8: fit=1/16 heldout=0.029 trials=1024 0.064s
+  test 8/8: fit=2/16 heldout=0.000 trials=1024 0.072s
+  TEST {"all":{"n":8,"solved":1,"accuracy":0.20156250102445483},"linked":{"n":6,"solved":0,"accuracy":0.08194444514811039},"unlinked":{"n":2,"solved":1,"accuracy":0.5604166686534882},"candidates":8192,"seconds":0.5204701999609824,"archive_offers":8192,"archive_reads":2233,"failure_reads":2221,"reused_winners":5,"failure_ancestry_winners":5}
+Seed 0 restart
+  dev 1/12: fit=2/16 heldout=0.000 trials=1024 0.050s
+  dev 2/12: fit=1/16 heldout=0.004 trials=1024 0.049s
+  dev 3/12: fit=1/16 heldout=0.000 trials=1024 0.049s
+  dev 4/12: fit=1/16 heldout=0.013 trials=1024 0.049s
+  dev 5/12: fit=2/16 heldout=0.008 trials=1024 0.050s
+  dev 6/12: fit=1/16 heldout=0.000 trials=1024 0.047s
+  dev 7/12: fit=2/16 heldout=0.000 trials=1024 0.047s
+  dev 8/12: fit=1/16 heldout=0.004 trials=1024 0.050s
+  dev 9/12: fit=1/16 heldout=0.000 trials=1024 0.049s
+  dev 10/12: fit=1/16 heldout=0.004 trials=1024 0.049s
+  dev 11/12: fit=1/16 heldout=0.004 trials=1024 0.051s
+  dev 12/12: fit=1/16 heldout=0.004 trials=1024 0.050s
+  test 1/8: fit=16/16 heldout=1.000 trials=1024 0.049s
+  test 2/8: fit=3/16 heldout=0.254 trials=1024 0.051s
+  test 3/8: fit=1/16 heldout=0.013 trials=1024 0.050s
+  test 4/8: fit=1/16 heldout=0.029 trials=1024 0.050s
+  test 5/8: fit=3/16 heldout=0.121 trials=1024 0.049s
+  test 6/8: fit=4/16 heldout=0.250 trials=1024 0.048s
+  test 7/8: fit=2/16 heldout=0.025 trials=1024 0.047s
+  test 8/8: fit=1/16 heldout=0.004 trials=1024 0.048s
+  TEST {"all":{"n":8,"solved":1,"accuracy":0.21197917108656839},"linked":{"n":6,"solved":0,"accuracy":0.0958333385642618},"unlinked":{"n":2,"solved":1,"accuracy":0.5604166686534882},"candidates":8192,"seconds":0.3919229000166524,"archive_offers":0,"archive_reads":0,"failure_reads":0,"reused_winners":0,"failure_ancestry_winners":0}
+Seed 0 immortal
+  dev 1/12: fit=2/16 heldout=0.000 trials=1024 0.049s
+  dev 2/12: fit=1/16 heldout=0.004 trials=1024 0.048s
+  dev 3/12: fit=1/16 heldout=0.021 trials=1024 0.049s
+  dev 4/12: fit=2/16 heldout=0.013 trials=1024 0.048s
+  dev 5/12: fit=2/16 heldout=0.008 trials=1024 0.049s
+  dev 6/12: fit=1/16 heldout=0.008 trials=1024 0.054s
+  dev 7/12: fit=2/16 heldout=0.000 trials=1024 0.051s
+  dev 8/12: fit=1/16 heldout=0.004 trials=1024 0.050s
+  dev 9/12: fit=1/16 heldout=0.000 trials=1024 0.049s
+  dev 10/12: fit=1/16 heldout=0.000 trials=1024 0.049s
+  dev 11/12: fit=1/16 heldout=0.000 trials=1024 0.050s
+  dev 12/12: fit=1/16 heldout=0.008 trials=1024 0.050s
+  test 1/8: fit=16/16 heldout=1.000 trials=1024 0.049s
+  test 2/8: fit=3/16 heldout=0.254 trials=1024 0.050s
+  test 3/8: fit=6/16 heldout=0.642 trials=1024 0.051s
+  test 4/8: fit=1/16 heldout=0.004 trials=1024 0.048s
+  test 5/8: fit=3/16 heldout=0.121 trials=1024 0.048s
+  test 6/8: fit=2/16 heldout=0.125 trials=1024 0.048s
+  test 7/8: fit=2/16 heldout=0.025 trials=1024 0.048s
+  test 8/8: fit=1/16 heldout=0.000 trials=1024 0.049s
+  TEST {"all":{"n":8,"solved":1,"accuracy":0.2713541761622764},"linked":{"n":6,"solved":0,"accuracy":0.17500001199853918},"unlinked":{"n":2,"solved":1,"accuracy":0.5604166686534882},"candidates":8192,"seconds":0.3904237999522593,"archive_offers":8192,"archive_reads":2853,"failure_reads":0,"reused_winners":5,"failure_ancestry_winners":0}
+Seed 0 beam
+  dev 1/12: fit=2/16 heldout=0.000 trials=1024 0.173s
+  dev 2/12: fit=2/16 heldout=0.004 trials=1024 0.050s
+  dev 3/12: fit=2/16 heldout=0.008 trials=1024 0.033s
+  dev 4/12: fit=2/16 heldout=0.004 trials=1024 0.029s
+  dev 5/12: fit=2/16 heldout=0.004 trials=1024 0.023s
+  dev 6/12: fit=2/16 heldout=0.000 trials=1024 0.024s
+  dev 7/12: fit=2/16 heldout=0.000 trials=1024 0.026s
+  dev 8/12: fit=1/16 heldout=0.008 trials=1024 0.030s
+  dev 9/12: fit=1/16 heldout=0.013 trials=1024 0.031s
+  dev 10/12: fit=1/16 heldout=0.004 trials=1024 0.030s
+  dev 11/12: fit=1/16 heldout=0.000 trials=1024 0.025s
+  dev 12/12: fit=2/16 heldout=0.004 trials=1024 0.025s
+  test 1/8: fit=2/16 heldout=0.004 trials=1024 0.030s
+  test 2/8: fit=2/16 heldout=0.008 trials=1024 0.023s
+  test 3/8: fit=2/16 heldout=0.004 trials=1024 0.023s
+  test 4/8: fit=2/16 heldout=0.004 trials=1024 0.025s
+  test 5/8: fit=2/16 heldout=0.125 trials=1024 0.028s
+  test 6/8: fit=2/16 heldout=0.004 trials=1024 0.023s
+  test 7/8: fit=2/16 heldout=0.000 trials=1024 0.024s
+  test 8/8: fit=2/16 heldout=0.000 trials=1024 0.023s
+  TEST {"all":{"n":8,"solved":0,"accuracy":0.01875000016298145},"linked":{"n":6,"solved":0,"accuracy":0.0034722224033127227},"unlinked":{"n":2,"solved":0,"accuracy":0.06458333344198763},"candidates":8192,"seconds":0.1988936000270769,"archive_offers":0,"archive_reads":0,"failure_reads":0,"reused_winners":0,"failure_ancestry_winners":0}
+Seed 1 private
+  dev 1/12: fit=1/16 heldout=0.029 trials=1024 0.052s
+  dev 2/12: fit=1/16 heldout=0.008 trials=1024 0.055s
+  dev 3/12: fit=2/16 heldout=0.004 trials=1024 0.053s
+  dev 4/12: fit=1/16 heldout=0.096 trials=1024 0.054s
+  dev 5/12: fit=1/16 heldout=0.008 trials=1024 0.055s
+  dev 6/12: fit=1/16 heldout=0.000 trials=1024 0.054s
+  dev 7/12: fit=1/16 heldout=0.004 trials=1024 0.054s
+  dev 8/12: fit=1/16 heldout=0.004 trials=1024 0.054s
+  dev 9/12: fit=2/16 heldout=0.025 trials=1024 0.067s
+  dev 10/12: fit=1/16 heldout=0.013 trials=1024 0.053s
+  dev 11/12: fit=2/16 heldout=0.021 trials=1024 0.053s
+  dev 12/12: fit=1/16 heldout=0.000 trials=1024 0.052s
+  test 1/8: fit=2/16 heldout=0.000 trials=1024 0.047s
+  test 2/8: fit=1/16 heldout=0.000 trials=1024 0.045s
+  test 3/8: fit=2/16 heldout=0.000 trials=1024 0.047s
+  test 4/8: fit=1/16 heldout=0.000 trials=1024 0.047s
+  test 5/8: fit=2/16 heldout=0.008 trials=1024 0.050s
+  test 6/8: fit=2/16 heldout=0.004 trials=1024 0.049s
+  test 7/8: fit=1/16 heldout=0.004 trials=1024 0.055s
+  test 8/8: fit=2/16 heldout=0.025 trials=1024 0.047s
+  TEST {"all":{"n":8,"solved":0,"accuracy":0.005208333721384406},"linked":{"n":6,"solved":0,"accuracy":0.005555556000520785},"unlinked":{"n":2,"solved":0,"accuracy":0.004166666883975267},"candidates":8192,"seconds":0.38634599998476915,"archive_offers":0,"archive_reads":0,"failure_reads":0,"reused_winners":0,"failure_ancestry_winners":0}
+Seed 1 success
+  dev 1/12: fit=1/16 heldout=0.004 trials=1024 0.057s
+  dev 2/12: fit=1/16 heldout=0.000 trials=1024 0.058s
+  dev 3/12: fit=1/16 heldout=0.004 trials=1024 0.058s
+  dev 4/12: fit=2/16 heldout=0.096 trials=1024 0.062s
+  dev 5/12: fit=1/16 heldout=0.004 trials=1024 0.056s
+  dev 6/12: fit=1/16 heldout=0.004 trials=1024 0.058s
+  dev 7/12: fit=1/16 heldout=0.004 trials=1024 0.059s
+  dev 8/12: fit=1/16 heldout=0.029 trials=1024 0.099s
+  dev 9/12: fit=2/16 heldout=0.029 trials=1024 0.058s
+  dev 10/12: fit=1/16 heldout=0.013 trials=1024 0.058s
+  dev 11/12: fit=2/16 heldout=0.042 trials=1024 0.060s
+  dev 12/12: fit=1/16 heldout=0.004 trials=1024 0.066s
+  test 1/8: fit=1/16 heldout=0.029 trials=1024 0.068s
+  test 2/8: fit=16/16 heldout=1.000 trials=1024 0.054s
+  test 3/8: fit=16/16 heldout=1.000 trials=1024 0.062s
+  test 4/8: fit=2/16 heldout=0.058 trials=1024 0.063s
+  test 5/8: fit=1/16 heldout=0.013 trials=1024 0.060s
+  test 6/8: fit=1/16 heldout=0.000 trials=1024 0.063s
+  test 7/8: fit=1/16 heldout=0.000 trials=1024 0.063s
+  test 8/8: fit=16/16 heldout=1.000 trials=1024 0.063s
+  TEST {"all":{"n":8,"solved":3,"accuracy":0.38750000088475645},"linked":{"n":6,"solved":3,"accuracy":0.5097222228844961},"unlinked":{"n":2,"solved":0,"accuracy":0.020833334885537624},"candidates":8192,"seconds":0.49741479998920113,"archive_offers":6144,"archive_reads":1568,"failure_reads":0,"reused_winners":4,"failure_ancestry_winners":0}
+Seed 1 success_failure
+  dev 1/12: fit=1/16 heldout=0.004 trials=1024 0.057s
+  dev 2/12: fit=1/16 heldout=0.013 trials=1024 0.068s
+  dev 3/12: fit=1/16 heldout=0.008 trials=1024 0.067s
+  dev 4/12: fit=2/16 heldout=0.096 trials=1024 0.067s
+  dev 5/12: fit=1/16 heldout=0.013 trials=1024 0.067s
+  dev 6/12: fit=1/16 heldout=0.000 trials=1024 0.067s
+  dev 7/12: fit=2/16 heldout=0.000 trials=1024 0.064s
+  dev 8/12: fit=4/16 heldout=0.183 trials=1024 0.066s
+  dev 9/12: fit=2/16 heldout=0.000 trials=1024 0.067s
+  dev 10/12: fit=2/16 heldout=0.017 trials=1024 0.067s
+  dev 11/12: fit=1/16 heldout=0.033 trials=1024 0.067s
+  dev 12/12: fit=1/16 heldout=0.004 trials=1024 0.069s
+  test 1/8: fit=2/16 heldout=0.013 trials=1024 0.064s
+  test 2/8: fit=1/16 heldout=0.004 trials=1024 0.066s
+  test 3/8: fit=1/16 heldout=0.004 trials=1024 0.063s
+  test 4/8: fit=1/16 heldout=0.062 trials=1024 0.061s
+  test 5/8: fit=6/16 heldout=0.508 trials=1024 0.062s
+  test 6/8: fit=2/16 heldout=0.004 trials=1024 0.062s
+  test 7/8: fit=2/16 heldout=0.000 trials=1024 0.063s
+  test 8/8: fit=2/16 heldout=0.025 trials=1024 0.063s
+  TEST {"all":{"n":8,"solved":0,"accuracy":0.0776041736244224},"linked":{"n":6,"solved":0,"accuracy":0.016666667147849996},"unlinked":{"n":2,"solved":0,"accuracy":0.2604166930541396},"candidates":8192,"seconds":0.5030880999693181,"archive_offers":8192,"archive_reads":3855,"failure_reads":3855,"reused_winners":6,"failure_ancestry_winners":6}
+Seed 1 selective
+  dev 1/12: fit=1/16 heldout=0.004 trials=1024 0.059s
+  dev 2/12: fit=1/16 heldout=0.000 trials=1024 0.057s
+  dev 3/12: fit=1/16 heldout=0.004 trials=1024 0.059s
+  dev 4/12: fit=2/16 heldout=0.096 trials=1024 0.062s
+  dev 5/12: fit=1/16 heldout=0.004 trials=1024 0.087s
+  dev 6/12: fit=1/16 heldout=0.004 trials=1024 0.082s
+  dev 7/12: fit=1/16 heldout=0.004 trials=1024 0.060s
+  dev 8/12: fit=1/16 heldout=0.029 trials=1024 0.057s
+  dev 9/12: fit=2/16 heldout=0.029 trials=1024 0.060s
+  dev 10/12: fit=1/16 heldout=0.013 trials=1024 0.062s
+  dev 11/12: fit=2/16 heldout=0.042 trials=1024 0.060s
+  dev 12/12: fit=1/16 heldout=0.004 trials=1024 0.064s
+  test 1/8: fit=1/16 heldout=0.029 trials=1024 0.056s
+  test 2/8: fit=16/16 heldout=1.000 trials=1024 0.056s
+  test 3/8: fit=2/16 heldout=0.008 trials=1024 0.054s
+  test 4/8: fit=1/16 heldout=0.029 trials=1024 0.053s
+  test 5/8: fit=2/16 heldout=0.008 trials=1024 0.052s
+  test 6/8: fit=1/16 heldout=0.004 trials=1024 0.052s
+  test 7/8: fit=1/16 heldout=0.004 trials=1024 0.052s
+  test 8/8: fit=12/16 heldout=0.483 trials=1024 0.051s
+  TEST {"all":{"n":8,"solved":1,"accuracy":0.19583333597984165},"linked":{"n":6,"solved":1,"accuracy":0.25486111423621577},"unlinked":{"n":2,"solved":0,"accuracy":0.018750001210719347},"candidates":8192,"seconds":0.4267169000231661,"archive_offers":0,"archive_reads":0,"failure_reads":0,"reused_winners":0,"failure_ancestry_winners":0}
+Seed 1 fixed_social
+  dev 1/12: fit=1/16 heldout=0.004 trials=1024 0.054s
+  dev 2/12: fit=1/16 heldout=0.000 trials=1024 0.062s
+  dev 3/12: fit=1/16 heldout=0.000 trials=1024 0.062s
+  dev 4/12: fit=2/16 heldout=0.017 trials=1024 0.062s
+  dev 5/12: fit=2/16 heldout=0.000 trials=1024 0.061s
+  dev 6/12: fit=1/16 heldout=0.021 trials=1024 0.062s
+  dev 7/12: fit=1/16 heldout=0.029 trials=1024 0.064s
+  dev 8/12: fit=4/16 heldout=0.183 trials=1024 0.063s
+  dev 9/12: fit=1/16 heldout=0.000 trials=1024 0.064s
+  dev 10/12: fit=3/16 heldout=0.025 trials=1024 0.063s
+  dev 11/12: fit=1/16 heldout=0.029 trials=1024 0.062s
+  dev 12/12: fit=1/16 heldout=0.000 trials=1024 0.063s
+  test 1/8: fit=1/16 heldout=0.029 trials=1024 0.062s
+  test 2/8: fit=1/16 heldout=0.263 trials=1024 0.062s
+  test 3/8: fit=2/16 heldout=0.004 trials=1024 0.061s
+  test 4/8: fit=1/16 heldout=0.004 trials=1024 0.062s
+  test 5/8: fit=1/16 heldout=0.013 trials=1024 0.063s
+  test 6/8: fit=1/16 heldout=0.004 trials=1024 0.065s
+  test 7/8: fit=1/16 heldout=0.004 trials=1024 0.060s
+  test 8/8: fit=12/16 heldout=0.483 trials=1024 0.059s
+  TEST {"all":{"n":8,"solved":0,"accuracy":0.10052083805203438},"linked":{"n":6,"solved":0,"accuracy":0.1270833391075333},"unlinked":{"n":2,"solved":0,"accuracy":0.020833334885537624},"candidates":8192,"seconds":0.49450339999748394,"archive_offers":8192,"archive_reads":2005,"failure_reads":2005,"reused_winners":6,"failure_ancestry_winners":6}
+Seed 1 restart
+  dev 1/12: fit=1/16 heldout=0.029 trials=1024 0.051s
+  dev 2/12: fit=1/16 heldout=0.008 trials=1024 0.047s
+  dev 3/12: fit=2/16 heldout=0.004 trials=1024 0.048s
+  dev 4/12: fit=1/16 heldout=0.096 trials=1024 0.047s
+  dev 5/12: fit=1/16 heldout=0.004 trials=1024 0.048s
+  dev 6/12: fit=3/16 heldout=0.013 trials=1024 0.047s
+  dev 7/12: fit=1/16 heldout=0.000 trials=1024 0.054s
+  dev 8/12: fit=1/16 heldout=0.021 trials=1024 0.048s
+  dev 9/12: fit=2/16 heldout=0.029 trials=1024 0.047s
+  dev 10/12: fit=2/16 heldout=0.017 trials=1024 0.047s
+  dev 11/12: fit=2/16 heldout=0.021 trials=1024 0.048s
+  dev 12/12: fit=1/16 heldout=0.004 trials=1024 0.048s
+  test 1/8: fit=2/16 heldout=0.000 trials=1024 0.048s
+  test 2/8: fit=1/16 heldout=0.000 trials=1024 0.048s
+  test 3/8: fit=1/16 heldout=0.004 trials=1024 0.048s
+  test 4/8: fit=1/16 heldout=0.000 trials=1024 0.047s
+  test 5/8: fit=6/16 heldout=0.508 trials=1024 0.047s
+  test 6/8: fit=1/16 heldout=0.008 trials=1024 0.047s
+  test 7/8: fit=1/16 heldout=0.004 trials=1024 0.049s
+  test 8/8: fit=1/16 heldout=0.029 trials=1024 0.048s
+  TEST {"all":{"n":8,"solved":0,"accuracy":0.06927084014751017},"linked":{"n":6,"solved":0,"accuracy":0.007638889364898205},"unlinked":{"n":2,"solved":0,"accuracy":0.25416669249534607},"candidates":8192,"seconds":0.3819775999872945,"archive_offers":0,"archive_reads":0,"failure_reads":0,"reused_winners":0,"failure_ancestry_winners":0}
+Seed 1 immortal
+  dev 1/12: fit=1/16 heldout=0.029 trials=1024 0.049s
+  dev 2/12: fit=1/16 heldout=0.004 trials=1024 0.049s
+  dev 3/12: fit=1/16 heldout=0.013 trials=1024 0.050s
+  dev 4/12: fit=1/16 heldout=0.096 trials=1024 0.049s
+  dev 5/12: fit=1/16 heldout=0.004 trials=1024 0.048s
+  dev 6/12: fit=3/16 heldout=0.013 trials=1024 0.047s
+  dev 7/12: fit=1/16 heldout=0.000 trials=1024 0.048s
+  dev 8/12: fit=1/16 heldout=0.000 trials=1024 0.048s
+  dev 9/12: fit=1/16 heldout=0.000 trials=1024 0.050s
+  dev 10/12: fit=2/16 heldout=0.025 trials=1024 0.071s
+  dev 11/12: fit=2/16 heldout=0.029 trials=1024 0.049s
+  dev 12/12: fit=1/16 heldout=0.000 trials=1024 0.050s
+  test 1/8: fit=1/16 heldout=0.004 trials=1024 0.052s
+  test 2/8: fit=1/16 heldout=0.004 trials=1024 0.051s
+  test 3/8: fit=2/16 heldout=0.004 trials=1024 0.051s
+  test 4/8: fit=1/16 heldout=0.000 trials=1024 0.048s
+  test 5/8: fit=6/16 heldout=0.508 trials=1024 0.049s
+  test 6/8: fit=1/16 heldout=0.000 trials=1024 0.049s
+  test 7/8: fit=2/16 heldout=0.000 trials=1024 0.050s
+  test 8/8: fit=1/16 heldout=0.000 trials=1024 0.048s
+  TEST {"all":{"n":8,"solved":0,"accuracy":0.06510417320532724},"linked":{"n":6,"solved":0,"accuracy":0.0013888889613250892},"unlinked":{"n":2,"solved":0,"accuracy":0.2562500259373337},"candidates":8192,"seconds":0.3987574999919161,"archive_offers":8192,"archive_reads":2363,"failure_reads":0,"reused_winners":4,"failure_ancestry_winners":0}
+Seed 1 beam
+  dev 1/12: fit=2/16 heldout=0.000 trials=1024 0.097s
+  dev 2/12: fit=2/16 heldout=0.038 trials=1024 0.055s
+  dev 3/12: fit=1/16 heldout=0.013 trials=1024 0.041s
+  dev 4/12: fit=2/16 heldout=0.042 trials=1024 0.032s
+  dev 5/12: fit=2/16 heldout=0.058 trials=1024 0.026s
+  dev 6/12: fit=3/16 heldout=0.008 trials=1024 0.021s
+  dev 7/12: fit=2/16 heldout=0.033 trials=1024 0.022s
+  dev 8/12: fit=3/16 heldout=0.013 trials=1024 0.023s
+  dev 9/12: fit=1/16 heldout=0.017 trials=1024 0.023s
+  dev 10/12: fit=2/16 heldout=0.000 trials=1024 0.028s
+  dev 11/12: fit=2/16 heldout=0.000 trials=1024 0.025s
+  dev 12/12: fit=2/16 heldout=0.000 trials=1024 0.023s
+  test 1/8: fit=1/16 heldout=0.004 trials=1024 0.031s
+  test 2/8: fit=2/16 heldout=0.004 trials=1024 0.028s
+  test 3/8: fit=2/16 heldout=0.004 trials=1024 0.030s
+  test 4/8: fit=1/16 heldout=0.004 trials=1024 0.029s
+  test 5/8: fit=2/16 heldout=0.000 trials=1024 0.022s
+  test 6/8: fit=2/16 heldout=0.000 trials=1024 0.024s
+  test 7/8: fit=2/16 heldout=0.013 trials=1024 0.025s
+  test 8/8: fit=2/16 heldout=0.013 trials=1024 0.024s
+  TEST {"all":{"n":8,"solved":0,"accuracy":0.005208333721384406},"linked":{"n":6,"solved":0,"accuracy":0.0062500004811833305},"unlinked":{"n":2,"solved":0,"accuracy":0.0020833334419876337},"candidates":8192,"seconds":0.21205639996333048,"archive_offers":0,"archive_reads":0,"failure_reads":0,"reused_winners":0,"failure_ancestry_winners":0}
+Seed 2 private
+  dev 1/12: fit=4/16 heldout=0.050 trials=1024 0.051s
+  dev 2/12: fit=1/16 heldout=0.029 trials=1024 0.052s
+  dev 3/12: fit=4/16 heldout=0.117 trials=1024 0.051s
+  dev 4/12: fit=1/16 heldout=0.013 trials=1024 0.053s
+  dev 5/12: fit=1/16 heldout=0.008 trials=1024 0.052s
+  dev 6/12: fit=1/16 heldout=0.008 trials=1024 0.052s
+  dev 7/12: fit=1/16 heldout=0.000 trials=1024 0.052s
+  dev 8/12: fit=2/16 heldout=0.025 trials=1024 0.051s
+  dev 9/12: fit=1/16 heldout=0.025 trials=1024 0.051s
+  dev 10/12: fit=2/16 heldout=0.008 trials=1024 0.051s
+  dev 11/12: fit=2/16 heldout=0.000 trials=1024 0.051s
+  dev 12/12: fit=2/16 heldout=0.029 trials=1024 0.051s
+  test 1/8: fit=2/16 heldout=0.000 trials=1024 0.048s
+  test 2/8: fit=3/16 heldout=0.121 trials=1024 0.047s
+  test 3/8: fit=1/16 heldout=0.062 trials=1024 0.047s
+  test 4/8: fit=2/16 heldout=0.000 trials=1024 0.045s
+  test 5/8: fit=16/16 heldout=1.000 trials=1024 0.046s
+  test 6/8: fit=4/16 heldout=0.117 trials=1024 0.057s
+  test 7/8: fit=3/16 heldout=0.021 trials=1024 0.050s
+  test 8/8: fit=3/16 heldout=0.021 trials=1024 0.051s
+  TEST {"all":{"n":8,"solved":1,"accuracy":0.16770833497866988},"linked":{"n":6,"solved":0,"accuracy":0.05694444663822651},"unlinked":{"n":2,"solved":1,"accuracy":0.5},"candidates":8192,"seconds":0.39009560001431964,"archive_offers":0,"archive_reads":0,"failure_reads":0,"reused_winners":0,"failure_ancestry_winners":0}
+Seed 2 success
+  dev 1/12: fit=4/16 heldout=0.050 trials=1024 0.062s
+  dev 2/12: fit=2/16 heldout=0.058 trials=1024 0.065s
+  dev 3/12: fit=4/16 heldout=0.117 trials=1024 0.065s
+  dev 4/12: fit=1/16 heldout=0.029 trials=1024 0.062s
+  dev 5/12: fit=1/16 heldout=0.042 trials=1024 0.067s
+  dev 6/12: fit=1/16 heldout=0.008 trials=1024 0.072s
+  dev 7/12: fit=1/16 heldout=0.000 trials=1024 0.061s
+  dev 8/12: fit=2/16 heldout=0.025 trials=1024 0.062s
+  dev 9/12: fit=2/16 heldout=0.025 trials=1024 0.059s
+  dev 10/12: fit=3/16 heldout=0.121 trials=1024 0.059s
+  dev 11/12: fit=1/16 heldout=0.004 trials=1024 0.059s
+  dev 12/12: fit=1/16 heldout=0.004 trials=1024 0.059s
+  test 1/8: fit=2/16 heldout=0.000 trials=1024 0.054s
+  test 2/8: fit=1/16 heldout=0.013 trials=1024 0.054s
+  test 3/8: fit=1/16 heldout=0.029 trials=1024 0.053s
+  test 4/8: fit=1/16 heldout=0.013 trials=1024 0.052s
+  test 5/8: fit=5/16 heldout=0.513 trials=1024 0.054s
+  test 6/8: fit=2/16 heldout=0.025 trials=1024 0.055s
+  test 7/8: fit=3/16 heldout=0.021 trials=1024 0.051s
+  test 8/8: fit=3/16 heldout=0.021 trials=1024 0.057s
+  TEST {"all":{"n":8,"solved":0,"accuracy":0.0791666735894978},"linked":{"n":6,"solved":0,"accuracy":0.020138890172044437},"unlinked":{"n":2,"solved":0,"accuracy":0.2562500238418579},"candidates":8192,"seconds":0.43083639998803847,"archive_offers":0,"archive_reads":0,"failure_reads":0,"reused_winners":0,"failure_ancestry_winners":0}
+Seed 2 success_failure
+  dev 1/12: fit=4/16 heldout=0.050 trials=1024 0.063s
+  dev 2/12: fit=1/16 heldout=0.029 trials=1024 0.067s
+  dev 3/12: fit=4/16 heldout=0.117 trials=1024 0.069s
+  dev 4/12: fit=1/16 heldout=0.013 trials=1024 0.066s
+  dev 5/12: fit=1/16 heldout=0.004 trials=1024 0.067s
+  dev 6/12: fit=1/16 heldout=0.013 trials=1024 0.067s
+  dev 7/12: fit=1/16 heldout=0.000 trials=1024 0.067s
+  dev 8/12: fit=1/16 heldout=0.013 trials=1024 0.066s
+  dev 9/12: fit=1/16 heldout=0.029 trials=1024 0.067s
+  dev 10/12: fit=1/16 heldout=0.029 trials=1024 0.068s
+  dev 11/12: fit=2/16 heldout=0.008 trials=1024 0.067s
+  dev 12/12: fit=1/16 heldout=0.004 trials=1024 0.077s
+  test 1/8: fit=1/16 heldout=0.013 trials=1024 0.078s
+  test 2/8: fit=2/16 heldout=0.004 trials=1024 0.063s
+  test 3/8: fit=1/16 heldout=0.029 trials=1024 0.063s
+  test 4/8: fit=2/16 heldout=0.025 trials=1024 0.064s
+  test 5/8: fit=6/16 heldout=0.375 trials=1024 0.062s
+  test 6/8: fit=2/16 heldout=0.025 trials=1024 0.064s
+  test 7/8: fit=1/16 heldout=0.017 trials=1024 0.064s
+  test 8/8: fit=2/16 heldout=0.008 trials=1024 0.064s
+  TEST {"all":{"n":8,"solved":0,"accuracy":0.06197917152894661},"linked":{"n":6,"solved":0,"accuracy":0.01805555688527723},"unlinked":{"n":2,"solved":0,"accuracy":0.19375001545995474},"candidates":8192,"seconds":0.5204243999323808,"archive_offers":8192,"archive_reads":4000,"failure_reads":4000,"reused_winners":6,"failure_ancestry_winners":6}
+Seed 2 selective
+  dev 1/12: fit=4/16 heldout=0.050 trials=1024 0.059s
+  dev 2/12: fit=2/16 heldout=0.058 trials=1024 0.058s
+  dev 3/12: fit=4/16 heldout=0.117 trials=1024 0.060s
+  dev 4/12: fit=1/16 heldout=0.029 trials=1024 0.062s
+  dev 5/12: fit=1/16 heldout=0.042 trials=1024 0.062s
+  dev 6/12: fit=1/16 heldout=0.008 trials=1024 0.060s
+  dev 7/12: fit=1/16 heldout=0.000 trials=1024 0.059s
+  dev 8/12: fit=2/16 heldout=0.025 trials=1024 0.059s
+  dev 9/12: fit=2/16 heldout=0.025 trials=1024 0.060s
+  dev 10/12: fit=3/16 heldout=0.121 trials=1024 0.058s
+  dev 11/12: fit=1/16 heldout=0.004 trials=1024 0.060s
+  dev 12/12: fit=1/16 heldout=0.004 trials=1024 0.061s
+  test 1/8: fit=2/16 heldout=0.000 trials=1024 0.053s
+  test 2/8: fit=1/16 heldout=0.013 trials=1024 0.053s
+  test 3/8: fit=1/16 heldout=0.029 trials=1024 0.054s
+  test 4/8: fit=1/16 heldout=0.013 trials=1024 0.054s
+  test 5/8: fit=5/16 heldout=0.513 trials=1024 0.052s
+  test 6/8: fit=2/16 heldout=0.025 trials=1024 0.054s
+  test 7/8: fit=3/16 heldout=0.021 trials=1024 0.056s
+  test 8/8: fit=3/16 heldout=0.021 trials=1024 0.052s
+  TEST {"all":{"n":8,"solved":0,"accuracy":0.0791666735894978},"linked":{"n":6,"solved":0,"accuracy":0.020138890172044437},"unlinked":{"n":2,"solved":0,"accuracy":0.2562500238418579},"candidates":8192,"seconds":0.42803470001672395,"archive_offers":0,"archive_reads":0,"failure_reads":0,"reused_winners":0,"failure_ancestry_winners":0}
+Seed 2 fixed_social
+  dev 1/12: fit=4/16 heldout=0.050 trials=1024 0.051s
+  dev 2/12: fit=1/16 heldout=0.062 trials=1024 0.059s
+  dev 3/12: fit=4/16 heldout=0.117 trials=1024 0.059s
+  dev 4/12: fit=1/16 heldout=0.029 trials=1024 0.060s
+  dev 5/12: fit=1/16 heldout=0.013 trials=1024 0.060s
+  dev 6/12: fit=1/16 heldout=0.000 trials=1024 0.061s
+  dev 7/12: fit=1/16 heldout=0.000 trials=1024 0.061s
+  dev 8/12: fit=2/16 heldout=0.025 trials=1024 0.061s
+  dev 9/12: fit=1/16 heldout=0.000 trials=1024 0.063s
+  dev 10/12: fit=3/16 heldout=0.121 trials=1024 0.062s
+  dev 11/12: fit=1/16 heldout=0.008 trials=1024 0.062s
+  dev 12/12: fit=2/16 heldout=0.029 trials=1024 0.062s
+  test 1/8: fit=2/16 heldout=0.000 trials=1024 0.062s
+  test 2/8: fit=1/16 heldout=0.013 trials=1024 0.064s
+  test 3/8: fit=2/16 heldout=0.000 trials=1024 0.061s
+  test 4/8: fit=1/16 heldout=0.029 trials=1024 0.064s
+  test 5/8: fit=6/16 heldout=0.375 trials=1024 0.063s
+  test 6/8: fit=2/16 heldout=0.025 trials=1024 0.064s
+  test 7/8: fit=1/16 heldout=0.013 trials=1024 0.061s
+  test 8/8: fit=3/16 heldout=0.021 trials=1024 0.062s
+  TEST {"all":{"n":8,"solved":0,"accuracy":0.059375004610046744},"linked":{"n":6,"solved":0,"accuracy":0.016666667846341927},"unlinked":{"n":2,"solved":0,"accuracy":0.1875000149011612},"candidates":8192,"seconds":0.4995061000518035,"archive_offers":8192,"archive_reads":2320,"failure_reads":2320,"reused_winners":6,"failure_ancestry_winners":6}
+Seed 2 restart
+  dev 1/12: fit=4/16 heldout=0.050 trials=1024 0.048s
+  dev 2/12: fit=2/16 heldout=0.058 trials=1024 0.047s
+  dev 3/12: fit=4/16 heldout=0.117 trials=1024 0.048s
+  dev 4/12: fit=1/16 heldout=0.013 trials=1024 0.047s
+  dev 5/12: fit=1/16 heldout=0.000 trials=1024 0.047s
+  dev 6/12: fit=1/16 heldout=0.008 trials=1024 0.046s
+  dev 7/12: fit=1/16 heldout=0.000 trials=1024 0.048s
+  dev 8/12: fit=2/16 heldout=0.025 trials=1024 0.048s
+  dev 9/12: fit=2/16 heldout=0.025 trials=1024 0.048s
+  dev 10/12: fit=2/16 heldout=0.025 trials=1024 0.047s
+  dev 11/12: fit=1/16 heldout=0.042 trials=1024 0.047s
+  dev 12/12: fit=1/16 heldout=0.008 trials=1024 0.047s
+  test 1/8: fit=2/16 heldout=0.000 trials=1024 0.054s
+  test 2/8: fit=2/16 heldout=0.000 trials=1024 0.046s
+  test 3/8: fit=1/16 heldout=0.029 trials=1024 0.047s
+  test 4/8: fit=2/16 heldout=0.000 trials=1024 0.046s
+  test 5/8: fit=16/16 heldout=1.000 trials=1024 0.046s
+  test 6/8: fit=4/16 heldout=0.117 trials=1024 0.046s
+  test 7/8: fit=3/16 heldout=0.021 trials=1024 0.047s
+  test 8/8: fit=2/16 heldout=0.008 trials=1024 0.046s
+  TEST {"all":{"n":8,"solved":1,"accuracy":0.1468750013737008},"linked":{"n":6,"solved":0,"accuracy":0.02916666849826773},"unlinked":{"n":2,"solved":1,"accuracy":0.5},"candidates":8192,"seconds":0.3785255999537185,"archive_offers":0,"archive_reads":0,"failure_reads":0,"reused_winners":0,"failure_ancestry_winners":0}
+Seed 2 immortal
+  dev 1/12: fit=4/16 heldout=0.050 trials=1024 0.047s
+  dev 2/12: fit=1/16 heldout=0.021 trials=1024 0.048s
+  dev 3/12: fit=4/16 heldout=0.117 trials=1024 0.048s
+  dev 4/12: fit=2/16 heldout=0.000 trials=1024 0.048s
+  dev 5/12: fit=1/16 heldout=0.004 trials=1024 0.047s
+  dev 6/12: fit=1/16 heldout=0.000 trials=1024 0.048s
+  dev 7/12: fit=1/16 heldout=0.004 trials=1024 0.066s
+  dev 8/12: fit=1/16 heldout=0.029 trials=1024 0.069s
+  dev 9/12: fit=2/16 heldout=0.025 trials=1024 0.061s
+  dev 10/12: fit=3/16 heldout=0.121 trials=1024 0.052s
+  dev 11/12: fit=1/16 heldout=0.008 trials=1024 0.052s
+  dev 12/12: fit=1/16 heldout=0.038 trials=1024 0.050s
+  test 1/8: fit=1/16 heldout=0.013 trials=1024 0.050s
+  test 2/8: fit=1/16 heldout=0.013 trials=1024 0.050s
+  test 3/8: fit=1/16 heldout=0.029 trials=1024 0.050s
+  test 4/8: fit=1/16 heldout=0.013 trials=1024 0.049s
+  test 5/8: fit=11/16 heldout=0.488 trials=1024 0.050s
+  test 6/8: fit=1/16 heldout=0.029 trials=1024 0.052s
+  test 7/8: fit=1/16 heldout=0.004 trials=1024 0.049s
+  test 8/8: fit=2/16 heldout=0.025 trials=1024 0.047s
+  TEST {"all":{"n":8,"solved":0,"accuracy":0.076562502712477},"linked":{"n":6,"solved":0,"accuracy":0.01875000144354999},"unlinked":{"n":2,"solved":0,"accuracy":0.250000006519258},"candidates":8192,"seconds":0.3975408000405878,"archive_offers":8192,"archive_reads":3255,"failure_reads":0,"reused_winners":6,"failure_ancestry_winners":0}
+Seed 2 beam
+  dev 1/12: fit=3/16 heldout=0.071 trials=1024 0.092s
+  dev 2/12: fit=2/16 heldout=0.013 trials=1024 0.060s
+  dev 3/12: fit=4/16 heldout=0.117 trials=1024 0.053s
+  dev 4/12: fit=2/16 heldout=0.008 trials=1024 0.041s
+  dev 5/12: fit=2/16 heldout=0.004 trials=1024 0.031s
+  dev 6/12: fit=2/16 heldout=0.013 trials=1024 0.027s
+  dev 7/12: fit=2/16 heldout=0.004 trials=1024 0.027s
+  dev 8/12: fit=2/16 heldout=0.025 trials=1024 0.022s
+  dev 9/12: fit=2/16 heldout=0.008 trials=1024 0.022s
+  dev 10/12: fit=2/16 heldout=0.004 trials=1024 0.022s
+  dev 11/12: fit=1/16 heldout=0.008 trials=1024 0.024s
+  dev 12/12: fit=2/16 heldout=0.013 trials=1024 0.024s
+  test 1/8: fit=2/16 heldout=0.000 trials=1024 0.022s
+  test 2/8: fit=1/16 heldout=0.008 trials=1024 0.022s
+  test 3/8: fit=1/16 heldout=0.004 trials=1024 0.023s
+  test 4/8: fit=1/16 heldout=0.013 trials=1024 0.026s
+  test 5/8: fit=5/16 heldout=0.513 trials=1024 0.024s
+  test 6/8: fit=4/16 heldout=0.117 trials=1024 0.026s
+  test 7/8: fit=2/16 heldout=0.000 trials=1024 0.024s
+  test 8/8: fit=2/16 heldout=0.004 trials=1024 0.023s
+  TEST {"all":{"n":8,"solved":0,"accuracy":0.08229167386889458},"linked":{"n":6,"solved":0,"accuracy":0.02430555721124013},"unlinked":{"n":2,"solved":0,"accuracy":0.2562500238418579},"candidates":8192,"seconds":0.1909924999345094,"archive_offers":0,"archive_reads":0,"failure_reads":0,"reused_winners":0,"failure_ancestry_winners":0}
+
+Held-out summary (all seeds):
+  private           solved=1/24 acc=0.1229 candidates=24576 seconds=1.163 reused=0 failure_ancestry=0
+  success           solved=3/24 acc=0.1780 candidates=24576 seconds=1.392 reused=4 failure_ancestry=0
+  success_failure   solved=0/24 acc=0.0903 candidates=24576 seconds=1.534 reused=16 failure_ancestry=16
+  selective         solved=1/24 acc=0.1141 candidates=24576 seconds=1.310 reused=0 failure_ancestry=0
+  fixed_social      solved=1/24 acc=0.1205 candidates=24576 seconds=1.514 reused=17 failure_ancestry=17
+  restart           solved=2/24 acc=0.1427 candidates=24576 seconds=1.152 reused=0 failure_ancestry=0
+  immortal          solved=1/24 acc=0.1377 candidates=24576 seconds=1.187 reused=15 failure_ancestry=0
+  beam              solved=0/24 acc=0.0354 candidates=24576 seconds=0.602 reused=0 failure_ancestry=0
+COMPLETE_NO_AUTOMATIC_GO; 26.89s
+Report: <Downloads>\fuckit_v04_runs\20261216_075625_experiment\report.json
+
+<Downloads>>
