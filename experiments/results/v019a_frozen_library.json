@@ -1,0 +1,464 @@
+{
+  "lib": [
+    {
+      "pred": [
+        [
+          0,
+          8,
+          true
+        ],
+        [
+          14,
+          5,
+          true
+        ]
+      ],
+      "support": 1
+    },
+    {
+      "pred": [
+        [
+          2,
+          0,
+          true
+        ],
+        [
+          10,
+          4,
+          true
+        ]
+      ],
+      "support": 1
+    },
+    {
+      "pred": [
+        [
+          6,
+          0,
+          true
+        ],
+        [
+          20,
+          1,
+          true
+        ]
+      ],
+      "support": 1
+    },
+    {
+      "pred": [
+        [
+          1,
+          -1,
+          true
+        ],
+        [
+          24,
+          2,
+          true
+        ]
+      ],
+      "support": 1
+    },
+    {
+      "pred": [
+        [
+          10,
+          2,
+          true
+        ],
+        [
+          24,
+          7,
+          true
+        ]
+      ],
+      "support": 1
+    },
+    {
+      "pred": [
+        [
+          10,
+          3,
+          true
+        ],
+        [
+          17,
+          1,
+          true
+        ]
+      ],
+      "support": 1
+    },
+    {
+      "pred": [
+        [
+          10,
+          3,
+          true
+        ],
+        [
+          20,
+          4,
+          true
+        ]
+      ],
+      "support": 1
+    },
+    {
+      "pred": [
+        [
+          13,
+          2,
+          true
+        ],
+        [
+          22,
+          4,
+          true
+        ]
+      ],
+      "support": 1
+    },
+    {
+      "pred": [
+        [
+          13,
+          6,
+          true
+        ],
+        [
+          14,
+          1,
+          true
+        ]
+      ],
+      "support": 1
+    },
+    {
+      "pred": [
+        [
+          14,
+          1,
+          true
+        ],
+        [
+          22,
+          3,
+          true
+        ]
+      ],
+      "support": 1
+    },
+    {
+      "pred": [
+        [
+          17,
+          1,
+          true
+        ],
+        [
+          20,
+          8,
+          true
+        ]
+      ],
+      "support": 1
+    },
+    {
+      "pred": [
+        [
+          19,
+          8,
+          true
+        ],
+        [
+          29,
+          0,
+          true
+        ]
+      ],
+      "support": 1
+    },
+    {
+      "pred": [
+        [
+          2,
+          0,
+          false
+        ],
+        [
+          10,
+          4,
+          true
+        ]
+      ],
+      "support": 1
+    },
+    {
+      "pred": [
+        [
+          3,
+          -1,
+          true
+        ],
+        [
+          13,
+          6,
+          true
+        ]
+      ],
+      "support": 1
+    },
+    {
+      "pred": [
+        [
+          3,
+          0,
+          true
+        ],
+        [
+          13,
+          3,
+          false
+        ]
+      ],
+      "support": 1
+    },
+    {
+      "pred": [
+        [
+          6,
+          0,
+          false
+        ],
+        [
+          20,
+          1,
+          true
+        ]
+      ],
+      "support": 1
+    },
+    {
+      "pred": [
+        [
+          1,
+          -1,
+          false
+        ],
+        [
+          24,
+          2,
+          true
+        ]
+      ],
+      "support": 1
+    },
+    {
+      "pred": [
+        [
+          10,
+          3,
+          false
+        ],
+        [
+          20,
+          4,
+          true
+        ]
+      ],
+      "support": 1
+    },
+    {
+      "pred": [
+        [
+          13,
+          1,
+          true
+        ],
+        [
+          17,
+          1,
+          false
+        ]
+      ],
+      "support": 1
+    },
+    {
+      "pred": [
+        [
+          13,
+          2,
+          true
+        ],
+        [
+          14,
+          1,
+          false
+        ]
+      ],
+      "support": 1
+    },
+    {
+      "pred": [
+        [
+          13,
+          3,
+          true
+        ],
+        [
+          29,
+          0,
+          false
+        ]
+      ],
+      "support": 1
+    },
+    {
+      "pred": [
+        [
+          13,
+          6,
+          false
+        ],
+        [
+          14,
+          1,
+          true
+        ]
+      ],
+      "support": 1
+    },
+    {
+      "pred": [
+        [
+          13,
+          6,
+          false
+        ],
+        [
+          32,
+          1,
+          true
+        ]
+      ],
+      "support": 1
+    },
+    {
+      "pred": [
+        [
+          14,
+          1,
+          true
+        ],
+        [
+          22,
+          3,
+          false
+        ]
+      ],
+      "support": 1
+    }
+  ],
+  "rows": [
+    {
+      "id": "2013d3e2.json",
+      "sha": "aa164dea1a0cc24b6d97297d035585ed0edc5c22",
+      "eligible": false,
+      "global": false,
+      "paths": 0,
+      "ms": 0
+    },
+    {
+      "id": "a8c38be5.json",
+      "sha": "f3ed9e34d2099b8c1ef70b46c7d01803a7adfbd6",
+      "eligible": false,
+      "global": false,
+      "paths": 0,
+      "ms": 1
+    },
+    {
+      "id": "b1948b0a.json",
+      "sha": "9a65ed383165741ccf2317e7f5457c36c278e1f5",
+      "eligible": true,
+      "global": true,
+      "paths": 0,
+      "ms": 1
+    },
+    {
+      "id": "41e4d17e.json",
+      "sha": "053132e02de79ac95f2d0d838247689b25c54c7d",
+      "eligible": true,
+      "global": false,
+      "paths": 12,
+      "ms": 24
+    },
+    {
+      "id": "b8cdaf2b.json",
+      "sha": "20c6b5417d6a6f2bbb91ec0de0fe6ca66140b99a",
+      "eligible": true,
+      "global": false,
+      "paths": 15,
+      "ms": 5
+    },
+    {
+      "id": "ded97339.json",
+      "sha": "65b90a7e96b1f0f5c99409bccb3e2198f9e1bf44",
+      "eligible": true,
+      "global": false,
+      "paths": 20,
+      "ms": 12
+    },
+    {
+      "id": "47c1f68c.json",
+      "sha": "38e3ac34942242c86830dbec1d41ebeacf9328da",
+      "eligible": false,
+      "global": false,
+      "paths": 0,
+      "ms": 1
+    },
+    {
+      "id": "f8a8fe49.json",
+      "sha": "69887496a772e98507bc3542cec6bbfa1a203548",
+      "eligible": true,
+      "global": false,
+      "paths": 19,
+      "ms": 28
+    },
+    {
+      "id": "8731374e.json",
+      "sha": "2281f479eda38f7b56664c5bd53ae89fb053e5c5",
+      "eligible": false,
+      "global": false,
+      "paths": 0,
+      "ms": 1
+    },
+    {
+      "id": "e509e548.json",
+      "sha": "ad07d13e9688413f5e1ac9f55da251d6053caad5",
+      "eligible": true,
+      "global": false,
+      "paths": 16,
+      "ms": 14
+    },
+    {
+      "id": "9dfd6313.json",
+      "sha": "ad54e26ed65486fb769482864982b964816429b3",
+      "eligible": true,
+      "global": true,
+      "paths": 0,
+      "ms": 1
+    },
+    {
+      "id": "29623171.json",
+      "sha": "fd7102a5f6fde5069649183f28dfc7813844feb6",
+      "eligible": true,
+      "global": false,
+      "paths": 16,
+      "ms": 15
+    }
+  ],
+  "ms": 115,
+  "unique": 98
+}
