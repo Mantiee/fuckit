@@ -1,0 +1,113 @@
+{
+  "status": "NOT_QUALIFIED",
+  "wall_seconds": 104.01600000000326,
+  "reason": null,
+  "runs": [
+    {
+      "mode": "cold",
+      "status": "complete",
+      "passed": false,
+      "expression": "(-1.022976*x0*exp(0.065419*x0**2.0) + 2.023039*x0 - 5.1e-5)*exp(0.233034*x0**2.0) + 5.6e-5",
+      "upstream_flag": true,
+      "train_mse": 8.506961563682579e-11,
+      "id_mse": 8.291144038419552e-11,
+      "ood_mse": 0.0012054911338525486,
+      "initialization_seconds": 0.5468759999785107,
+      "fit_seconds": 85.47006749999127,
+      "worker_seconds": 91.20905410000705,
+      "torch_peak_reserved_mib": 4.0,
+      "torch_peak_allocated_mib": 1.57421875,
+      "data_sha256": "1d23676fec33c4fcbf46ab4961106075bccd0584f7789d003afad30c87b35748",
+      "masks_before": [],
+      "masks_after": {
+        "3_2_[Add_Mul_Sub_Identity_Exp_Neg]_mask.npy": "418bdd0634ad0ad5e760ba74377caf30887b3b529184ed43ced7daff5c16bd9a"
+      },
+      "versions": {
+        "psrn": "0.1.3",
+        "torch": "2.12.1+cu126",
+        "numpy": "1.26.4",
+        "sympy": "1.14.0",
+        "symengine": "0.11.0",
+        "deap": "1.3.3",
+        "scipy": "1.15.3"
+      },
+      "python": "3.10.0",
+      "device": "NVIDIA GeForce RTX 3090",
+      "cuda": "12.6",
+      "seed": 901,
+      "operators": [
+        "Add",
+        "Mul",
+        "Sub",
+        "Identity",
+        "Exp",
+        "Neg"
+      ],
+      "layers": 3,
+      "inputs": 2,
+      "baseline_fixed_exponential_basis": {
+        "train": 3.943534154127304e-31,
+        "id": 3.098314456849487e-31,
+        "ood": 5.583656094767474e-30,
+        "seconds": 0.013562800013460219
+      },
+      "returncode": 0,
+      "parent_wall_seconds": 92.65599999998813,
+      "sampled_peak_whole_gpu_mib": 1639.0
+    },
+    {
+      "mode": "warm",
+      "status": "complete",
+      "passed": true,
+      "expression": "x0 + 0.166668*x0**3.0 + 0.00833*x0**5.0 + 0.000203*x0**7.0",
+      "upstream_flag": true,
+      "train_mse": 1.3638092564425237e-14,
+      "id_mse": 1.0070516050260662e-14,
+      "ood_mse": 1.0702106825416184e-07,
+      "initialization_seconds": 0.18883790000109002,
+      "fit_seconds": 4.5452708000084385,
+      "worker_seconds": 10.15558350001811,
+      "torch_peak_reserved_mib": 4.0,
+      "torch_peak_allocated_mib": 1.57421875,
+      "data_sha256": "1d23676fec33c4fcbf46ab4961106075bccd0584f7789d003afad30c87b35748",
+      "masks_before": [
+        "3_2_[Add_Mul_Sub_Identity_Exp_Neg]_mask.npy"
+      ],
+      "masks_after": {
+        "3_2_[Add_Mul_Sub_Identity_Exp_Neg]_mask.npy": "418bdd0634ad0ad5e760ba74377caf30887b3b529184ed43ced7daff5c16bd9a"
+      },
+      "versions": {
+        "psrn": "0.1.3",
+        "torch": "2.12.1+cu126",
+        "numpy": "1.26.4",
+        "sympy": "1.14.0",
+        "symengine": "0.11.0",
+        "deap": "1.3.3",
+        "scipy": "1.15.3"
+      },
+      "python": "3.10.0",
+      "device": "NVIDIA GeForce RTX 3090",
+      "cuda": "12.6",
+      "seed": 901,
+      "operators": [
+        "Add",
+        "Mul",
+        "Sub",
+        "Identity",
+        "Exp",
+        "Neg"
+      ],
+      "layers": 3,
+      "inputs": 2,
+      "baseline_fixed_exponential_basis": {
+        "train": 3.943534154127304e-31,
+        "id": 3.098314456849487e-31,
+        "ood": 5.583656094767474e-30,
+        "seconds": 0.00029650001670233905
+      },
+      "returncode": 0,
+      "parent_wall_seconds": 11.203000000008615,
+      "sampled_peak_whole_gpu_mib": 1482.0
+    }
+  ]
+}
