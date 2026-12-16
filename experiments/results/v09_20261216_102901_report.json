@@ -1,0 +1,4249 @@
+{
+  "revision": "bba19eb5f5b0b2bd918e77bb64661a2005aee9a1",
+  "model_blob_shas": {
+    "CC2650": "ba22321ea29c12d84bcd942b33f586e21f2d6a8d",
+    "nRF52832": "de5d18d4eb28316865a2d1c63979c704d0257c00",
+    "CC2640R2-no-feature-req": "767cc38730e2be81d0924332a4aface793dca45a",
+    "CYW43455": "0c76a1d82a5cd628b5b89ce9be7037ee73121f53"
+  },
+  "model_download_seconds": 1.7339999999967404,
+  "wall_seconds": 15.328000000008615,
+  "workers": 6,
+  "results": [
+    {
+      "target": "nRF52832",
+      "seed": 903,
+      "arm": "characterization",
+      "status": "complete",
+      "exact": true,
+      "target_states": 5,
+      "learned_states": 5,
+      "physical_steps": 3213,
+      "physical_resets": 394,
+      "cost": 3607,
+      "probe_steps": 4,
+      "probe_resets": 4,
+      "probe_counterexamples": 0,
+      "probes": [
+        [
+          "version_req"
+        ],
+        [
+          "feature_rsp"
+        ],
+        [
+          "pairing_req"
+        ],
+        [
+          "length_rsp"
+        ]
+      ],
+      "probe_metadata": {
+        "pool": 97,
+        "feature_count": 185,
+        "source_start_states": 32,
+        "shared_alphabet": [
+          "feature_rsp",
+          "length_req",
+          "length_rsp",
+          "mtu_req",
+          "pairing_req",
+          "version_req"
+        ]
+      },
+      "loading_seconds": 0.10910410000360571,
+      "compile_seconds": 0.01566360000288114,
+      "probe_seconds": 2.3900007363408804e-05,
+      "learning_seconds": 0.21338489998015575,
+      "audit_seconds": 0.00010790000669658184,
+      "worker_seconds": 0.33835120001458563,
+      "cpu_seconds": 0.34375,
+      "learning_info": {
+        "learning_rounds": 3,
+        "automaton_size": 5,
+        "queries_learning": 102,
+        "steps_learning": 404,
+        "queries_eq_oracle": 292,
+        "steps_eq_oracle": 2809,
+        "learning_time": 0.19,
+        "eq_oracle_time": 0.01,
+        "total_time": 0.2,
+        "cache_saved": 14,
+        "rebuild_states": 2,
+        "matching_type": "Approximate",
+        "matching_states": 0
+      },
+      "revision": "bba19eb5f5b0b2bd918e77bb64661a2005aee9a1",
+      "aalpy": "2.0.0",
+      "python": "3.10.0"
+    },
+    {
+      "target": "CC2650",
+      "seed": 903,
+      "arm": "culture",
+      "status": "complete",
+      "exact": true,
+      "target_states": 5,
+      "learned_states": 5,
+      "physical_steps": 2901,
+      "physical_resets": 356,
+      "cost": 3257,
+      "probe_steps": 3,
+      "probe_resets": 2,
+      "probe_counterexamples": 0,
+      "probes": [
+        [
+          "pairing_req"
+        ],
+        [
+          "length_rsp",
+          "length_rsp"
+        ]
+      ],
+      "probe_metadata": {
+        "pool": 97,
+        "feature_count": 310,
+        "source_start_states": 32,
+        "shared_alphabet": [
+          "feature_rsp",
+          "length_req",
+          "length_rsp",
+          "mtu_req",
+          "pairing_req",
+          "version_req"
+        ]
+      },
+      "loading_seconds": 0.10837110001011752,
+      "compile_seconds": 0.01701010001124814,
+      "probe_seconds": 2.1799991372972727e-05,
+      "learning_seconds": 0.2498392999987118,
+      "audit_seconds": 0.00013390000094659626,
+      "worker_seconds": 0.3754489000129979,
+      "cpu_seconds": 0.375,
+      "learning_info": {
+        "learning_rounds": 2,
+        "automaton_size": 5,
+        "queries_learning": 101,
+        "steps_learning": 394,
+        "queries_eq_oracle": 255,
+        "steps_eq_oracle": 2507,
+        "learning_time": 0.22,
+        "eq_oracle_time": 0.01,
+        "total_time": 0.23,
+        "cache_saved": 34,
+        "rebuild_states": 3,
+        "matching_type": "Approximate",
+        "matching_states": 0
+      },
+      "revision": "bba19eb5f5b0b2bd918e77bb64661a2005aee9a1",
+      "aalpy": "2.0.0",
+      "python": "3.10.0"
+    },
+    {
+      "target": "CC2650",
+      "seed": 902,
+      "arm": "characterization",
+      "status": "complete",
+      "exact": true,
+      "target_states": 5,
+      "learned_states": 5,
+      "physical_steps": 2737,
+      "physical_resets": 367,
+      "cost": 3104,
+      "probe_steps": 5,
+      "probe_resets": 5,
+      "probe_counterexamples": 0,
+      "probes": [
+        [
+          "version_req"
+        ],
+        [
+          "feature_rsp"
+        ],
+        [
+          "length_rsp"
+        ],
+        [
+          "pairing_req"
+        ],
+        [
+          "mtu_req"
+        ]
+      ],
+      "probe_metadata": {
+        "pool": 97,
+        "feature_count": 185,
+        "source_start_states": 32,
+        "shared_alphabet": [
+          "feature_rsp",
+          "length_req",
+          "length_rsp",
+          "mtu_req",
+          "pairing_req",
+          "version_req"
+        ]
+      },
+      "loading_seconds": 0.1107837000163272,
+      "compile_seconds": 0.01328849999117665,
+      "probe_seconds": 4.9700000090524554e-05,
+      "learning_seconds": 0.24003240000456572,
+      "audit_seconds": 0.0001542000100016594,
+      "worker_seconds": 0.3643441000021994,
+      "cpu_seconds": 0.34375,
+      "learning_info": {
+        "learning_rounds": 2,
+        "automaton_size": 5,
+        "queries_learning": 101,
+        "steps_learning": 394,
+        "queries_eq_oracle": 266,
+        "steps_eq_oracle": 2343,
+        "learning_time": 0.21,
+        "eq_oracle_time": 0.01,
+        "total_time": 0.22,
+        "cache_saved": 32,
+        "rebuild_states": 3,
+        "matching_type": "Approximate",
+        "matching_states": 0
+      },
+      "revision": "bba19eb5f5b0b2bd918e77bb64661a2005aee9a1",
+      "aalpy": "2.0.0",
+      "python": "3.10.0"
+    },
+    {
+      "target": "nRF52832",
+      "seed": 901,
+      "arm": "coverage",
+      "status": "complete",
+      "exact": true,
+      "target_states": 5,
+      "learned_states": 5,
+      "physical_steps": 3293,
+      "physical_resets": 427,
+      "cost": 3720,
+      "probe_steps": 48,
+      "probe_resets": 27,
+      "probe_counterexamples": 0,
+      "probes": [
+        [
+          "feature_rsp"
+        ],
+        [
+          "length_req"
+        ],
+        [
+          "length_rsp"
+        ],
+        [
+          "mtu_req"
+        ],
+        [
+          "pairing_req"
+        ],
+        [
+          "version_req"
+        ],
+        [
+          "feature_rsp",
+          "feature_rsp"
+        ],
+        [
+          "feature_rsp",
+          "length_req"
+        ],
+        [
+          "feature_rsp",
+          "length_rsp"
+        ],
+        [
+          "feature_rsp",
+          "mtu_req"
+        ],
+        [
+          "feature_rsp",
+          "pairing_req"
+        ],
+        [
+          "feature_rsp",
+          "version_req"
+        ],
+        [
+          "mtu_req",
+          "feature_rsp"
+        ],
+        [
+          "mtu_req",
+          "length_req"
+        ],
+        [
+          "mtu_req",
+          "length_rsp"
+        ],
+        [
+          "mtu_req",
+          "mtu_req"
+        ],
+        [
+          "mtu_req",
+          "pairing_req"
+        ],
+        [
+          "mtu_req",
+          "version_req"
+        ],
+        [
+          "pairing_req",
+          "feature_rsp"
+        ],
+        [
+          "pairing_req",
+          "length_req"
+        ],
+        [
+          "pairing_req",
+          "length_rsp"
+        ],
+        [
+          "pairing_req",
+          "mtu_req"
+        ],
+        [
+          "pairing_req",
+          "pairing_req"
+        ],
+        [
+          "pairing_req",
+          "version_req"
+        ],
+        [
+          "version_req",
+          "feature_rsp"
+        ],
+        [
+          "version_req",
+          "length_req"
+        ],
+        [
+          "version_req",
+          "length_rsp"
+        ]
+      ],
+      "probe_metadata": {
+        "pool": 97,
+        "feature_count": 39,
+        "source_start_states": 32,
+        "shared_alphabet": [
+          "feature_rsp",
+          "length_req",
+          "length_rsp",
+          "mtu_req",
+          "pairing_req",
+          "version_req"
+        ]
+      },
+      "loading_seconds": 0.10873999999603257,
+      "compile_seconds": 0.0026289999950677156,
+      "probe_seconds": 0.0001262999721802771,
+      "learning_seconds": 0.21960059998673387,
+      "audit_seconds": 0.00013540001236833632,
+      "worker_seconds": 0.3311880999826826,
+      "cpu_seconds": 0.265625,
+      "learning_info": {
+        "learning_rounds": 3,
+        "automaton_size": 5,
+        "queries_learning": 96,
+        "steps_learning": 378,
+        "queries_eq_oracle": 331,
+        "steps_eq_oracle": 2915,
+        "learning_time": 0.2,
+        "eq_oracle_time": 0.01,
+        "total_time": 0.21,
+        "cache_saved": 19,
+        "rebuild_states": 2,
+        "matching_type": "Approximate",
+        "matching_states": 0
+      },
+      "revision": "bba19eb5f5b0b2bd918e77bb64661a2005aee9a1",
+      "aalpy": "2.0.0",
+      "python": "3.10.0"
+    },
+    {
+      "target": "CC2640R2-no-feature-req",
+      "seed": 903,
+      "arm": "adaptive",
+      "status": "complete",
+      "exact": true,
+      "target_states": 11,
+      "learned_states": 11,
+      "physical_steps": 3917,
+      "physical_resets": 488,
+      "cost": 4405,
+      "probe_steps": 0,
+      "probe_resets": 0,
+      "probe_counterexamples": 0,
+      "probes": [],
+      "probe_metadata": {},
+      "loading_seconds": 0.11190139999962412,
+      "compile_seconds": 7.00005330145359e-07,
+      "probe_seconds": 0.0,
+      "learning_seconds": 0.9504523999930825,
+      "audit_seconds": 0.0002727000101003796,
+      "worker_seconds": 1.0626998999796342,
+      "cpu_seconds": 1.0625,
+      "learning_info": {
+        "learning_rounds": 5,
+        "automaton_size": 11,
+        "queries_learning": 194,
+        "steps_learning": 911,
+        "queries_eq_oracle": 294,
+        "steps_eq_oracle": 3006,
+        "learning_time": 0.93,
+        "eq_oracle_time": 0.01,
+        "total_time": 0.94,
+        "cache_saved": 68,
+        "rebuild_states": 2,
+        "matching_type": "Approximate",
+        "matching_states": 0
+      },
+      "revision": "bba19eb5f5b0b2bd918e77bb64661a2005aee9a1",
+      "aalpy": "2.0.0",
+      "python": "3.10.0"
+    },
+    {
+      "target": "nRF52832",
+      "seed": 902,
+      "arm": "coverage",
+      "status": "complete",
+      "exact": true,
+      "target_states": 5,
+      "learned_states": 5,
+      "physical_steps": 2892,
+      "physical_resets": 398,
+      "cost": 3290,
+      "probe_steps": 48,
+      "probe_resets": 27,
+      "probe_counterexamples": 0,
+      "probes": [
+        [
+          "feature_rsp"
+        ],
+        [
+          "length_req"
+        ],
+        [
+          "length_rsp"
+        ],
+        [
+          "mtu_req"
+        ],
+        [
+          "pairing_req"
+        ],
+        [
+          "version_req"
+        ],
+        [
+          "feature_rsp",
+          "feature_rsp"
+        ],
+        [
+          "feature_rsp",
+          "length_req"
+        ],
+        [
+          "feature_rsp",
+          "length_rsp"
+        ],
+        [
+          "feature_rsp",
+          "mtu_req"
+        ],
+        [
+          "feature_rsp",
+          "pairing_req"
+        ],
+        [
+          "feature_rsp",
+          "version_req"
+        ],
+        [
+          "mtu_req",
+          "feature_rsp"
+        ],
+        [
+          "mtu_req",
+          "length_req"
+        ],
+        [
+          "mtu_req",
+          "length_rsp"
+        ],
+        [
+          "mtu_req",
+          "mtu_req"
+        ],
+        [
+          "mtu_req",
+          "pairing_req"
+        ],
+        [
+          "mtu_req",
+          "version_req"
+        ],
+        [
+          "pairing_req",
+          "feature_rsp"
+        ],
+        [
+          "pairing_req",
+          "length_req"
+        ],
+        [
+          "pairing_req",
+          "length_rsp"
+        ],
+        [
+          "pairing_req",
+          "mtu_req"
+        ],
+        [
+          "pairing_req",
+          "pairing_req"
+        ],
+        [
+          "pairing_req",
+          "version_req"
+        ],
+        [
+          "version_req",
+          "feature_rsp"
+        ],
+        [
+          "version_req",
+          "length_req"
+        ],
+        [
+          "version_req",
+          "length_rsp"
+        ]
+      ],
+      "probe_metadata": {
+        "pool": 97,
+        "feature_count": 39,
+        "source_start_states": 32,
+        "shared_alphabet": [
+          "feature_rsp",
+          "length_req",
+          "length_rsp",
+          "mtu_req",
+          "pairing_req",
+          "version_req"
+        ]
+      },
+      "loading_seconds": 0.11105020000832155,
+      "compile_seconds": 0.0032288999937009066,
+      "probe_seconds": 0.00022699992405250669,
+      "learning_seconds": 0.21105230000102893,
+      "audit_seconds": 0.00012170002446509898,
+      "worker_seconds": 0.3255747999937739,
+      "cpu_seconds": 0.3125,
+      "learning_info": {
+        "learning_rounds": 3,
+        "automaton_size": 5,
+        "queries_learning": 98,
+        "steps_learning": 377,
+        "queries_eq_oracle": 300,
+        "steps_eq_oracle": 2515,
+        "learning_time": 0.19,
+        "eq_oracle_time": 0.01,
+        "total_time": 0.2,
+        "cache_saved": 15,
+        "rebuild_states": 2,
+        "matching_type": "Approximate",
+        "matching_states": 0
+      },
+      "revision": "bba19eb5f5b0b2bd918e77bb64661a2005aee9a1",
+      "aalpy": "2.0.0",
+      "python": "3.10.0"
+    },
+    {
+      "target": "CC2650",
+      "seed": 903,
+      "arm": "coverage",
+      "status": "complete",
+      "exact": true,
+      "target_states": 5,
+      "learned_states": 5,
+      "physical_steps": 2946,
+      "physical_resets": 381,
+      "cost": 3327,
+      "probe_steps": 48,
+      "probe_resets": 27,
+      "probe_counterexamples": 0,
+      "probes": [
+        [
+          "feature_rsp"
+        ],
+        [
+          "length_req"
+        ],
+        [
+          "length_rsp"
+        ],
+        [
+          "mtu_req"
+        ],
+        [
+          "pairing_req"
+        ],
+        [
+          "version_req"
+        ],
+        [
+          "feature_rsp",
+          "feature_rsp"
+        ],
+        [
+          "feature_rsp",
+          "length_req"
+        ],
+        [
+          "feature_rsp",
+          "length_rsp"
+        ],
+        [
+          "feature_rsp",
+          "mtu_req"
+        ],
+        [
+          "feature_rsp",
+          "pairing_req"
+        ],
+        [
+          "feature_rsp",
+          "version_req"
+        ],
+        [
+          "mtu_req",
+          "feature_rsp"
+        ],
+        [
+          "mtu_req",
+          "length_req"
+        ],
+        [
+          "mtu_req",
+          "length_rsp"
+        ],
+        [
+          "mtu_req",
+          "mtu_req"
+        ],
+        [
+          "mtu_req",
+          "pairing_req"
+        ],
+        [
+          "mtu_req",
+          "version_req"
+        ],
+        [
+          "pairing_req",
+          "feature_rsp"
+        ],
+        [
+          "pairing_req",
+          "length_req"
+        ],
+        [
+          "pairing_req",
+          "length_rsp"
+        ],
+        [
+          "pairing_req",
+          "mtu_req"
+        ],
+        [
+          "pairing_req",
+          "pairing_req"
+        ],
+        [
+          "pairing_req",
+          "version_req"
+        ],
+        [
+          "version_req",
+          "feature_rsp"
+        ],
+        [
+          "version_req",
+          "length_req"
+        ],
+        [
+          "version_req",
+          "length_rsp"
+        ]
+      ],
+      "probe_metadata": {
+        "pool": 97,
+        "feature_count": 39,
+        "source_start_states": 32,
+        "shared_alphabet": [
+          "feature_rsp",
+          "length_req",
+          "length_rsp",
+          "mtu_req",
+          "pairing_req",
+          "version_req"
+        ]
+      },
+      "loading_seconds": 0.11022400000365451,
+      "compile_seconds": 0.0027221999771427363,
+      "probe_seconds": 0.00022079996415413916,
+      "learning_seconds": 0.2725317000003997,
+      "audit_seconds": 0.00011969998013228178,
+      "worker_seconds": 0.3856892999901902,
+      "cpu_seconds": 0.359375,
+      "learning_info": {
+        "learning_rounds": 2,
+        "automaton_size": 5,
+        "queries_learning": 101,
+        "steps_learning": 394,
+        "queries_eq_oracle": 280,
+        "steps_eq_oracle": 2552,
+        "learning_time": 0.24,
+        "eq_oracle_time": 0.01,
+        "total_time": 0.25,
+        "cache_saved": 34,
+        "rebuild_states": 3,
+        "matching_type": "Approximate",
+        "matching_states": 0
+      },
+      "revision": "bba19eb5f5b0b2bd918e77bb64661a2005aee9a1",
+      "aalpy": "2.0.0",
+      "python": "3.10.0"
+    },
+    {
+      "target": "CC2650",
+      "seed": 901,
+      "arm": "characterization",
+      "status": "complete",
+      "exact": true,
+      "target_states": 5,
+      "learned_states": 5,
+      "physical_steps": 2820,
+      "physical_resets": 366,
+      "cost": 3186,
+      "probe_steps": 5,
+      "probe_resets": 5,
+      "probe_counterexamples": 0,
+      "probes": [
+        [
+          "version_req"
+        ],
+        [
+          "feature_rsp"
+        ],
+        [
+          "length_rsp"
+        ],
+        [
+          "pairing_req"
+        ],
+        [
+          "mtu_req"
+        ]
+      ],
+      "probe_metadata": {
+        "pool": 97,
+        "feature_count": 185,
+        "source_start_states": 32,
+        "shared_alphabet": [
+          "feature_rsp",
+          "length_req",
+          "length_rsp",
+          "mtu_req",
+          "pairing_req",
+          "version_req"
+        ]
+      },
+      "loading_seconds": 0.11036930000409484,
+      "compile_seconds": 0.01387080000131391,
+      "probe_seconds": 3.940000897273421e-05,
+      "learning_seconds": 0.24885750000248663,
+      "audit_seconds": 0.00013420000323094428,
+      "worker_seconds": 0.3733287999930326,
+      "cpu_seconds": 0.375,
+      "learning_info": {
+        "learning_rounds": 2,
+        "automaton_size": 5,
+        "queries_learning": 100,
+        "steps_learning": 389,
+        "queries_eq_oracle": 266,
+        "steps_eq_oracle": 2431,
+        "learning_time": 0.22,
+        "eq_oracle_time": 0.01,
+        "total_time": 0.23,
+        "cache_saved": 36,
+        "rebuild_states": 3,
+        "matching_type": "Approximate",
+        "matching_states": 0
+      },
+      "revision": "bba19eb5f5b0b2bd918e77bb64661a2005aee9a1",
+      "aalpy": "2.0.0",
+      "python": "3.10.0"
+    },
+    {
+      "target": "CC2650",
+      "seed": 902,
+      "arm": "scratch",
+      "status": "complete",
+      "exact": true,
+      "target_states": 5,
+      "learned_states": 5,
+      "physical_steps": 2875,
+      "physical_resets": 381,
+      "cost": 3256,
+      "probe_steps": 0,
+      "probe_resets": 0,
+      "probe_counterexamples": 0,
+      "probes": [],
+      "probe_metadata": {},
+      "loading_seconds": 0.10392150000552647,
+      "compile_seconds": 5.999754648655653e-07,
+      "probe_seconds": 0.0,
+      "learning_seconds": 0.033302900003036484,
+      "audit_seconds": 0.00016040002810768783,
+      "worker_seconds": 0.1374567000020761,
+      "cpu_seconds": 0.125,
+      "learning_info": {
+        "learning_rounds": 5,
+        "automaton_size": 5,
+        "queries_learning": 102,
+        "steps_learning": 394,
+        "queries_eq_oracle": 279,
+        "steps_eq_oracle": 2481,
+        "learning_time": 0.02,
+        "eq_oracle_time": 0.01,
+        "total_time": 0.03,
+        "cache_saved": 4
+      },
+      "revision": "bba19eb5f5b0b2bd918e77bb64661a2005aee9a1",
+      "aalpy": "2.0.0",
+      "python": "3.10.0"
+    },
+    {
+      "target": "CC2650",
+      "seed": 901,
+      "arm": "culture",
+      "status": "complete",
+      "exact": true,
+      "target_states": 5,
+      "learned_states": 5,
+      "physical_steps": 2818,
+      "physical_resets": 363,
+      "cost": 3181,
+      "probe_steps": 3,
+      "probe_resets": 2,
+      "probe_counterexamples": 0,
+      "probes": [
+        [
+          "pairing_req"
+        ],
+        [
+          "length_rsp",
+          "length_rsp"
+        ]
+      ],
+      "probe_metadata": {
+        "pool": 97,
+        "feature_count": 310,
+        "source_start_states": 32,
+        "shared_alphabet": [
+          "feature_rsp",
+          "length_req",
+          "length_rsp",
+          "mtu_req",
+          "pairing_req",
+          "version_req"
+        ]
+      },
+      "loading_seconds": 0.10738299999502487,
+      "compile_seconds": 0.018934399995487183,
+      "probe_seconds": 2.370000584051013e-05,
+      "learning_seconds": 0.27990279998630285,
+      "audit_seconds": 0.00018730000010691583,
+      "worker_seconds": 0.4065130999952089,
+      "cpu_seconds": 0.40625,
+      "learning_info": {
+        "learning_rounds": 2,
+        "automaton_size": 5,
+        "queries_learning": 100,
+        "steps_learning": 389,
+        "queries_eq_oracle": 263,
+        "steps_eq_oracle": 2429,
+        "learning_time": 0.25,
+        "eq_oracle_time": 0.01,
+        "total_time": 0.26,
+        "cache_saved": 36,
+        "rebuild_states": 3,
+        "matching_type": "Approximate",
+        "matching_states": 0
+      },
+      "revision": "bba19eb5f5b0b2bd918e77bb64661a2005aee9a1",
+      "aalpy": "2.0.0",
+      "python": "3.10.0"
+    },
+    {
+      "target": "CC2650",
+      "seed": 902,
+      "arm": "coverage",
+      "status": "complete",
+      "exact": true,
+      "target_states": 5,
+      "learned_states": 5,
+      "physical_steps": 2780,
+      "physical_resets": 389,
+      "cost": 3169,
+      "probe_steps": 48,
+      "probe_resets": 27,
+      "probe_counterexamples": 0,
+      "probes": [
+        [
+          "feature_rsp"
+        ],
+        [
+          "length_req"
+        ],
+        [
+          "length_rsp"
+        ],
+        [
+          "mtu_req"
+        ],
+        [
+          "pairing_req"
+        ],
+        [
+          "version_req"
+        ],
+        [
+          "feature_rsp",
+          "feature_rsp"
+        ],
+        [
+          "feature_rsp",
+          "length_req"
+        ],
+        [
+          "feature_rsp",
+          "length_rsp"
+        ],
+        [
+          "feature_rsp",
+          "mtu_req"
+        ],
+        [
+          "feature_rsp",
+          "pairing_req"
+        ],
+        [
+          "feature_rsp",
+          "version_req"
+        ],
+        [
+          "mtu_req",
+          "feature_rsp"
+        ],
+        [
+          "mtu_req",
+          "length_req"
+        ],
+        [
+          "mtu_req",
+          "length_rsp"
+        ],
+        [
+          "mtu_req",
+          "mtu_req"
+        ],
+        [
+          "mtu_req",
+          "pairing_req"
+        ],
+        [
+          "mtu_req",
+          "version_req"
+        ],
+        [
+          "pairing_req",
+          "feature_rsp"
+        ],
+        [
+          "pairing_req",
+          "length_req"
+        ],
+        [
+          "pairing_req",
+          "length_rsp"
+        ],
+        [
+          "pairing_req",
+          "mtu_req"
+        ],
+        [
+          "pairing_req",
+          "pairing_req"
+        ],
+        [
+          "pairing_req",
+          "version_req"
+        ],
+        [
+          "version_req",
+          "feature_rsp"
+        ],
+        [
+          "version_req",
+          "length_req"
+        ],
+        [
+          "version_req",
+          "length_rsp"
+        ]
+      ],
+      "probe_metadata": {
+        "pool": 97,
+        "feature_count": 39,
+        "source_start_states": 32,
+        "shared_alphabet": [
+          "feature_rsp",
+          "length_req",
+          "length_rsp",
+          "mtu_req",
+          "pairing_req",
+          "version_req"
+        ]
+      },
+      "loading_seconds": 0.10438720000092871,
+      "compile_seconds": 0.0026944999990519136,
+      "probe_seconds": 0.00012229999992996454,
+      "learning_seconds": 0.20599830002174713,
+      "audit_seconds": 0.00011449999874457717,
+      "worker_seconds": 0.3132704999879934,
+      "cpu_seconds": 0.3125,
+      "learning_info": {
+        "learning_rounds": 2,
+        "automaton_size": 5,
+        "queries_learning": 101,
+        "steps_learning": 394,
+        "queries_eq_oracle": 288,
+        "steps_eq_oracle": 2386,
+        "learning_time": 0.18,
+        "eq_oracle_time": 0.01,
+        "total_time": 0.19,
+        "cache_saved": 32,
+        "rebuild_states": 3,
+        "matching_type": "Approximate",
+        "matching_states": 0
+      },
+      "revision": "bba19eb5f5b0b2bd918e77bb64661a2005aee9a1",
+      "aalpy": "2.0.0",
+      "python": "3.10.0"
+    },
+    {
+      "target": "nRF52832",
+      "seed": 903,
+      "arm": "scratch",
+      "status": "complete",
+      "exact": true,
+      "target_states": 5,
+      "learned_states": 5,
+      "physical_steps": 3001,
+      "physical_resets": 365,
+      "cost": 3366,
+      "probe_steps": 0,
+      "probe_resets": 0,
+      "probe_counterexamples": 0,
+      "probes": [],
+      "probe_metadata": {},
+      "loading_seconds": 0.10912229999667034,
+      "compile_seconds": 1.00000761449337e-06,
+      "probe_seconds": 0.0,
+      "learning_seconds": 0.03568719999748282,
+      "audit_seconds": 0.00017270000535063446,
+      "worker_seconds": 0.14505809999536723,
+      "cpu_seconds": 0.140625,
+      "learning_info": {
+        "learning_rounds": 5,
+        "automaton_size": 5,
+        "queries_learning": 97,
+        "steps_learning": 360,
+        "queries_eq_oracle": 268,
+        "steps_eq_oracle": 2641,
+        "learning_time": 0.03,
+        "eq_oracle_time": 0.01,
+        "total_time": 0.04,
+        "cache_saved": 4
+      },
+      "revision": "bba19eb5f5b0b2bd918e77bb64661a2005aee9a1",
+      "aalpy": "2.0.0",
+      "python": "3.10.0"
+    },
+    {
+      "target": "nRF52832",
+      "seed": 901,
+      "arm": "scratch",
+      "status": "complete",
+      "exact": true,
+      "target_states": 5,
+      "learned_states": 5,
+      "physical_steps": 2755,
+      "physical_resets": 344,
+      "cost": 3099,
+      "probe_steps": 0,
+      "probe_resets": 0,
+      "probe_counterexamples": 0,
+      "probes": [],
+      "probe_metadata": {},
+      "loading_seconds": 0.10939319999306463,
+      "compile_seconds": 8.00006091594696e-07,
+      "probe_seconds": 0.0,
+      "learning_seconds": 0.01879260002169758,
+      "audit_seconds": 0.00011699998867698014,
+      "worker_seconds": 0.12836789997527376,
+      "cpu_seconds": 0.125,
+      "learning_info": {
+        "learning_rounds": 4,
+        "automaton_size": 5,
+        "queries_learning": 76,
+        "steps_learning": 271,
+        "queries_eq_oracle": 268,
+        "steps_eq_oracle": 2484,
+        "learning_time": 0.01,
+        "eq_oracle_time": 0.01,
+        "total_time": 0.02,
+        "cache_saved": 5
+      },
+      "revision": "bba19eb5f5b0b2bd918e77bb64661a2005aee9a1",
+      "aalpy": "2.0.0",
+      "python": "3.10.0"
+    },
+    {
+      "target": "CC2640R2-no-feature-req",
+      "seed": 903,
+      "arm": "culture",
+      "status": "complete",
+      "exact": true,
+      "target_states": 11,
+      "learned_states": 11,
+      "physical_steps": 3919,
+      "physical_resets": 490,
+      "cost": 4409,
+      "probe_steps": 2,
+      "probe_resets": 2,
+      "probe_counterexamples": 0,
+      "probes": [
+        [
+          "length_rsp"
+        ],
+        [
+          "feature_rsp"
+        ]
+      ],
+      "probe_metadata": {
+        "pool": 96,
+        "feature_count": 184,
+        "source_start_states": 26,
+        "shared_alphabet": [
+          "feature_rsp",
+          "length_req",
+          "length_rsp",
+          "mtu_req",
+          "pairing_req",
+          "version_req"
+        ]
+      },
+      "loading_seconds": 0.11519430001499131,
+      "compile_seconds": 0.009453900012886152,
+      "probe_seconds": 1.7000013031065464e-05,
+      "learning_seconds": 0.7849087000067811,
+      "audit_seconds": 0.00015700000221841037,
+      "worker_seconds": 0.9098111999919638,
+      "cpu_seconds": 0.90625,
+      "learning_info": {
+        "learning_rounds": 5,
+        "automaton_size": 11,
+        "queries_learning": 194,
+        "steps_learning": 911,
+        "queries_eq_oracle": 296,
+        "steps_eq_oracle": 3008,
+        "learning_time": 0.77,
+        "eq_oracle_time": 0.01,
+        "total_time": 0.78,
+        "cache_saved": 68,
+        "rebuild_states": 2,
+        "matching_type": "Approximate",
+        "matching_states": 0
+      },
+      "revision": "bba19eb5f5b0b2bd918e77bb64661a2005aee9a1",
+      "aalpy": "2.0.0",
+      "python": "3.10.0"
+    },
+    {
+      "target": "CC2640R2-no-feature-req",
+      "seed": 901,
+      "arm": "scratch",
+      "status": "complete",
+      "exact": true,
+      "target_states": 11,
+      "learned_states": 11,
+      "physical_steps": 3798,
+      "physical_resets": 483,
+      "cost": 4281,
+      "probe_steps": 0,
+      "probe_resets": 0,
+      "probe_counterexamples": 0,
+      "probes": [],
+      "probe_metadata": {},
+      "loading_seconds": 0.1076249000034295,
+      "compile_seconds": 1.0999792721122503e-06,
+      "probe_seconds": 0.0,
+      "learning_seconds": 0.10121880000224337,
+      "audit_seconds": 0.00017540002590976655,
+      "worker_seconds": 0.20911619998514652,
+      "cpu_seconds": 0.21875,
+      "learning_info": {
+        "learning_rounds": 5,
+        "automaton_size": 11,
+        "queries_learning": 188,
+        "steps_learning": 865,
+        "queries_eq_oracle": 295,
+        "steps_eq_oracle": 2933,
+        "learning_time": 0.09,
+        "eq_oracle_time": 0.01,
+        "total_time": 0.1,
+        "cache_saved": 5
+      },
+      "revision": "bba19eb5f5b0b2bd918e77bb64661a2005aee9a1",
+      "aalpy": "2.0.0",
+      "python": "3.10.0"
+    },
+    {
+      "target": "CYW43455",
+      "seed": 903,
+      "arm": "adaptive",
+      "status": "complete",
+      "exact": true,
+      "target_states": 16,
+      "learned_states": 16,
+      "physical_steps": 5586,
+      "physical_resets": 745,
+      "cost": 6331,
+      "probe_steps": 0,
+      "probe_resets": 0,
+      "probe_counterexamples": 0,
+      "probes": [],
+      "probe_metadata": {},
+      "loading_seconds": 0.10905970001476817,
+      "compile_seconds": 7.00005330145359e-07,
+      "probe_seconds": 0.0,
+      "learning_seconds": 3.2341716999944765,
+      "audit_seconds": 0.00018939998699352145,
+      "worker_seconds": 3.3434860999986995,
+      "cpu_seconds": 3.34375,
+      "learning_info": {
+        "learning_rounds": 8,
+        "automaton_size": 16,
+        "queries_learning": 323,
+        "steps_learning": 1458,
+        "queries_eq_oracle": 422,
+        "steps_eq_oracle": 4128,
+        "learning_time": 3.21,
+        "eq_oracle_time": 0.02,
+        "total_time": 3.23,
+        "cache_saved": 231,
+        "rebuild_states": 0,
+        "matching_type": "Approximate",
+        "matching_states": 5
+      },
+      "revision": "bba19eb5f5b0b2bd918e77bb64661a2005aee9a1",
+      "aalpy": "2.0.0",
+      "python": "3.10.0"
+    },
+    {
+      "target": "CYW43455",
+      "seed": 901,
+      "arm": "characterization",
+      "status": "complete",
+      "exact": true,
+      "target_states": 16,
+      "learned_states": 16,
+      "physical_steps": 4373,
+      "physical_resets": 619,
+      "cost": 4992,
+      "probe_steps": 4,
+      "probe_resets": 4,
+      "probe_counterexamples": 0,
+      "probes": [
+        [
+          "version_req"
+        ],
+        [
+          "pairing_req"
+        ],
+        [
+          "length_rsp"
+        ],
+        [
+          "mtu_req"
+        ]
+      ],
+      "probe_metadata": {
+        "pool": 6,
+        "feature_count": 75,
+        "source_start_states": 21,
+        "shared_alphabet": [
+          "feature_rsp",
+          "length_req",
+          "length_rsp",
+          "mtu_req",
+          "pairing_req",
+          "version_req"
+        ]
+      },
+      "loading_seconds": 0.11287040001479909,
+      "compile_seconds": 0.0005661000031977892,
+      "probe_seconds": 2.9199989512562752e-05,
+      "learning_seconds": 2.4967520000063814,
+      "audit_seconds": 0.0002798000059556216,
+      "worker_seconds": 2.610561500012409,
+      "cpu_seconds": 2.59375,
+      "learning_info": {
+        "learning_rounds": 8,
+        "automaton_size": 16,
+        "queries_learning": 314,
+        "steps_learning": 1354,
+        "queries_eq_oracle": 305,
+        "steps_eq_oracle": 3019,
+        "learning_time": 2.48,
+        "eq_oracle_time": 0.01,
+        "total_time": 2.49,
+        "cache_saved": 232,
+        "rebuild_states": 0,
+        "matching_type": "Approximate",
+        "matching_states": 5
+      },
+      "revision": "bba19eb5f5b0b2bd918e77bb64661a2005aee9a1",
+      "aalpy": "2.0.0",
+      "python": "3.10.0"
+    },
+    {
+      "target": "CC2640R2-no-feature-req",
+      "seed": 902,
+      "arm": "characterization",
+      "status": "complete",
+      "exact": true,
+      "target_states": 11,
+      "learned_states": 11,
+      "physical_steps": 3665,
+      "physical_resets": 480,
+      "cost": 4145,
+      "probe_steps": 5,
+      "probe_resets": 5,
+      "probe_counterexamples": 0,
+      "probes": [
+        [
+          "feature_rsp"
+        ],
+        [
+          "version_req"
+        ],
+        [
+          "pairing_req"
+        ],
+        [
+          "length_rsp"
+        ],
+        [
+          "mtu_req"
+        ]
+      ],
+      "probe_metadata": {
+        "pool": 96,
+        "feature_count": 140,
+        "source_start_states": 26,
+        "shared_alphabet": [
+          "feature_rsp",
+          "length_req",
+          "length_rsp",
+          "mtu_req",
+          "pairing_req",
+          "version_req"
+        ]
+      },
+      "loading_seconds": 0.10525769999367185,
+      "compile_seconds": 0.011929400003282353,
+      "probe_seconds": 2.579999272711575e-05,
+      "learning_seconds": 0.6270016999915242,
+      "audit_seconds": 0.0002838000073097646,
+      "worker_seconds": 0.7445753000210971,
+      "cpu_seconds": 0.734375,
+      "learning_info": {
+        "learning_rounds": 3,
+        "automaton_size": 11,
+        "queries_learning": 202,
+        "steps_learning": 994,
+        "queries_eq_oracle": 278,
+        "steps_eq_oracle": 2671,
+        "learning_time": 0.61,
+        "eq_oracle_time": 0.01,
+        "total_time": 0.62,
+        "cache_saved": 43,
+        "rebuild_states": 2,
+        "matching_type": "Approximate",
+        "matching_states": 1
+      },
+      "revision": "bba19eb5f5b0b2bd918e77bb64661a2005aee9a1",
+      "aalpy": "2.0.0",
+      "python": "3.10.0"
+    },
+    {
+      "target": "CC2640R2-no-feature-req",
+      "seed": 902,
+      "arm": "coverage",
+      "status": "complete",
+      "exact": true,
+      "target_states": 11,
+      "learned_states": 11,
+      "physical_steps": 3708,
+      "physical_resets": 502,
+      "cost": 4210,
+      "probe_steps": 48,
+      "probe_resets": 27,
+      "probe_counterexamples": 0,
+      "probes": [
+        [
+          "feature_rsp"
+        ],
+        [
+          "length_req"
+        ],
+        [
+          "length_rsp"
+        ],
+        [
+          "mtu_req"
+        ],
+        [
+          "pairing_req"
+        ],
+        [
+          "version_req"
+        ],
+        [
+          "feature_rsp",
+          "feature_rsp"
+        ],
+        [
+          "feature_rsp",
+          "length_req"
+        ],
+        [
+          "feature_rsp",
+          "length_rsp"
+        ],
+        [
+          "feature_rsp",
+          "mtu_req"
+        ],
+        [
+          "feature_rsp",
+          "pairing_req"
+        ],
+        [
+          "feature_rsp",
+          "version_req"
+        ],
+        [
+          "mtu_req",
+          "feature_rsp"
+        ],
+        [
+          "mtu_req",
+          "length_req"
+        ],
+        [
+          "mtu_req",
+          "length_rsp"
+        ],
+        [
+          "mtu_req",
+          "mtu_req"
+        ],
+        [
+          "mtu_req",
+          "pairing_req"
+        ],
+        [
+          "mtu_req",
+          "version_req"
+        ],
+        [
+          "pairing_req",
+          "feature_rsp"
+        ],
+        [
+          "pairing_req",
+          "length_req"
+        ],
+        [
+          "pairing_req",
+          "length_rsp"
+        ],
+        [
+          "pairing_req",
+          "mtu_req"
+        ],
+        [
+          "pairing_req",
+          "pairing_req"
+        ],
+        [
+          "pairing_req",
+          "version_req"
+        ],
+        [
+          "version_req",
+          "feature_rsp"
+        ],
+        [
+          "version_req",
+          "length_req"
+        ],
+        [
+          "version_req",
+          "length_rsp"
+        ]
+      ],
+      "probe_metadata": {
+        "pool": 96,
+        "feature_count": 39,
+        "source_start_states": 26,
+        "shared_alphabet": [
+          "feature_rsp",
+          "length_req",
+          "length_rsp",
+          "mtu_req",
+          "pairing_req",
+          "version_req"
+        ]
+      },
+      "loading_seconds": 0.10281369998119771,
+      "compile_seconds": 0.002917000005254522,
+      "probe_seconds": 0.0001236999814864248,
+      "learning_seconds": 0.5805797000066377,
+      "audit_seconds": 0.00019550000433810055,
+      "worker_seconds": 0.6866190999862738,
+      "cpu_seconds": 0.6875,
+      "learning_info": {
+        "learning_rounds": 3,
+        "automaton_size": 11,
+        "queries_learning": 202,
+        "steps_learning": 994,
+        "queries_eq_oracle": 300,
+        "steps_eq_oracle": 2714,
+        "learning_time": 0.56,
+        "eq_oracle_time": 0.01,
+        "total_time": 0.57,
+        "cache_saved": 43,
+        "rebuild_states": 2,
+        "matching_type": "Approximate",
+        "matching_states": 1
+      },
+      "revision": "bba19eb5f5b0b2bd918e77bb64661a2005aee9a1",
+      "aalpy": "2.0.0",
+      "python": "3.10.0"
+    },
+    {
+      "target": "CYW43455",
+      "seed": 902,
+      "arm": "scratch",
+      "status": "complete",
+      "exact": true,
+      "target_states": 16,
+      "learned_states": 16,
+      "physical_steps": 4192,
+      "physical_resets": 608,
+      "cost": 4800,
+      "probe_steps": 0,
+      "probe_resets": 0,
+      "probe_counterexamples": 0,
+      "probes": [],
+      "probe_metadata": {},
+      "loading_seconds": 0.10307290000491776,
+      "compile_seconds": 1.00000761449337e-06,
+      "probe_seconds": 0.0,
+      "learning_seconds": 0.1761889999906998,
+      "audit_seconds": 0.0001880000054370612,
+      "worker_seconds": 0.27951959997881204,
+      "cpu_seconds": 0.25,
+      "learning_info": {
+        "learning_rounds": 10,
+        "automaton_size": 16,
+        "queries_learning": 306,
+        "steps_learning": 1369,
+        "queries_eq_oracle": 302,
+        "steps_eq_oracle": 2823,
+        "learning_time": 0.16,
+        "eq_oracle_time": 0.02,
+        "total_time": 0.18,
+        "cache_saved": 9
+      },
+      "revision": "bba19eb5f5b0b2bd918e77bb64661a2005aee9a1",
+      "aalpy": "2.0.0",
+      "python": "3.10.0"
+    },
+    {
+      "target": "CYW43455",
+      "seed": 903,
+      "arm": "culture",
+      "status": "complete",
+      "exact": true,
+      "target_states": 16,
+      "learned_states": 16,
+      "physical_steps": 5588,
+      "physical_resets": 747,
+      "cost": 6335,
+      "probe_steps": 2,
+      "probe_resets": 2,
+      "probe_counterexamples": 0,
+      "probes": [
+        [
+          "length_rsp"
+        ],
+        [
+          "feature_rsp"
+        ]
+      ],
+      "probe_metadata": {
+        "pool": 6,
+        "feature_count": 132,
+        "source_start_states": 21,
+        "shared_alphabet": [
+          "feature_rsp",
+          "length_req",
+          "length_rsp",
+          "mtu_req",
+          "pairing_req",
+          "version_req"
+        ]
+      },
+      "loading_seconds": 0.1090177999867592,
+      "compile_seconds": 0.0005898999806959182,
+      "probe_seconds": 2.3499975213781e-05,
+      "learning_seconds": 2.9746467000222765,
+      "audit_seconds": 0.0001807000080589205,
+      "worker_seconds": 3.084511199995177,
+      "cpu_seconds": 3.078125,
+      "learning_info": {
+        "learning_rounds": 8,
+        "automaton_size": 16,
+        "queries_learning": 323,
+        "steps_learning": 1458,
+        "queries_eq_oracle": 424,
+        "steps_eq_oracle": 4130,
+        "learning_time": 2.95,
+        "eq_oracle_time": 0.02,
+        "total_time": 2.97,
+        "cache_saved": 231,
+        "rebuild_states": 0,
+        "matching_type": "Approximate",
+        "matching_states": 5
+      },
+      "revision": "bba19eb5f5b0b2bd918e77bb64661a2005aee9a1",
+      "aalpy": "2.0.0",
+      "python": "3.10.0"
+    },
+    {
+      "target": "nRF52832",
+      "seed": 903,
+      "arm": "adaptive",
+      "status": "complete",
+      "exact": true,
+      "target_states": 5,
+      "learned_states": 5,
+      "physical_steps": 3209,
+      "physical_resets": 390,
+      "cost": 3599,
+      "probe_steps": 0,
+      "probe_resets": 0,
+      "probe_counterexamples": 0,
+      "probes": [],
+      "probe_metadata": {},
+      "loading_seconds": 0.09667820000322536,
+      "compile_seconds": 1.00000761449337e-06,
+      "probe_seconds": 0.0,
+      "learning_seconds": 0.19881569998688065,
+      "audit_seconds": 0.0001066999975591898,
+      "worker_seconds": 0.2956605000072159,
+      "cpu_seconds": 0.296875,
+      "learning_info": {
+        "learning_rounds": 3,
+        "automaton_size": 5,
+        "queries_learning": 102,
+        "steps_learning": 404,
+        "queries_eq_oracle": 288,
+        "steps_eq_oracle": 2805,
+        "learning_time": 0.18,
+        "eq_oracle_time": 0.01,
+        "total_time": 0.19,
+        "cache_saved": 14,
+        "rebuild_states": 2,
+        "matching_type": "Approximate",
+        "matching_states": 0
+      },
+      "revision": "bba19eb5f5b0b2bd918e77bb64661a2005aee9a1",
+      "aalpy": "2.0.0",
+      "python": "3.10.0"
+    },
+    {
+      "target": "nRF52832",
+      "seed": 901,
+      "arm": "characterization",
+      "status": "complete",
+      "exact": true,
+      "target_states": 5,
+      "learned_states": 5,
+      "physical_steps": 3249,
+      "physical_resets": 404,
+      "cost": 3653,
+      "probe_steps": 4,
+      "probe_resets": 4,
+      "probe_counterexamples": 0,
+      "probes": [
+        [
+          "version_req"
+        ],
+        [
+          "feature_rsp"
+        ],
+        [
+          "pairing_req"
+        ],
+        [
+          "length_rsp"
+        ]
+      ],
+      "probe_metadata": {
+        "pool": 97,
+        "feature_count": 185,
+        "source_start_states": 32,
+        "shared_alphabet": [
+          "feature_rsp",
+          "length_req",
+          "length_rsp",
+          "mtu_req",
+          "pairing_req",
+          "version_req"
+        ]
+      },
+      "loading_seconds": 0.09776199999032542,
+      "compile_seconds": 0.012213799986056983,
+      "probe_seconds": 2.269999822601676e-05,
+      "learning_seconds": 0.23560970000107773,
+      "audit_seconds": 0.00010730000212788582,
+      "worker_seconds": 0.34577210000134073,
+      "cpu_seconds": 0.34375,
+      "learning_info": {
+        "learning_rounds": 3,
+        "automaton_size": 5,
+        "queries_learning": 96,
+        "steps_learning": 378,
+        "queries_eq_oracle": 308,
+        "steps_eq_oracle": 2871,
+        "learning_time": 0.22,
+        "eq_oracle_time": 0.01,
+        "total_time": 0.23,
+        "cache_saved": 19,
+        "rebuild_states": 2,
+        "matching_type": "Approximate",
+        "matching_states": 0
+      },
+      "revision": "bba19eb5f5b0b2bd918e77bb64661a2005aee9a1",
+      "aalpy": "2.0.0",
+      "python": "3.10.0"
+    },
+    {
+      "target": "nRF52832",
+      "seed": 903,
+      "arm": "coverage",
+      "status": "complete",
+      "exact": true,
+      "target_states": 5,
+      "learned_states": 5,
+      "physical_steps": 3257,
+      "physical_resets": 417,
+      "cost": 3674,
+      "probe_steps": 48,
+      "probe_resets": 27,
+      "probe_counterexamples": 0,
+      "probes": [
+        [
+          "feature_rsp"
+        ],
+        [
+          "length_req"
+        ],
+        [
+          "length_rsp"
+        ],
+        [
+          "mtu_req"
+        ],
+        [
+          "pairing_req"
+        ],
+        [
+          "version_req"
+        ],
+        [
+          "feature_rsp",
+          "feature_rsp"
+        ],
+        [
+          "feature_rsp",
+          "length_req"
+        ],
+        [
+          "feature_rsp",
+          "length_rsp"
+        ],
+        [
+          "feature_rsp",
+          "mtu_req"
+        ],
+        [
+          "feature_rsp",
+          "pairing_req"
+        ],
+        [
+          "feature_rsp",
+          "version_req"
+        ],
+        [
+          "mtu_req",
+          "feature_rsp"
+        ],
+        [
+          "mtu_req",
+          "length_req"
+        ],
+        [
+          "mtu_req",
+          "length_rsp"
+        ],
+        [
+          "mtu_req",
+          "mtu_req"
+        ],
+        [
+          "mtu_req",
+          "pairing_req"
+        ],
+        [
+          "mtu_req",
+          "version_req"
+        ],
+        [
+          "pairing_req",
+          "feature_rsp"
+        ],
+        [
+          "pairing_req",
+          "length_req"
+        ],
+        [
+          "pairing_req",
+          "length_rsp"
+        ],
+        [
+          "pairing_req",
+          "mtu_req"
+        ],
+        [
+          "pairing_req",
+          "pairing_req"
+        ],
+        [
+          "pairing_req",
+          "version_req"
+        ],
+        [
+          "version_req",
+          "feature_rsp"
+        ],
+        [
+          "version_req",
+          "length_req"
+        ],
+        [
+          "version_req",
+          "length_rsp"
+        ]
+      ],
+      "probe_metadata": {
+        "pool": 97,
+        "feature_count": 39,
+        "source_start_states": 32,
+        "shared_alphabet": [
+          "feature_rsp",
+          "length_req",
+          "length_rsp",
+          "mtu_req",
+          "pairing_req",
+          "version_req"
+        ]
+      },
+      "loading_seconds": 0.09830949999741279,
+      "compile_seconds": 0.0026286999927833676,
+      "probe_seconds": 0.00022609997540712357,
+      "learning_seconds": 0.2104156999848783,
+      "audit_seconds": 0.00010279999696649611,
+      "worker_seconds": 0.3115256000019144,
+      "cpu_seconds": 0.3125,
+      "learning_info": {
+        "learning_rounds": 3,
+        "automaton_size": 5,
+        "queries_learning": 102,
+        "steps_learning": 404,
+        "queries_eq_oracle": 315,
+        "steps_eq_oracle": 2853,
+        "learning_time": 0.19,
+        "eq_oracle_time": 0.01,
+        "total_time": 0.2,
+        "cache_saved": 14,
+        "rebuild_states": 2,
+        "matching_type": "Approximate",
+        "matching_states": 0
+      },
+      "revision": "bba19eb5f5b0b2bd918e77bb64661a2005aee9a1",
+      "aalpy": "2.0.0",
+      "python": "3.10.0"
+    },
+    {
+      "target": "CC2640R2-no-feature-req",
+      "seed": 902,
+      "arm": "scratch",
+      "status": "complete",
+      "exact": true,
+      "target_states": 11,
+      "learned_states": 11,
+      "physical_steps": 3629,
+      "physical_resets": 478,
+      "cost": 4107,
+      "probe_steps": 0,
+      "probe_resets": 0,
+      "probe_counterexamples": 0,
+      "probes": [],
+      "probe_metadata": {},
+      "loading_seconds": 0.09683310001855716,
+      "compile_seconds": 6.00004568696022e-07,
+      "probe_seconds": 0.0,
+      "learning_seconds": 0.10821039997972548,
+      "audit_seconds": 0.00015750000602565706,
+      "worker_seconds": 0.20526720001362264,
+      "cpu_seconds": 0.203125,
+      "learning_info": {
+        "learning_rounds": 7,
+        "automaton_size": 11,
+        "queries_learning": 198,
+        "steps_learning": 917,
+        "queries_eq_oracle": 280,
+        "steps_eq_oracle": 2712,
+        "learning_time": 0.1,
+        "eq_oracle_time": 0.01,
+        "total_time": 0.11,
+        "cache_saved": 10
+      },
+      "revision": "bba19eb5f5b0b2bd918e77bb64661a2005aee9a1",
+      "aalpy": "2.0.0",
+      "python": "3.10.0"
+    },
+    {
+      "target": "CYW43455",
+      "seed": 901,
+      "arm": "adaptive",
+      "status": "complete",
+      "exact": true,
+      "target_states": 16,
+      "learned_states": 16,
+      "physical_steps": 4369,
+      "physical_resets": 615,
+      "cost": 4984,
+      "probe_steps": 0,
+      "probe_resets": 0,
+      "probe_counterexamples": 0,
+      "probes": [],
+      "probe_metadata": {},
+      "loading_seconds": 0.10772269999142736,
+      "compile_seconds": 8.00006091594696e-07,
+      "probe_seconds": 0.0,
+      "learning_seconds": 2.280815700010862,
+      "audit_seconds": 0.0001886999816633761,
+      "worker_seconds": 2.3887930999917444,
+      "cpu_seconds": 2.375,
+      "learning_info": {
+        "learning_rounds": 8,
+        "automaton_size": 16,
+        "queries_learning": 314,
+        "steps_learning": 1354,
+        "queries_eq_oracle": 301,
+        "steps_eq_oracle": 3015,
+        "learning_time": 2.27,
+        "eq_oracle_time": 0.01,
+        "total_time": 2.28,
+        "cache_saved": 232,
+        "rebuild_states": 0,
+        "matching_type": "Approximate",
+        "matching_states": 5
+      },
+      "revision": "bba19eb5f5b0b2bd918e77bb64661a2005aee9a1",
+      "aalpy": "2.0.0",
+      "python": "3.10.0"
+    },
+    {
+      "target": "CYW43455",
+      "seed": 902,
+      "arm": "coverage",
+      "status": "complete",
+      "exact": true,
+      "target_states": 16,
+      "learned_states": 16,
+      "physical_steps": 4842,
+      "physical_resets": 674,
+      "cost": 5516,
+      "probe_steps": 6,
+      "probe_resets": 6,
+      "probe_counterexamples": 0,
+      "probes": [
+        [
+          "feature_rsp"
+        ],
+        [
+          "length_req"
+        ],
+        [
+          "length_rsp"
+        ],
+        [
+          "mtu_req"
+        ],
+        [
+          "pairing_req"
+        ],
+        [
+          "version_req"
+        ]
+      ],
+      "probe_metadata": {
+        "pool": 6,
+        "feature_count": 18,
+        "source_start_states": 21,
+        "shared_alphabet": [
+          "feature_rsp",
+          "length_req",
+          "length_rsp",
+          "mtu_req",
+          "pairing_req",
+          "version_req"
+        ]
+      },
+      "loading_seconds": 0.11166460000094958,
+      "compile_seconds": 0.0006204000092111528,
+      "probe_seconds": 5.909998435527086e-05,
+      "learning_seconds": 2.6752948999928776,
+      "audit_seconds": 0.00017970000044442713,
+      "worker_seconds": 2.787859500007471,
+      "cpu_seconds": 2.796875,
+      "learning_info": {
+        "learning_rounds": 8,
+        "automaton_size": 16,
+        "queries_learning": 304,
+        "steps_learning": 1382,
+        "queries_eq_oracle": 370,
+        "steps_eq_oracle": 3460,
+        "learning_time": 2.66,
+        "eq_oracle_time": 0.01,
+        "total_time": 2.67,
+        "cache_saved": 379,
+        "rebuild_states": 0,
+        "matching_type": "Approximate",
+        "matching_states": 5
+      },
+      "revision": "bba19eb5f5b0b2bd918e77bb64661a2005aee9a1",
+      "aalpy": "2.0.0",
+      "python": "3.10.0"
+    },
+    {
+      "target": "CYW43455",
+      "seed": 901,
+      "arm": "coverage",
+      "status": "complete",
+      "exact": true,
+      "target_states": 16,
+      "learned_states": 16,
+      "physical_steps": 4375,
+      "physical_resets": 621,
+      "cost": 4996,
+      "probe_steps": 6,
+      "probe_resets": 6,
+      "probe_counterexamples": 0,
+      "probes": [
+        [
+          "feature_rsp"
+        ],
+        [
+          "length_req"
+        ],
+        [
+          "length_rsp"
+        ],
+        [
+          "mtu_req"
+        ],
+        [
+          "pairing_req"
+        ],
+        [
+          "version_req"
+        ]
+      ],
+      "probe_metadata": {
+        "pool": 6,
+        "feature_count": 18,
+        "source_start_states": 21,
+        "shared_alphabet": [
+          "feature_rsp",
+          "length_req",
+          "length_rsp",
+          "mtu_req",
+          "pairing_req",
+          "version_req"
+        ]
+      },
+      "loading_seconds": 0.10083020001184195,
+      "compile_seconds": 0.0003068000078201294,
+      "probe_seconds": 4.569999873638153e-05,
+      "learning_seconds": 2.4110988000174984,
+      "audit_seconds": 0.0001863999932538718,
+      "worker_seconds": 2.512485100014601,
+      "cpu_seconds": 2.5,
+      "learning_info": {
+        "learning_rounds": 8,
+        "automaton_size": 16,
+        "queries_learning": 314,
+        "steps_learning": 1354,
+        "queries_eq_oracle": 307,
+        "steps_eq_oracle": 3021,
+        "learning_time": 2.39,
+        "eq_oracle_time": 0.02,
+        "total_time": 2.41,
+        "cache_saved": 232,
+        "rebuild_states": 0,
+        "matching_type": "Approximate",
+        "matching_states": 5
+      },
+      "revision": "bba19eb5f5b0b2bd918e77bb64661a2005aee9a1",
+      "aalpy": "2.0.0",
+      "python": "3.10.0"
+    },
+    {
+      "target": "CC2640R2-no-feature-req",
+      "seed": 901,
+      "arm": "culture",
+      "status": "complete",
+      "exact": true,
+      "target_states": 11,
+      "learned_states": 11,
+      "physical_steps": 3885,
+      "physical_resets": 501,
+      "cost": 4386,
+      "probe_steps": 2,
+      "probe_resets": 2,
+      "probe_counterexamples": 0,
+      "probes": [
+        [
+          "length_rsp"
+        ],
+        [
+          "feature_rsp"
+        ]
+      ],
+      "probe_metadata": {
+        "pool": 96,
+        "feature_count": 184,
+        "source_start_states": 26,
+        "shared_alphabet": [
+          "feature_rsp",
+          "length_req",
+          "length_rsp",
+          "mtu_req",
+          "pairing_req",
+          "version_req"
+        ]
+      },
+      "loading_seconds": 0.10330819999217056,
+      "compile_seconds": 0.01361890000407584,
+      "probe_seconds": 1.700004213489592e-05,
+      "learning_seconds": 0.6940974000026472,
+      "audit_seconds": 0.0001613000058569014,
+      "worker_seconds": 0.8112882999994326,
+      "cpu_seconds": 0.796875,
+      "learning_info": {
+        "learning_rounds": 4,
+        "automaton_size": 11,
+        "queries_learning": 202,
+        "steps_learning": 938,
+        "queries_eq_oracle": 299,
+        "steps_eq_oracle": 2947,
+        "learning_time": 0.68,
+        "eq_oracle_time": 0.01,
+        "total_time": 0.69,
+        "cache_saved": 36,
+        "rebuild_states": 2,
+        "matching_type": "Approximate",
+        "matching_states": 1
+      },
+      "revision": "bba19eb5f5b0b2bd918e77bb64661a2005aee9a1",
+      "aalpy": "2.0.0",
+      "python": "3.10.0"
+    },
+    {
+      "target": "CC2650",
+      "seed": 903,
+      "arm": "characterization",
+      "status": "complete",
+      "exact": true,
+      "target_states": 5,
+      "learned_states": 5,
+      "physical_steps": 2903,
+      "physical_resets": 359,
+      "cost": 3262,
+      "probe_steps": 5,
+      "probe_resets": 5,
+      "probe_counterexamples": 0,
+      "probes": [
+        [
+          "version_req"
+        ],
+        [
+          "feature_rsp"
+        ],
+        [
+          "length_rsp"
+        ],
+        [
+          "pairing_req"
+        ],
+        [
+          "mtu_req"
+        ]
+      ],
+      "probe_metadata": {
+        "pool": 97,
+        "feature_count": 185,
+        "source_start_states": 32,
+        "shared_alphabet": [
+          "feature_rsp",
+          "length_req",
+          "length_rsp",
+          "mtu_req",
+          "pairing_req",
+          "version_req"
+        ]
+      },
+      "loading_seconds": 0.10019249998731539,
+      "compile_seconds": 0.014471100002992898,
+      "probe_seconds": 2.680000034160912e-05,
+      "learning_seconds": 0.1918805000022985,
+      "audit_seconds": 0.00012099999003112316,
+      "worker_seconds": 0.30675289998180233,
+      "cpu_seconds": 0.3125,
+      "learning_info": {
+        "learning_rounds": 2,
+        "automaton_size": 5,
+        "queries_learning": 101,
+        "steps_learning": 394,
+        "queries_eq_oracle": 258,
+        "steps_eq_oracle": 2509,
+        "learning_time": 0.17,
+        "eq_oracle_time": 0.0,
+        "total_time": 0.17,
+        "cache_saved": 34,
+        "rebuild_states": 3,
+        "matching_type": "Approximate",
+        "matching_states": 0
+      },
+      "revision": "bba19eb5f5b0b2bd918e77bb64661a2005aee9a1",
+      "aalpy": "2.0.0",
+      "python": "3.10.0"
+    },
+    {
+      "target": "nRF52832",
+      "seed": 902,
+      "arm": "culture",
+      "status": "complete",
+      "exact": true,
+      "target_states": 5,
+      "learned_states": 5,
+      "physical_steps": 2849,
+      "physical_resets": 375,
+      "cost": 3224,
+      "probe_steps": 5,
+      "probe_resets": 4,
+      "probe_counterexamples": 0,
+      "probes": [
+        [
+          "length_rsp"
+        ],
+        [
+          "pairing_req"
+        ],
+        [
+          "version_req"
+        ],
+        [
+          "length_rsp",
+          "length_rsp"
+        ]
+      ],
+      "probe_metadata": {
+        "pool": 97,
+        "feature_count": 310,
+        "source_start_states": 32,
+        "shared_alphabet": [
+          "feature_rsp",
+          "length_req",
+          "length_rsp",
+          "mtu_req",
+          "pairing_req",
+          "version_req"
+        ]
+      },
+      "loading_seconds": 0.1009959000220988,
+      "compile_seconds": 0.020060200011357665,
+      "probe_seconds": 2.7799978852272034e-05,
+      "learning_seconds": 0.17846239998470992,
+      "audit_seconds": 0.00012250000145286322,
+      "worker_seconds": 0.2997257999959402,
+      "cpu_seconds": 0.296875,
+      "learning_info": {
+        "learning_rounds": 3,
+        "automaton_size": 5,
+        "queries_learning": 98,
+        "steps_learning": 377,
+        "queries_eq_oracle": 277,
+        "steps_eq_oracle": 2472,
+        "learning_time": 0.16,
+        "eq_oracle_time": 0.01,
+        "total_time": 0.17,
+        "cache_saved": 15,
+        "rebuild_states": 2,
+        "matching_type": "Approximate",
+        "matching_states": 0
+      },
+      "revision": "bba19eb5f5b0b2bd918e77bb64661a2005aee9a1",
+      "aalpy": "2.0.0",
+      "python": "3.10.0"
+    },
+    {
+      "target": "CYW43455",
+      "seed": 902,
+      "arm": "adaptive",
+      "status": "complete",
+      "exact": true,
+      "target_states": 16,
+      "learned_states": 16,
+      "physical_steps": 4836,
+      "physical_resets": 668,
+      "cost": 5504,
+      "probe_steps": 0,
+      "probe_resets": 0,
+      "probe_counterexamples": 0,
+      "probes": [],
+      "probe_metadata": {},
+      "loading_seconds": 0.09693509998032823,
+      "compile_seconds": 5.999754648655653e-07,
+      "probe_seconds": 0.0,
+      "learning_seconds": 2.434916600002907,
+      "audit_seconds": 0.00018580001778900623,
+      "worker_seconds": 2.53209870000137,
+      "cpu_seconds": 2.53125,
+      "learning_info": {
+        "learning_rounds": 8,
+        "automaton_size": 16,
+        "queries_learning": 304,
+        "steps_learning": 1382,
+        "queries_eq_oracle": 364,
+        "steps_eq_oracle": 3454,
+        "learning_time": 2.41,
+        "eq_oracle_time": 0.02,
+        "total_time": 2.43,
+        "cache_saved": 379,
+        "rebuild_states": 0,
+        "matching_type": "Approximate",
+        "matching_states": 5
+      },
+      "revision": "bba19eb5f5b0b2bd918e77bb64661a2005aee9a1",
+      "aalpy": "2.0.0",
+      "python": "3.10.0"
+    },
+    {
+      "target": "CC2650",
+      "seed": 901,
+      "arm": "scratch",
+      "status": "complete",
+      "exact": true,
+      "target_states": 5,
+      "learned_states": 5,
+      "physical_steps": 3255,
+      "physical_resets": 402,
+      "cost": 3657,
+      "probe_steps": 0,
+      "probe_resets": 0,
+      "probe_counterexamples": 0,
+      "probes": [],
+      "probe_metadata": {},
+      "loading_seconds": 0.10025840002344921,
+      "compile_seconds": 6.00004568696022e-07,
+      "probe_seconds": 0.0,
+      "learning_seconds": 0.03104110001004301,
+      "audit_seconds": 0.00010950001887977123,
+      "worker_seconds": 0.13147039999603294,
+      "cpu_seconds": 0.140625,
+      "learning_info": {
+        "learning_rounds": 5,
+        "automaton_size": 5,
+        "queries_learning": 101,
+        "steps_learning": 396,
+        "queries_eq_oracle": 301,
+        "steps_eq_oracle": 2859,
+        "learning_time": 0.02,
+        "eq_oracle_time": 0.01,
+        "total_time": 0.03,
+        "cache_saved": 6
+      },
+      "revision": "bba19eb5f5b0b2bd918e77bb64661a2005aee9a1",
+      "aalpy": "2.0.0",
+      "python": "3.10.0"
+    },
+    {
+      "target": "CC2650",
+      "seed": 903,
+      "arm": "scratch",
+      "status": "complete",
+      "exact": true,
+      "target_states": 5,
+      "learned_states": 5,
+      "physical_steps": 3023,
+      "physical_resets": 369,
+      "cost": 3392,
+      "probe_steps": 0,
+      "probe_resets": 0,
+      "probe_counterexamples": 0,
+      "probes": [],
+      "probe_metadata": {},
+      "loading_seconds": 0.11684010000317357,
+      "compile_seconds": 6.00004568696022e-07,
+      "probe_seconds": 0.0,
+      "learning_seconds": 0.03101899998728186,
+      "audit_seconds": 0.00010720000136643648,
+      "worker_seconds": 0.14803090001805685,
+      "cpu_seconds": 0.109375,
+      "learning_info": {
+        "learning_rounds": 5,
+        "automaton_size": 5,
+        "queries_learning": 100,
+        "steps_learning": 377,
+        "queries_eq_oracle": 269,
+        "steps_eq_oracle": 2646,
+        "learning_time": 0.02,
+        "eq_oracle_time": 0.01,
+        "total_time": 0.03,
+        "cache_saved": 4
+      },
+      "revision": "bba19eb5f5b0b2bd918e77bb64661a2005aee9a1",
+      "aalpy": "2.0.0",
+      "python": "3.10.0"
+    },
+    {
+      "target": "CC2640R2-no-feature-req",
+      "seed": 902,
+      "arm": "culture",
+      "status": "complete",
+      "exact": true,
+      "target_states": 11,
+      "learned_states": 11,
+      "physical_steps": 3662,
+      "physical_resets": 477,
+      "cost": 4139,
+      "probe_steps": 2,
+      "probe_resets": 2,
+      "probe_counterexamples": 0,
+      "probes": [
+        [
+          "length_rsp"
+        ],
+        [
+          "feature_rsp"
+        ]
+      ],
+      "probe_metadata": {
+        "pool": 96,
+        "feature_count": 184,
+        "source_start_states": 26,
+        "shared_alphabet": [
+          "feature_rsp",
+          "length_req",
+          "length_rsp",
+          "mtu_req",
+          "pairing_req",
+          "version_req"
+        ]
+      },
+      "loading_seconds": 0.09759180000401102,
+      "compile_seconds": 0.009300699981395155,
+      "probe_seconds": 1.4199991710484028e-05,
+      "learning_seconds": 0.5575259000179358,
+      "audit_seconds": 0.00015699997311457992,
+      "worker_seconds": 0.6646600000094622,
+      "cpu_seconds": 0.640625,
+      "learning_info": {
+        "learning_rounds": 3,
+        "automaton_size": 11,
+        "queries_learning": 202,
+        "steps_learning": 994,
+        "queries_eq_oracle": 275,
+        "steps_eq_oracle": 2668,
+        "learning_time": 0.54,
+        "eq_oracle_time": 0.01,
+        "total_time": 0.55,
+        "cache_saved": 43,
+        "rebuild_states": 2,
+        "matching_type": "Approximate",
+        "matching_states": 1
+      },
+      "revision": "bba19eb5f5b0b2bd918e77bb64661a2005aee9a1",
+      "aalpy": "2.0.0",
+      "python": "3.10.0"
+    },
+    {
+      "target": "nRF52832",
+      "seed": 902,
+      "arm": "adaptive",
+      "status": "complete",
+      "exact": true,
+      "target_states": 5,
+      "learned_states": 5,
+      "physical_steps": 2844,
+      "physical_resets": 371,
+      "cost": 3215,
+      "probe_steps": 0,
+      "probe_resets": 0,
+      "probe_counterexamples": 0,
+      "probes": [],
+      "probe_metadata": {},
+      "loading_seconds": 0.09975490000215359,
+      "compile_seconds": 7.00005330145359e-07,
+      "probe_seconds": 0.0,
+      "learning_seconds": 0.21768230001907796,
+      "audit_seconds": 0.00011249998351559043,
+      "worker_seconds": 0.3176219000015408,
+      "cpu_seconds": 0.296875,
+      "learning_info": {
+        "learning_rounds": 3,
+        "automaton_size": 5,
+        "queries_learning": 98,
+        "steps_learning": 377,
+        "queries_eq_oracle": 273,
+        "steps_eq_oracle": 2467,
+        "learning_time": 0.2,
+        "eq_oracle_time": 0.01,
+        "total_time": 0.21,
+        "cache_saved": 15,
+        "rebuild_states": 2,
+        "matching_type": "Approximate",
+        "matching_states": 0
+      },
+      "revision": "bba19eb5f5b0b2bd918e77bb64661a2005aee9a1",
+      "aalpy": "2.0.0",
+      "python": "3.10.0"
+    },
+    {
+      "target": "CC2650",
+      "seed": 903,
+      "arm": "adaptive",
+      "status": "complete",
+      "exact": true,
+      "target_states": 5,
+      "learned_states": 5,
+      "physical_steps": 2898,
+      "physical_resets": 354,
+      "cost": 3252,
+      "probe_steps": 0,
+      "probe_resets": 0,
+      "probe_counterexamples": 0,
+      "probes": [],
+      "probe_metadata": {},
+      "loading_seconds": 0.10130759997991845,
+      "compile_seconds": 6.00004568696022e-07,
+      "probe_seconds": 0.0,
+      "learning_seconds": 0.17713240001467057,
+      "audit_seconds": 0.00011049999739043415,
+      "worker_seconds": 0.27861209999537095,
+      "cpu_seconds": 0.28125,
+      "learning_info": {
+        "learning_rounds": 2,
+        "automaton_size": 5,
+        "queries_learning": 101,
+        "steps_learning": 394,
+        "queries_eq_oracle": 253,
+        "steps_eq_oracle": 2504,
+        "learning_time": 0.15,
+        "eq_oracle_time": 0.01,
+        "total_time": 0.16,
+        "cache_saved": 34,
+        "rebuild_states": 3,
+        "matching_type": "Approximate",
+        "matching_states": 0
+      },
+      "revision": "bba19eb5f5b0b2bd918e77bb64661a2005aee9a1",
+      "aalpy": "2.0.0",
+      "python": "3.10.0"
+    },
+    {
+      "target": "CYW43455",
+      "seed": 903,
+      "arm": "scratch",
+      "status": "complete",
+      "exact": true,
+      "target_states": 16,
+      "learned_states": 16,
+      "physical_steps": 5602,
+      "physical_resets": 730,
+      "cost": 6332,
+      "probe_steps": 0,
+      "probe_resets": 0,
+      "probe_counterexamples": 0,
+      "probes": [],
+      "probe_metadata": {},
+      "loading_seconds": 0.09811629998148419,
+      "compile_seconds": 6.00004568696022e-07,
+      "probe_seconds": 0.0,
+      "learning_seconds": 0.16269779999856837,
+      "audit_seconds": 0.00018250002176500857,
+      "worker_seconds": 0.2610745999845676,
+      "cpu_seconds": 0.25,
+      "learning_info": {
+        "learning_rounds": 10,
+        "automaton_size": 16,
+        "queries_learning": 304,
+        "steps_learning": 1476,
+        "queries_eq_oracle": 426,
+        "steps_eq_oracle": 4126,
+        "learning_time": 0.14,
+        "eq_oracle_time": 0.02,
+        "total_time": 0.16,
+        "cache_saved": 12
+      },
+      "revision": "bba19eb5f5b0b2bd918e77bb64661a2005aee9a1",
+      "aalpy": "2.0.0",
+      "python": "3.10.0"
+    },
+    {
+      "target": "CC2650",
+      "seed": 901,
+      "arm": "coverage",
+      "status": "complete",
+      "exact": true,
+      "target_states": 5,
+      "learned_states": 5,
+      "physical_steps": 2863,
+      "physical_resets": 388,
+      "cost": 3251,
+      "probe_steps": 48,
+      "probe_resets": 27,
+      "probe_counterexamples": 0,
+      "probes": [
+        [
+          "feature_rsp"
+        ],
+        [
+          "length_req"
+        ],
+        [
+          "length_rsp"
+        ],
+        [
+          "mtu_req"
+        ],
+        [
+          "pairing_req"
+        ],
+        [
+          "version_req"
+        ],
+        [
+          "feature_rsp",
+          "feature_rsp"
+        ],
+        [
+          "feature_rsp",
+          "length_req"
+        ],
+        [
+          "feature_rsp",
+          "length_rsp"
+        ],
+        [
+          "feature_rsp",
+          "mtu_req"
+        ],
+        [
+          "feature_rsp",
+          "pairing_req"
+        ],
+        [
+          "feature_rsp",
+          "version_req"
+        ],
+        [
+          "mtu_req",
+          "feature_rsp"
+        ],
+        [
+          "mtu_req",
+          "length_req"
+        ],
+        [
+          "mtu_req",
+          "length_rsp"
+        ],
+        [
+          "mtu_req",
+          "mtu_req"
+        ],
+        [
+          "mtu_req",
+          "pairing_req"
+        ],
+        [
+          "mtu_req",
+          "version_req"
+        ],
+        [
+          "pairing_req",
+          "feature_rsp"
+        ],
+        [
+          "pairing_req",
+          "length_req"
+        ],
+        [
+          "pairing_req",
+          "length_rsp"
+        ],
+        [
+          "pairing_req",
+          "mtu_req"
+        ],
+        [
+          "pairing_req",
+          "pairing_req"
+        ],
+        [
+          "pairing_req",
+          "version_req"
+        ],
+        [
+          "version_req",
+          "feature_rsp"
+        ],
+        [
+          "version_req",
+          "length_req"
+        ],
+        [
+          "version_req",
+          "length_rsp"
+        ]
+      ],
+      "probe_metadata": {
+        "pool": 97,
+        "feature_count": 39,
+        "source_start_states": 32,
+        "shared_alphabet": [
+          "feature_rsp",
+          "length_req",
+          "length_rsp",
+          "mtu_req",
+          "pairing_req",
+          "version_req"
+        ]
+      },
+      "loading_seconds": 0.10571880001225509,
+      "compile_seconds": 0.0035957999934908003,
+      "probe_seconds": 0.00012469995999708772,
+      "learning_seconds": 0.18151990001206286,
+      "audit_seconds": 0.00011679998715408146,
+      "worker_seconds": 0.29103110000141896,
+      "cpu_seconds": 0.296875,
+      "learning_info": {
+        "learning_rounds": 2,
+        "automaton_size": 5,
+        "queries_learning": 100,
+        "steps_learning": 389,
+        "queries_eq_oracle": 288,
+        "steps_eq_oracle": 2474,
+        "learning_time": 0.15,
+        "eq_oracle_time": 0.01,
+        "total_time": 0.16,
+        "cache_saved": 36,
+        "rebuild_states": 3,
+        "matching_type": "Approximate",
+        "matching_states": 0
+      },
+      "revision": "bba19eb5f5b0b2bd918e77bb64661a2005aee9a1",
+      "aalpy": "2.0.0",
+      "python": "3.10.0"
+    },
+    {
+      "target": "CC2650",
+      "seed": 902,
+      "arm": "culture",
+      "status": "complete",
+      "exact": true,
+      "target_states": 5,
+      "learned_states": 5,
+      "physical_steps": 2735,
+      "physical_resets": 364,
+      "cost": 3099,
+      "probe_steps": 3,
+      "probe_resets": 2,
+      "probe_counterexamples": 0,
+      "probes": [
+        [
+          "pairing_req"
+        ],
+        [
+          "length_rsp",
+          "length_rsp"
+        ]
+      ],
+      "probe_metadata": {
+        "pool": 97,
+        "feature_count": 310,
+        "source_start_states": 32,
+        "shared_alphabet": [
+          "feature_rsp",
+          "length_req",
+          "length_rsp",
+          "mtu_req",
+          "pairing_req",
+          "version_req"
+        ]
+      },
+      "loading_seconds": 0.09760159999132156,
+      "compile_seconds": 0.014043099974514917,
+      "probe_seconds": 1.9700004486367106e-05,
+      "learning_seconds": 0.1873516999767162,
+      "audit_seconds": 0.00011079999967478216,
+      "worker_seconds": 0.29918760000145994,
+      "cpu_seconds": 0.28125,
+      "learning_info": {
+        "learning_rounds": 2,
+        "automaton_size": 5,
+        "queries_learning": 101,
+        "steps_learning": 394,
+        "queries_eq_oracle": 263,
+        "steps_eq_oracle": 2341,
+        "learning_time": 0.16,
+        "eq_oracle_time": 0.01,
+        "total_time": 0.17,
+        "cache_saved": 32,
+        "rebuild_states": 3,
+        "matching_type": "Approximate",
+        "matching_states": 0
+      },
+      "revision": "bba19eb5f5b0b2bd918e77bb64661a2005aee9a1",
+      "aalpy": "2.0.0",
+      "python": "3.10.0"
+    },
+    {
+      "target": "nRF52832",
+      "seed": 901,
+      "arm": "adaptive",
+      "status": "complete",
+      "exact": true,
+      "target_states": 5,
+      "learned_states": 5,
+      "physical_steps": 3245,
+      "physical_resets": 400,
+      "cost": 3645,
+      "probe_steps": 0,
+      "probe_resets": 0,
+      "probe_counterexamples": 0,
+      "probes": [],
+      "probe_metadata": {},
+      "loading_seconds": 0.0994461000082083,
+      "compile_seconds": 5.999754648655653e-07,
+      "probe_seconds": 0.0,
+      "learning_seconds": 0.19856129999971017,
+      "audit_seconds": 0.00011789999553002417,
+      "worker_seconds": 0.2981863000022713,
+      "cpu_seconds": 0.296875,
+      "learning_info": {
+        "learning_rounds": 3,
+        "automaton_size": 5,
+        "queries_learning": 96,
+        "steps_learning": 378,
+        "queries_eq_oracle": 304,
+        "steps_eq_oracle": 2867,
+        "learning_time": 0.18,
+        "eq_oracle_time": 0.01,
+        "total_time": 0.19,
+        "cache_saved": 19,
+        "rebuild_states": 2,
+        "matching_type": "Approximate",
+        "matching_states": 0
+      },
+      "revision": "bba19eb5f5b0b2bd918e77bb64661a2005aee9a1",
+      "aalpy": "2.0.0",
+      "python": "3.10.0"
+    },
+    {
+      "target": "CC2650",
+      "seed": 901,
+      "arm": "adaptive",
+      "status": "complete",
+      "exact": true,
+      "target_states": 5,
+      "learned_states": 5,
+      "physical_steps": 2815,
+      "physical_resets": 361,
+      "cost": 3176,
+      "probe_steps": 0,
+      "probe_resets": 0,
+      "probe_counterexamples": 0,
+      "probes": [],
+      "probe_metadata": {},
+      "loading_seconds": 0.10276300000259653,
+      "compile_seconds": 5.999754648655653e-07,
+      "probe_seconds": 0.0,
+      "learning_seconds": 0.22490560001460835,
+      "audit_seconds": 0.00010730000212788582,
+      "worker_seconds": 0.3278404999873601,
+      "cpu_seconds": 0.328125,
+      "learning_info": {
+        "learning_rounds": 2,
+        "automaton_size": 5,
+        "queries_learning": 100,
+        "steps_learning": 389,
+        "queries_eq_oracle": 261,
+        "steps_eq_oracle": 2426,
+        "learning_time": 0.2,
+        "eq_oracle_time": 0.01,
+        "total_time": 0.21,
+        "cache_saved": 36,
+        "rebuild_states": 3,
+        "matching_type": "Approximate",
+        "matching_states": 0
+      },
+      "revision": "bba19eb5f5b0b2bd918e77bb64661a2005aee9a1",
+      "aalpy": "2.0.0",
+      "python": "3.10.0"
+    },
+    {
+      "target": "CC2640R2-no-feature-req",
+      "seed": 901,
+      "arm": "adaptive",
+      "status": "complete",
+      "exact": true,
+      "target_states": 11,
+      "learned_states": 11,
+      "physical_steps": 3883,
+      "physical_resets": 499,
+      "cost": 4382,
+      "probe_steps": 0,
+      "probe_resets": 0,
+      "probe_counterexamples": 0,
+      "probes": [],
+      "probe_metadata": {},
+      "loading_seconds": 0.09718760001123883,
+      "compile_seconds": 5.00003807246685e-07,
+      "probe_seconds": 0.0,
+      "learning_seconds": 0.7268613000051118,
+      "audit_seconds": 0.0001564999984111637,
+      "worker_seconds": 0.8242654000059702,
+      "cpu_seconds": 0.796875,
+      "learning_info": {
+        "learning_rounds": 4,
+        "automaton_size": 11,
+        "queries_learning": 202,
+        "steps_learning": 938,
+        "queries_eq_oracle": 297,
+        "steps_eq_oracle": 2945,
+        "learning_time": 0.71,
+        "eq_oracle_time": 0.01,
+        "total_time": 0.72,
+        "cache_saved": 36,
+        "rebuild_states": 2,
+        "matching_type": "Approximate",
+        "matching_states": 1
+      },
+      "revision": "bba19eb5f5b0b2bd918e77bb64661a2005aee9a1",
+      "aalpy": "2.0.0",
+      "python": "3.10.0"
+    },
+    {
+      "target": "nRF52832",
+      "seed": 901,
+      "arm": "culture",
+      "status": "complete",
+      "exact": true,
+      "target_states": 5,
+      "learned_states": 5,
+      "physical_steps": 3250,
+      "physical_resets": 404,
+      "cost": 3654,
+      "probe_steps": 5,
+      "probe_resets": 4,
+      "probe_counterexamples": 0,
+      "probes": [
+        [
+          "length_rsp"
+        ],
+        [
+          "pairing_req"
+        ],
+        [
+          "version_req"
+        ],
+        [
+          "length_rsp",
+          "length_rsp"
+        ]
+      ],
+      "probe_metadata": {
+        "pool": 97,
+        "feature_count": 310,
+        "source_start_states": 32,
+        "shared_alphabet": [
+          "feature_rsp",
+          "length_req",
+          "length_rsp",
+          "mtu_req",
+          "pairing_req",
+          "version_req"
+        ]
+      },
+      "loading_seconds": 0.10361280001234263,
+      "compile_seconds": 0.01670060001197271,
+      "probe_seconds": 2.449998282827437e-05,
+      "learning_seconds": 0.19958320001023822,
+      "audit_seconds": 0.00010340000153519213,
+      "worker_seconds": 0.32008969999151304,
+      "cpu_seconds": 0.3125,
+      "learning_info": {
+        "learning_rounds": 3,
+        "automaton_size": 5,
+        "queries_learning": 96,
+        "steps_learning": 378,
+        "queries_eq_oracle": 308,
+        "steps_eq_oracle": 2872,
+        "learning_time": 0.18,
+        "eq_oracle_time": 0.01,
+        "total_time": 0.19,
+        "cache_saved": 19,
+        "rebuild_states": 2,
+        "matching_type": "Approximate",
+        "matching_states": 0
+      },
+      "revision": "bba19eb5f5b0b2bd918e77bb64661a2005aee9a1",
+      "aalpy": "2.0.0",
+      "python": "3.10.0"
+    },
+    {
+      "target": "CC2640R2-no-feature-req",
+      "seed": 902,
+      "arm": "adaptive",
+      "status": "complete",
+      "exact": true,
+      "target_states": 11,
+      "learned_states": 11,
+      "physical_steps": 3660,
+      "physical_resets": 475,
+      "cost": 4135,
+      "probe_steps": 0,
+      "probe_resets": 0,
+      "probe_counterexamples": 0,
+      "probes": [],
+      "probe_metadata": {},
+      "loading_seconds": 0.09969279999495484,
+      "compile_seconds": 1.00000761449337e-06,
+      "probe_seconds": 0.0,
+      "learning_seconds": 0.5666243000014219,
+      "audit_seconds": 0.00015539999003522098,
+      "worker_seconds": 0.6665335999859963,
+      "cpu_seconds": 0.65625,
+      "learning_info": {
+        "learning_rounds": 3,
+        "automaton_size": 11,
+        "queries_learning": 202,
+        "steps_learning": 994,
+        "queries_eq_oracle": 273,
+        "steps_eq_oracle": 2666,
+        "learning_time": 0.55,
+        "eq_oracle_time": 0.01,
+        "total_time": 0.56,
+        "cache_saved": 43,
+        "rebuild_states": 2,
+        "matching_type": "Approximate",
+        "matching_states": 1
+      },
+      "revision": "bba19eb5f5b0b2bd918e77bb64661a2005aee9a1",
+      "aalpy": "2.0.0",
+      "python": "3.10.0"
+    },
+    {
+      "target": "nRF52832",
+      "seed": 902,
+      "arm": "characterization",
+      "status": "complete",
+      "exact": true,
+      "target_states": 5,
+      "learned_states": 5,
+      "physical_steps": 2848,
+      "physical_resets": 375,
+      "cost": 3223,
+      "probe_steps": 4,
+      "probe_resets": 4,
+      "probe_counterexamples": 0,
+      "probes": [
+        [
+          "version_req"
+        ],
+        [
+          "feature_rsp"
+        ],
+        [
+          "pairing_req"
+        ],
+        [
+          "length_rsp"
+        ]
+      ],
+      "probe_metadata": {
+        "pool": 97,
+        "feature_count": 185,
+        "source_start_states": 32,
+        "shared_alphabet": [
+          "feature_rsp",
+          "length_req",
+          "length_rsp",
+          "mtu_req",
+          "pairing_req",
+          "version_req"
+        ]
+      },
+      "loading_seconds": 0.09611109999241307,
+      "compile_seconds": 0.012460500001907349,
+      "probe_seconds": 2.2599997464567423e-05,
+      "learning_seconds": 0.17966980001074262,
+      "audit_seconds": 0.00010839998139999807,
+      "worker_seconds": 0.2884360000025481,
+      "cpu_seconds": 0.28125,
+      "learning_info": {
+        "learning_rounds": 3,
+        "automaton_size": 5,
+        "queries_learning": 98,
+        "steps_learning": 377,
+        "queries_eq_oracle": 277,
+        "steps_eq_oracle": 2471,
+        "learning_time": 0.16,
+        "eq_oracle_time": 0.01,
+        "total_time": 0.17,
+        "cache_saved": 15,
+        "rebuild_states": 2,
+        "matching_type": "Approximate",
+        "matching_states": 0
+      },
+      "revision": "bba19eb5f5b0b2bd918e77bb64661a2005aee9a1",
+      "aalpy": "2.0.0",
+      "python": "3.10.0"
+    },
+    {
+      "target": "CC2640R2-no-feature-req",
+      "seed": 901,
+      "arm": "coverage",
+      "status": "complete",
+      "exact": true,
+      "target_states": 11,
+      "learned_states": 11,
+      "physical_steps": 3931,
+      "physical_resets": 526,
+      "cost": 4457,
+      "probe_steps": 48,
+      "probe_resets": 27,
+      "probe_counterexamples": 0,
+      "probes": [
+        [
+          "feature_rsp"
+        ],
+        [
+          "length_req"
+        ],
+        [
+          "length_rsp"
+        ],
+        [
+          "mtu_req"
+        ],
+        [
+          "pairing_req"
+        ],
+        [
+          "version_req"
+        ],
+        [
+          "feature_rsp",
+          "feature_rsp"
+        ],
+        [
+          "feature_rsp",
+          "length_req"
+        ],
+        [
+          "feature_rsp",
+          "length_rsp"
+        ],
+        [
+          "feature_rsp",
+          "mtu_req"
+        ],
+        [
+          "feature_rsp",
+          "pairing_req"
+        ],
+        [
+          "feature_rsp",
+          "version_req"
+        ],
+        [
+          "mtu_req",
+          "feature_rsp"
+        ],
+        [
+          "mtu_req",
+          "length_req"
+        ],
+        [
+          "mtu_req",
+          "length_rsp"
+        ],
+        [
+          "mtu_req",
+          "mtu_req"
+        ],
+        [
+          "mtu_req",
+          "pairing_req"
+        ],
+        [
+          "mtu_req",
+          "version_req"
+        ],
+        [
+          "pairing_req",
+          "feature_rsp"
+        ],
+        [
+          "pairing_req",
+          "length_req"
+        ],
+        [
+          "pairing_req",
+          "length_rsp"
+        ],
+        [
+          "pairing_req",
+          "mtu_req"
+        ],
+        [
+          "pairing_req",
+          "pairing_req"
+        ],
+        [
+          "pairing_req",
+          "version_req"
+        ],
+        [
+          "version_req",
+          "feature_rsp"
+        ],
+        [
+          "version_req",
+          "length_req"
+        ],
+        [
+          "version_req",
+          "length_rsp"
+        ]
+      ],
+      "probe_metadata": {
+        "pool": 96,
+        "feature_count": 39,
+        "source_start_states": 26,
+        "shared_alphabet": [
+          "feature_rsp",
+          "length_req",
+          "length_rsp",
+          "mtu_req",
+          "pairing_req",
+          "version_req"
+        ]
+      },
+      "loading_seconds": 0.10392399999545887,
+      "compile_seconds": 0.0023645000183023512,
+      "probe_seconds": 0.00012060004519298673,
+      "learning_seconds": 0.7553880000195932,
+      "audit_seconds": 0.00026339999749325216,
+      "worker_seconds": 0.862022799992701,
+      "cpu_seconds": 0.875,
+      "learning_info": {
+        "learning_rounds": 4,
+        "automaton_size": 11,
+        "queries_learning": 202,
+        "steps_learning": 938,
+        "queries_eq_oracle": 324,
+        "steps_eq_oracle": 2993,
+        "learning_time": 0.73,
+        "eq_oracle_time": 0.01,
+        "total_time": 0.74,
+        "cache_saved": 36,
+        "rebuild_states": 2,
+        "matching_type": "Approximate",
+        "matching_states": 1
+      },
+      "revision": "bba19eb5f5b0b2bd918e77bb64661a2005aee9a1",
+      "aalpy": "2.0.0",
+      "python": "3.10.0"
+    },
+    {
+      "target": "CYW43455",
+      "seed": 902,
+      "arm": "characterization",
+      "status": "complete",
+      "exact": true,
+      "target_states": 16,
+      "learned_states": 16,
+      "physical_steps": 4840,
+      "physical_resets": 672,
+      "cost": 5512,
+      "probe_steps": 4,
+      "probe_resets": 4,
+      "probe_counterexamples": 0,
+      "probes": [
+        [
+          "version_req"
+        ],
+        [
+          "pairing_req"
+        ],
+        [
+          "length_rsp"
+        ],
+        [
+          "mtu_req"
+        ]
+      ],
+      "probe_metadata": {
+        "pool": 6,
+        "feature_count": 75,
+        "source_start_states": 21,
+        "shared_alphabet": [
+          "feature_rsp",
+          "length_req",
+          "length_rsp",
+          "mtu_req",
+          "pairing_req",
+          "version_req"
+        ]
+      },
+      "loading_seconds": 0.0971821999992244,
+      "compile_seconds": 0.0005320999771356583,
+      "probe_seconds": 2.290002885274589e-05,
+      "learning_seconds": 2.580383199994685,
+      "audit_seconds": 0.00018210001871921122,
+      "worker_seconds": 2.678346100001363,
+      "cpu_seconds": 2.671875,
+      "learning_info": {
+        "learning_rounds": 8,
+        "automaton_size": 16,
+        "queries_learning": 304,
+        "steps_learning": 1382,
+        "queries_eq_oracle": 368,
+        "steps_eq_oracle": 3458,
+        "learning_time": 2.56,
+        "eq_oracle_time": 0.02,
+        "total_time": 2.58,
+        "cache_saved": 379,
+        "rebuild_states": 0,
+        "matching_type": "Approximate",
+        "matching_states": 5
+      },
+      "revision": "bba19eb5f5b0b2bd918e77bb64661a2005aee9a1",
+      "aalpy": "2.0.0",
+      "python": "3.10.0"
+    },
+    {
+      "target": "nRF52832",
+      "seed": 903,
+      "arm": "culture",
+      "status": "complete",
+      "exact": true,
+      "target_states": 5,
+      "learned_states": 5,
+      "physical_steps": 3214,
+      "physical_resets": 394,
+      "cost": 3608,
+      "probe_steps": 5,
+      "probe_resets": 4,
+      "probe_counterexamples": 0,
+      "probes": [
+        [
+          "length_rsp"
+        ],
+        [
+          "pairing_req"
+        ],
+        [
+          "version_req"
+        ],
+        [
+          "length_rsp",
+          "length_rsp"
+        ]
+      ],
+      "probe_metadata": {
+        "pool": 97,
+        "feature_count": 310,
+        "source_start_states": 32,
+        "shared_alphabet": [
+          "feature_rsp",
+          "length_req",
+          "length_rsp",
+          "mtu_req",
+          "pairing_req",
+          "version_req"
+        ]
+      },
+      "loading_seconds": 0.09719129998120479,
+      "compile_seconds": 0.01649780001025647,
+      "probe_seconds": 2.5799963623285294e-05,
+      "learning_seconds": 0.17591879999963567,
+      "audit_seconds": 0.0001060000213328749,
+      "worker_seconds": 0.2897989999910351,
+      "cpu_seconds": 0.28125,
+      "learning_info": {
+        "learning_rounds": 3,
+        "automaton_size": 5,
+        "queries_learning": 102,
+        "steps_learning": 404,
+        "queries_eq_oracle": 292,
+        "steps_eq_oracle": 2810,
+        "learning_time": 0.15,
+        "eq_oracle_time": 0.01,
+        "total_time": 0.16,
+        "cache_saved": 14,
+        "rebuild_states": 2,
+        "matching_type": "Approximate",
+        "matching_states": 0
+      },
+      "revision": "bba19eb5f5b0b2bd918e77bb64661a2005aee9a1",
+      "aalpy": "2.0.0",
+      "python": "3.10.0"
+    },
+    {
+      "target": "CC2640R2-no-feature-req",
+      "seed": 903,
+      "arm": "scratch",
+      "status": "complete",
+      "exact": true,
+      "target_states": 11,
+      "learned_states": 11,
+      "physical_steps": 3876,
+      "physical_resets": 485,
+      "cost": 4361,
+      "probe_steps": 0,
+      "probe_resets": 0,
+      "probe_counterexamples": 0,
+      "probes": [],
+      "probe_metadata": {},
+      "loading_seconds": 0.10185899998759851,
+      "compile_seconds": 6.999762263149023e-07,
+      "probe_seconds": 0.0,
+      "learning_seconds": 0.08291679999092594,
+      "audit_seconds": 0.00015550001990050077,
+      "worker_seconds": 0.1849938000086695,
+      "cpu_seconds": 0.171875,
+      "learning_info": {
+        "learning_rounds": 7,
+        "automaton_size": 11,
+        "queries_learning": 193,
+        "steps_learning": 888,
+        "queries_eq_oracle": 292,
+        "steps_eq_oracle": 2988,
+        "learning_time": 0.07,
+        "eq_oracle_time": 0.01,
+        "total_time": 0.08,
+        "cache_saved": 11
+      },
+      "revision": "bba19eb5f5b0b2bd918e77bb64661a2005aee9a1",
+      "aalpy": "2.0.0",
+      "python": "3.10.0"
+    },
+    {
+      "target": "CYW43455",
+      "seed": 903,
+      "arm": "coverage",
+      "status": "complete",
+      "exact": true,
+      "target_states": 16,
+      "learned_states": 16,
+      "physical_steps": 5592,
+      "physical_resets": 751,
+      "cost": 6343,
+      "probe_steps": 6,
+      "probe_resets": 6,
+      "probe_counterexamples": 0,
+      "probes": [
+        [
+          "feature_rsp"
+        ],
+        [
+          "length_req"
+        ],
+        [
+          "length_rsp"
+        ],
+        [
+          "mtu_req"
+        ],
+        [
+          "pairing_req"
+        ],
+        [
+          "version_req"
+        ]
+      ],
+      "probe_metadata": {
+        "pool": 6,
+        "feature_count": 18,
+        "source_start_states": 21,
+        "shared_alphabet": [
+          "feature_rsp",
+          "length_req",
+          "length_rsp",
+          "mtu_req",
+          "pairing_req",
+          "version_req"
+        ]
+      },
+      "loading_seconds": 0.09752540002227761,
+      "compile_seconds": 0.0003100000030826777,
+      "probe_seconds": 2.8400012524798512e-05,
+      "learning_seconds": 2.733281299995724,
+      "audit_seconds": 0.00046790001215413213,
+      "worker_seconds": 2.831653400004143,
+      "cpu_seconds": 2.84375,
+      "learning_info": {
+        "learning_rounds": 8,
+        "automaton_size": 16,
+        "queries_learning": 323,
+        "steps_learning": 1458,
+        "queries_eq_oracle": 428,
+        "steps_eq_oracle": 4134,
+        "learning_time": 2.72,
+        "eq_oracle_time": 0.01,
+        "total_time": 2.73,
+        "cache_saved": 231,
+        "rebuild_states": 0,
+        "matching_type": "Approximate",
+        "matching_states": 5
+      },
+      "revision": "bba19eb5f5b0b2bd918e77bb64661a2005aee9a1",
+      "aalpy": "2.0.0",
+      "python": "3.10.0"
+    },
+    {
+      "target": "CC2640R2-no-feature-req",
+      "seed": 903,
+      "arm": "characterization",
+      "status": "complete",
+      "exact": true,
+      "target_states": 11,
+      "learned_states": 11,
+      "physical_steps": 3922,
+      "physical_resets": 493,
+      "cost": 4415,
+      "probe_steps": 5,
+      "probe_resets": 5,
+      "probe_counterexamples": 0,
+      "probes": [
+        [
+          "feature_rsp"
+        ],
+        [
+          "version_req"
+        ],
+        [
+          "pairing_req"
+        ],
+        [
+          "length_rsp"
+        ],
+        [
+          "mtu_req"
+        ]
+      ],
+      "probe_metadata": {
+        "pool": 96,
+        "feature_count": 140,
+        "source_start_states": 26,
+        "shared_alphabet": [
+          "feature_rsp",
+          "length_req",
+          "length_rsp",
+          "mtu_req",
+          "pairing_req",
+          "version_req"
+        ]
+      },
+      "loading_seconds": 0.10365259999525733,
+      "compile_seconds": 0.011122700001578778,
+      "probe_seconds": 2.5900022592395544e-05,
+      "learning_seconds": 0.785273400018923,
+      "audit_seconds": 0.00015189999248832464,
+      "worker_seconds": 0.9002928999834694,
+      "cpu_seconds": 0.890625,
+      "learning_info": {
+        "learning_rounds": 5,
+        "automaton_size": 11,
+        "queries_learning": 194,
+        "steps_learning": 911,
+        "queries_eq_oracle": 299,
+        "steps_eq_oracle": 3011,
+        "learning_time": 0.77,
+        "eq_oracle_time": 0.01,
+        "total_time": 0.78,
+        "cache_saved": 68,
+        "rebuild_states": 2,
+        "matching_type": "Approximate",
+        "matching_states": 0
+      },
+      "revision": "bba19eb5f5b0b2bd918e77bb64661a2005aee9a1",
+      "aalpy": "2.0.0",
+      "python": "3.10.0"
+    },
+    {
+      "target": "CC2640R2-no-feature-req",
+      "seed": 903,
+      "arm": "coverage",
+      "status": "complete",
+      "exact": true,
+      "target_states": 11,
+      "learned_states": 11,
+      "physical_steps": 3965,
+      "physical_resets": 515,
+      "cost": 4480,
+      "probe_steps": 48,
+      "probe_resets": 27,
+      "probe_counterexamples": 0,
+      "probes": [
+        [
+          "feature_rsp"
+        ],
+        [
+          "length_req"
+        ],
+        [
+          "length_rsp"
+        ],
+        [
+          "mtu_req"
+        ],
+        [
+          "pairing_req"
+        ],
+        [
+          "version_req"
+        ],
+        [
+          "feature_rsp",
+          "feature_rsp"
+        ],
+        [
+          "feature_rsp",
+          "length_req"
+        ],
+        [
+          "feature_rsp",
+          "length_rsp"
+        ],
+        [
+          "feature_rsp",
+          "mtu_req"
+        ],
+        [
+          "feature_rsp",
+          "pairing_req"
+        ],
+        [
+          "feature_rsp",
+          "version_req"
+        ],
+        [
+          "mtu_req",
+          "feature_rsp"
+        ],
+        [
+          "mtu_req",
+          "length_req"
+        ],
+        [
+          "mtu_req",
+          "length_rsp"
+        ],
+        [
+          "mtu_req",
+          "mtu_req"
+        ],
+        [
+          "mtu_req",
+          "pairing_req"
+        ],
+        [
+          "mtu_req",
+          "version_req"
+        ],
+        [
+          "pairing_req",
+          "feature_rsp"
+        ],
+        [
+          "pairing_req",
+          "length_req"
+        ],
+        [
+          "pairing_req",
+          "length_rsp"
+        ],
+        [
+          "pairing_req",
+          "mtu_req"
+        ],
+        [
+          "pairing_req",
+          "pairing_req"
+        ],
+        [
+          "pairing_req",
+          "version_req"
+        ],
+        [
+          "version_req",
+          "feature_rsp"
+        ],
+        [
+          "version_req",
+          "length_req"
+        ],
+        [
+          "version_req",
+          "length_rsp"
+        ]
+      ],
+      "probe_metadata": {
+        "pool": 96,
+        "feature_count": 39,
+        "source_start_states": 26,
+        "shared_alphabet": [
+          "feature_rsp",
+          "length_req",
+          "length_rsp",
+          "mtu_req",
+          "pairing_req",
+          "version_req"
+        ]
+      },
+      "loading_seconds": 0.10275199997704476,
+      "compile_seconds": 0.002465099998516962,
+      "probe_seconds": 0.00011969998013228178,
+      "learning_seconds": 0.7961052000173368,
+      "audit_seconds": 0.00016269998741336167,
+      "worker_seconds": 0.9015589999908116,
+      "cpu_seconds": 0.890625,
+      "learning_info": {
+        "learning_rounds": 5,
+        "automaton_size": 11,
+        "queries_learning": 194,
+        "steps_learning": 911,
+        "queries_eq_oracle": 321,
+        "steps_eq_oracle": 3054,
+        "learning_time": 0.77,
+        "eq_oracle_time": 0.01,
+        "total_time": 0.78,
+        "cache_saved": 68,
+        "rebuild_states": 2,
+        "matching_type": "Approximate",
+        "matching_states": 0
+      },
+      "revision": "bba19eb5f5b0b2bd918e77bb64661a2005aee9a1",
+      "aalpy": "2.0.0",
+      "python": "3.10.0"
+    },
+    {
+      "target": "CYW43455",
+      "seed": 902,
+      "arm": "culture",
+      "status": "complete",
+      "exact": true,
+      "target_states": 16,
+      "learned_states": 16,
+      "physical_steps": 4838,
+      "physical_resets": 670,
+      "cost": 5508,
+      "probe_steps": 2,
+      "probe_resets": 2,
+      "probe_counterexamples": 0,
+      "probes": [
+        [
+          "length_rsp"
+        ],
+        [
+          "feature_rsp"
+        ]
+      ],
+      "probe_metadata": {
+        "pool": 6,
+        "feature_count": 132,
+        "source_start_states": 21,
+        "shared_alphabet": [
+          "feature_rsp",
+          "length_req",
+          "length_rsp",
+          "mtu_req",
+          "pairing_req",
+          "version_req"
+        ]
+      },
+      "loading_seconds": 0.10103580000577495,
+      "compile_seconds": 0.0005830000154674053,
+      "probe_seconds": 1.759998849593103e-05,
+      "learning_seconds": 2.693419699993683,
+      "audit_seconds": 0.00018780000391416252,
+      "worker_seconds": 2.795295799995074,
+      "cpu_seconds": 2.765625,
+      "learning_info": {
+        "learning_rounds": 8,
+        "automaton_size": 16,
+        "queries_learning": 304,
+        "steps_learning": 1382,
+        "queries_eq_oracle": 366,
+        "steps_eq_oracle": 3456,
+        "learning_time": 2.68,
+        "eq_oracle_time": 0.01,
+        "total_time": 2.69,
+        "cache_saved": 379,
+        "rebuild_states": 0,
+        "matching_type": "Approximate",
+        "matching_states": 5
+      },
+      "revision": "bba19eb5f5b0b2bd918e77bb64661a2005aee9a1",
+      "aalpy": "2.0.0",
+      "python": "3.10.0"
+    },
+    {
+      "target": "nRF52832",
+      "seed": 902,
+      "arm": "scratch",
+      "status": "complete",
+      "exact": true,
+      "target_states": 5,
+      "learned_states": 5,
+      "physical_steps": 2809,
+      "physical_resets": 371,
+      "cost": 3180,
+      "probe_steps": 0,
+      "probe_resets": 0,
+      "probe_counterexamples": 0,
+      "probes": [],
+      "probe_metadata": {},
+      "loading_seconds": 0.09509410001919605,
+      "compile_seconds": 9.999785106629133e-07,
+      "probe_seconds": 0.0,
+      "learning_seconds": 0.024713799997698516,
+      "audit_seconds": 0.00010610002209432423,
+      "worker_seconds": 0.11997620001784526,
+      "cpu_seconds": 0.125,
+      "learning_info": {
+        "learning_rounds": 5,
+        "automaton_size": 5,
+        "queries_learning": 97,
+        "steps_learning": 364,
+        "queries_eq_oracle": 274,
+        "steps_eq_oracle": 2445,
+        "learning_time": 0.02,
+        "eq_oracle_time": 0.01,
+        "total_time": 0.03,
+        "cache_saved": 5
+      },
+      "revision": "bba19eb5f5b0b2bd918e77bb64661a2005aee9a1",
+      "aalpy": "2.0.0",
+      "python": "3.10.0"
+    },
+    {
+      "target": "CYW43455",
+      "seed": 901,
+      "arm": "scratch",
+      "status": "complete",
+      "exact": true,
+      "target_states": 16,
+      "learned_states": 16,
+      "physical_steps": 5286,
+      "physical_resets": 691,
+      "cost": 5977,
+      "probe_steps": 0,
+      "probe_resets": 0,
+      "probe_counterexamples": 0,
+      "probes": [],
+      "probe_metadata": {},
+      "loading_seconds": 0.09705700000631623,
+      "compile_seconds": 6.00004568696022e-07,
+      "probe_seconds": 0.0,
+      "learning_seconds": 0.14545280000311323,
+      "audit_seconds": 0.00018920001457445323,
+      "worker_seconds": 0.24276819999795407,
+      "cpu_seconds": 0.25,
+      "learning_info": {
+        "learning_rounds": 6,
+        "automaton_size": 16,
+        "queries_learning": 289,
+        "steps_learning": 1349,
+        "queries_eq_oracle": 402,
+        "steps_eq_oracle": 3937,
+        "learning_time": 0.12,
+        "eq_oracle_time": 0.02,
+        "total_time": 0.14,
+        "cache_saved": 6
+      },
+      "revision": "bba19eb5f5b0b2bd918e77bb64661a2005aee9a1",
+      "aalpy": "2.0.0",
+      "python": "3.10.0"
+    },
+    {
+      "target": "CC2650",
+      "seed": 902,
+      "arm": "adaptive",
+      "status": "complete",
+      "exact": true,
+      "target_states": 5,
+      "learned_states": 5,
+      "physical_steps": 2732,
+      "physical_resets": 362,
+      "cost": 3094,
+      "probe_steps": 0,
+      "probe_resets": 0,
+      "probe_counterexamples": 0,
+      "probes": [],
+      "probe_metadata": {},
+      "loading_seconds": 0.09719820000464097,
+      "compile_seconds": 7.00005330145359e-07,
+      "probe_seconds": 0.0,
+      "learning_seconds": 0.1930432999797631,
+      "audit_seconds": 0.00010250002378597856,
+      "worker_seconds": 0.29040379999787547,
+      "cpu_seconds": 0.28125,
+      "learning_info": {
+        "learning_rounds": 2,
+        "automaton_size": 5,
+        "queries_learning": 101,
+        "steps_learning": 394,
+        "queries_eq_oracle": 261,
+        "steps_eq_oracle": 2338,
+        "learning_time": 0.17,
+        "eq_oracle_time": 0.01,
+        "total_time": 0.18,
+        "cache_saved": 32,
+        "rebuild_states": 3,
+        "matching_type": "Approximate",
+        "matching_states": 0
+      },
+      "revision": "bba19eb5f5b0b2bd918e77bb64661a2005aee9a1",
+      "aalpy": "2.0.0",
+      "python": "3.10.0"
+    },
+    {
+      "target": "CYW43455",
+      "seed": 903,
+      "arm": "characterization",
+      "status": "complete",
+      "exact": true,
+      "target_states": 16,
+      "learned_states": 16,
+      "physical_steps": 5590,
+      "physical_resets": 749,
+      "cost": 6339,
+      "probe_steps": 4,
+      "probe_resets": 4,
+      "probe_counterexamples": 0,
+      "probes": [
+        [
+          "version_req"
+        ],
+        [
+          "pairing_req"
+        ],
+        [
+          "length_rsp"
+        ],
+        [
+          "mtu_req"
+        ]
+      ],
+      "probe_metadata": {
+        "pool": 6,
+        "feature_count": 75,
+        "source_start_states": 21,
+        "shared_alphabet": [
+          "feature_rsp",
+          "length_req",
+          "length_rsp",
+          "mtu_req",
+          "pairing_req",
+          "version_req"
+        ]
+      },
+      "loading_seconds": 0.09943869998096488,
+      "compile_seconds": 0.0009645000100135803,
+      "probe_seconds": 2.3199972929432988e-05,
+      "learning_seconds": 2.862980800011428,
+      "audit_seconds": 0.00018060000729747117,
+      "worker_seconds": 2.963649899989832,
+      "cpu_seconds": 2.9375,
+      "learning_info": {
+        "learning_rounds": 8,
+        "automaton_size": 16,
+        "queries_learning": 323,
+        "steps_learning": 1458,
+        "queries_eq_oracle": 426,
+        "steps_eq_oracle": 4132,
+        "learning_time": 2.85,
+        "eq_oracle_time": 0.01,
+        "total_time": 2.86,
+        "cache_saved": 231,
+        "rebuild_states": 0,
+        "matching_type": "Approximate",
+        "matching_states": 5
+      },
+      "revision": "bba19eb5f5b0b2bd918e77bb64661a2005aee9a1",
+      "aalpy": "2.0.0",
+      "python": "3.10.0"
+    },
+    {
+      "target": "CC2640R2-no-feature-req",
+      "seed": 901,
+      "arm": "characterization",
+      "status": "complete",
+      "exact": true,
+      "target_states": 11,
+      "learned_states": 11,
+      "physical_steps": 3888,
+      "physical_resets": 504,
+      "cost": 4392,
+      "probe_steps": 5,
+      "probe_resets": 5,
+      "probe_counterexamples": 0,
+      "probes": [
+        [
+          "feature_rsp"
+        ],
+        [
+          "version_req"
+        ],
+        [
+          "pairing_req"
+        ],
+        [
+          "length_rsp"
+        ],
+        [
+          "mtu_req"
+        ]
+      ],
+      "probe_metadata": {
+        "pool": 96,
+        "feature_count": 140,
+        "source_start_states": 26,
+        "shared_alphabet": [
+          "feature_rsp",
+          "length_req",
+          "length_rsp",
+          "mtu_req",
+          "pairing_req",
+          "version_req"
+        ]
+      },
+      "loading_seconds": 0.09715010001673363,
+      "compile_seconds": 0.009019500022986904,
+      "probe_seconds": 2.1599989850074053e-05,
+      "learning_seconds": 0.637258800008567,
+      "audit_seconds": 0.00016560000949539244,
+      "worker_seconds": 0.7436765000165906,
+      "cpu_seconds": 0.75,
+      "learning_info": {
+        "learning_rounds": 4,
+        "automaton_size": 11,
+        "queries_learning": 202,
+        "steps_learning": 938,
+        "queries_eq_oracle": 302,
+        "steps_eq_oracle": 2950,
+        "learning_time": 0.62,
+        "eq_oracle_time": 0.01,
+        "total_time": 0.63,
+        "cache_saved": 36,
+        "rebuild_states": 2,
+        "matching_type": "Approximate",
+        "matching_states": 1
+      },
+      "revision": "bba19eb5f5b0b2bd918e77bb64661a2005aee9a1",
+      "aalpy": "2.0.0",
+      "python": "3.10.0"
+    },
+    {
+      "target": "CYW43455",
+      "seed": 901,
+      "arm": "culture",
+      "status": "complete",
+      "exact": true,
+      "target_states": 16,
+      "learned_states": 16,
+      "physical_steps": 4371,
+      "physical_resets": 617,
+      "cost": 4988,
+      "probe_steps": 2,
+      "probe_resets": 2,
+      "probe_counterexamples": 0,
+      "probes": [
+        [
+          "length_rsp"
+        ],
+        [
+          "feature_rsp"
+        ]
+      ],
+      "probe_metadata": {
+        "pool": 6,
+        "feature_count": 132,
+        "source_start_states": 21,
+        "shared_alphabet": [
+          "feature_rsp",
+          "length_req",
+          "length_rsp",
+          "mtu_req",
+          "pairing_req",
+          "version_req"
+        ]
+      },
+      "loading_seconds": 0.1083294999843929,
+      "compile_seconds": 0.0010823000047821552,
+      "probe_seconds": 2.1899992134422064e-05,
+      "learning_seconds": 2.0829547999892384,
+      "audit_seconds": 0.00018810000619851053,
+      "worker_seconds": 2.1926475999935064,
+      "cpu_seconds": 2.1875,
+      "learning_info": {
+        "learning_rounds": 8,
+        "automaton_size": 16,
+        "queries_learning": 314,
+        "steps_learning": 1354,
+        "queries_eq_oracle": 303,
+        "steps_eq_oracle": 3017,
+        "learning_time": 2.07,
+        "eq_oracle_time": 0.01,
+        "total_time": 2.08,
+        "cache_saved": 232,
+        "rebuild_states": 0,
+        "matching_type": "Approximate",
+        "matching_states": 5
+      },
+      "revision": "bba19eb5f5b0b2bd918e77bb64661a2005aee9a1",
+      "aalpy": "2.0.0",
+      "python": "3.10.0"
+    }
+  ],
+  "status": "NO_GO_SCALE",
+  "folds": {
+    "CC2650": {
+      "median_interaction_cost": {
+        "adaptive": 3176,
+        "coverage": 3251,
+        "characterization": 3186,
+        "culture": 3181
+      },
+      "gain_vs_adaptive": 0.9984281672430053,
+      "gain_vs_coverage": 1.0220056585979251,
+      "gain_vs_characterization": 1.0015718327569947
+    },
+    "nRF52832": {
+      "median_interaction_cost": {
+        "adaptive": 3599,
+        "coverage": 3674,
+        "characterization": 3607,
+        "culture": 3608
+      },
+      "gain_vs_adaptive": 0.9975055432372506,
+      "gain_vs_coverage": 1.0182926829268293,
+      "gain_vs_characterization": 0.9997228381374723
+    },
+    "CC2640R2-no-feature-req": {
+      "median_interaction_cost": {
+        "adaptive": 4382,
+        "coverage": 4457,
+        "characterization": 4392,
+        "culture": 4386
+      },
+      "gain_vs_adaptive": 0.9990880072959416,
+      "gain_vs_coverage": 1.016187870497036,
+      "gain_vs_characterization": 1.0013679890560876
+    },
+    "CYW43455": {
+      "median_interaction_cost": {
+        "adaptive": 5504,
+        "coverage": 5516,
+        "characterization": 5512,
+        "culture": 5508
+      },
+      "gain_vs_adaptive": 0.9992737835875091,
+      "gain_vs_coverage": 1.0014524328249819,
+      "gain_vs_characterization": 1.0007262164124908
+    }
+  },
+  "median_worker_seconds": {
+    "adaptive": 0.4971870499866782,
+    "coverage": 0.536154199988232,
+    "characterization": 0.5585026500048116,
+    "culture": 0.5355865500023356
+  }
+}
