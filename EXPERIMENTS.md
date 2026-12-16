@@ -71,3 +71,6 @@ python fuckit_v05_parallel_train.py; 12 persistent workers, 32 envs, seeds 4,5,6
 |5|1.4022|1.4966|1.8606|1.6390|
 |6|1.1790|1.6844|1.4904|1.6639|
 Plastic paired differences vs random [.23718,.45841,.31131], mean .33563, 3/3; vs recurrent [.11022,.36402,-.19402], mean .09340, 2/3; vs disabled [.50278,.22161,-.17359], mean .18360, 2/3. No decisive plasticity evidence. Changed batch and environment ordering vs previous experiment. Report folder 20261216_082741_parallel_train. Latest bottleneck env+IPC+transfer; often ~0.6-1.2 s/round, hardware underutilized. No larger run until next informative test and optimization are planned.
+
+## v0.6 adaptation diagnostic (prepared only)
+See `experiments/FUCKIT_V06_SPEC.md` for preregistered design, controls, exact script hash, gate and CPU qualification. CPU syntax/smoke PASS; strongest classical validation for three independent RNG seeds 0.6531/0.6533/0.6538. No neural training run, no CUDA measurement. Script delivered in chat, not yet committed. Next run: `python fuckit_v06_adapt.py` (native Windows CUDA, soft 900s budget).
