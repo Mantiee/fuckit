@@ -22,3 +22,6 @@ Self-invented sensing overlaps Metasensor and learned measurement operators. Res
 
 ## v0.9 iteration 4
 Self-modifying learning algorithms overlap AutoML-Zero, AutoRobotics-Zero, OOPS and Goedel Machines; no standalone novelty. Shift to problem-first research of a defensible tractability gap and total-cost bound, rather than inventing names for known mechanisms. See `research/V09_LEARNING_COMPLEXITY_SCREEN.md`.
+
+## v0.9 iteration 5
+Focus on a measured problem rather than architecture names: continually discover composable world mechanisms as observation and action dynamics change, retaining prior competence. Headroom audit against strongest baselines with equal observations and all-in cost before designing an algorithm. See `research/V09_PROBLEM_FIRST_SCREEN.md`. Not a novelty or efficiency claim.
