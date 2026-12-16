@@ -34,21 +34,19 @@ def get(path,root,expected=None,optional=False):
 def rank(s):return hashlib.sha256(("v020:"+s).encode()).hexdigest()
 def canonical(x):return json.dumps(x,sort_keys=True,separators=(",",":"))
 def select(root):
-    # ARGA lists are not split-labelled. Try each independently; deterministic order
-    # per category, first four available in each split, no score or shape filtering.
+    # All 160 ARGA subset tasks are in upstream training (confirmed by both
+    # directory trees). Hold out whole task IDs, stratified by category.
+    # This is NOT official ARC evaluation accuracy.
     out={"training":[],"evaluation":[]}; seen=set()
     for cat,h in SUBSETS.items():
         ids=sorted(set(get("dataset/subset/"+cat+".txt",root,h).decode().split()),key=rank)
-        for split in out:
-            picked=0
-            for name in ids:
-                if (split,name) in seen:continue
-                b=get("dataset/"+split+"/"+name,root,optional=True)
-                if b is None:continue
+        ids=[name for name in ids if name not in seen]
+        if len(ids)<2*LIMIT:raise ValueError("insufficient category "+cat)
+        for split,names in [("training",ids[:LIMIT]),("evaluation",ids[LIMIT:2*LIMIT])]:
+            for name in names:
+                b=get("dataset/training/"+name,root)
                 out[split].append(dict(id=name,category=cat,sha=blob(b),task=json.loads(b)))
-                seen.add((split,name));picked+=1
-                if picked==LIMIT:break
-            if picked!=LIMIT:raise ValueError(f"{split} {cat} only {picked}")
+                seen.add(name)
     return out
 def safe_task(d):return {"train":d["train"],"test":[{"input":p["input"],"output":p["input"]} for p in d["test"]]}
 def grid(image):
