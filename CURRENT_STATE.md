@@ -71,3 +71,6 @@ Both raw JSON artifacts archived and read-back verified: `experiments/results/v0
 
 ## Latest: v0.9 iteration 3 (research only)
 `research/V09_SELF_INVENTED_SENSES_SCREEN.md` rejects ordinary self-invented sensors as standalone novelty; Metasensor is a direct precedent. Specialized optical hardware can reduce classification energy by ~123x in reported comparison, not a result on user's GPU. No defensible 100x digital mechanism, code, or run. Next concrete research action: assess autonomous changes in asymptotic learning-algorithm complexity against algorithm synthesis, learned optimizers, meta-learning and adaptive algorithm selection. No user hardware action needed.
+
+## Latest: v0.9 iteration 4 (research only)
+`research/V09_LEARNING_COMPLEXITY_SCREEN.md` records learning algorithm discovery and recursive self-improvement prior art, concrete resource costs, and amortization/complexity counterexamples. No candidate ready for implementation, no run. Stop serial broad novelty screens. Next concrete research action: problem-first search for a real task distribution with a documented dominant computational cost and exploitable tractability gap, then qualify a mechanism against strong adaptive/incremental baselines and an all-in 100x bound. No user hardware action.
