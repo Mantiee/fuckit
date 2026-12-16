@@ -39,3 +39,6 @@ Gate NO_GO_SCALE. GPU smoke passed, 51 fits, all seeds. Detailed prior failure o
 
 ## v0.7 full report archived
 `experiments/results/v07_20261216_085842_report.json` (uploaded SHA256 0878798207c2567f36c66fa7c0f095049ba6bbf9b0008dab24fc75240da5e7da), full run 6.2538348 s. Across 96 paired families, mixed beats censored 60/96 ID and 60/96 OOD, success 58/96 and 53/96, scratch 59/96 and 55/96, best tested KRR mixed RBF1 54/96 and 53/96. Exact mixed fit+eval 0.6790564 s total, KRR 0.0199218 s (~34.1x), shared source/own generation and selection 0.0240 s not allocated; no equal-quality cost result. Gate NO_GO_SCALE unchanged. Next: matched classical censored-vs-full outcomes audit using fresh preregistered seeds, before any new architecture. All required v0.7 evidence archived.
+
+## v0.7b prepared, CUDA pending
+New classical matched partial-label ablation: `experiments/FUCKIT_V07B_SPEC.md` and `experiments/fuckit_v07b_classical.py`. Five fresh seeds, 160 worlds, 30 fits, same generator as v0.7. Kernel logistic with observed-event marginal likelihood is primary; ridge with uniform imputation secondary. CPU smoke and Cholesky parity passed; GPU untested. Next action: run `python fuckit_v07b_classical.py` beside v0.7 and supply full JSON. Do not treat this as new intelligence architecture.
