@@ -60,3 +60,6 @@ See `research/V09_BREAKTHROUGH_SCREEN.md` for verified literature links, overlap
 
 ## v0.9 iteration 2: active information acquisition
 See `research/V09_ACTIVE_INFORMATION_SCREEN.md`: automatic reformulation, hidden tractable backdoors, learned constraints, active causal design, adaptive automata learning, compositional contracts, group testing, active synthesis queries and robot scientist prior art. Analytical example exposes query-count vs actual work confound; no breakthrough candidate or experiment.
+
+## v0.9 iteration 3: self-invented senses
+See `research/V09_SELF_INVENTED_SENSES_SCREEN.md`. Metasensor (2025), earlier sensor evolution, learned measurement matrices, morphology/control co-design and adaptive materialized views overlap with our question. Optical encoder demonstrates task-specific ~123x reported per-image energy reduction in one system comparison, not digital general intelligence or all-in learning savings. Data-processing and Amdahl-style filters expose hidden measurement costs. No accepted mechanism.
