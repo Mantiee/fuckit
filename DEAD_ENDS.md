@@ -18,3 +18,4 @@ Do not repeat these unchanged. A rejected experiment is not necessarily a reject
 | Parallelization without trace parity | Failed v05 speed probe; runtime stable creature ordering patch passed tested parity. Preserve patch and retest for new configurations. |
 | Maximizing utilization or simulated metabolism alone | Invalid efficiency goal. Useful end-to-end throughput and equal-quality total cost, not synthetic GPU usage or instruction counts. |
 | Coding before searching strong baselines | Repeated failure mode: benchmark solved by exact classical method. Research, adversarial audit, and baseline qualification first. |
+| v0.6 single-vector plastic memory on switching linear classification | NO_GO_SCALE: consistent benefit over chance-level GRU and disabled plastic state, but classical switch-aware logistic mixture wins every seed, ID and OOD. Keep as diagnostic; do not scale unchanged. Short training budget and classical timing prior limit interpretation. |
