@@ -13,3 +13,6 @@ Ideas, not proven results. Before coding, apply AGENTS.md.
 
 ## v0.9 hypothesis status
 Self-revising units of reasoning with cost-aware verification and revision across structural shifts are a research question, not an accepted novel architecture. See `research/V09_BREAKTHROUGH_SCREEN.md`. Incremental computation, abstraction learning and modular causal transfer overlap substantially. Do not implement until a distinct algorithm and a defensible equal-quality cost bound against strong reuse baselines exist.
+
+## v0.9 iteration 2
+Research question only: self-invented measurement/intervention interfaces that create new observables, rather than selecting existing features or experiments. Prior art and all-in cost bound unresolved; do not implement before adversarial screen. See `research/V09_ACTIVE_INFORMATION_SCREEN.md`.
