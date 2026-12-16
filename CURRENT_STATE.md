@@ -107,3 +107,6 @@ Decision: close technical smoke, no more repeats/tuning on known sinh fixture. P
 
 ## Latest: v0.9 iteration 8 (research only)
 `research/V09_HYPOTHESIS_FAMILIES.md`: direct precedents for symbolic hypothesis-family compression and stopping once decisions are robust. Analytical positive example and changing-goal counterexample; no accepted 100x candidate or run. Next concrete action: derive a specific algorithmic difference for jointly discovering unknown dependencies and reusable revocable decision certificates across structural shifts, against active DRD, factored model learning and incremental compilation. Specify workload and complexity/failure cases before code; known ingredients alone do not disqualify a genuinely new useful combination. No hardware action needed.
+
+## Latest: v0.9 evidence-driven architecture design
+`research/V09_EVIDENCE_ARCHITECTURE.md` specifies a concrete evidence-driven architecture and a strong matched baseline qualification plan. No implementation authorized by the research gate: no measured 100x residual gap and hidden change detection can eliminate savings. Next action: inspect ABCI official code/benchmark, assess residual active acquisition/inference costs and suitability for an unknown-structure lifelong shift test. No hardware run.
