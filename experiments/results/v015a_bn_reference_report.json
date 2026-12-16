@@ -1,0 +1,3949 @@
+{
+  "runtime": "JS tool Date.now shim",
+  "provenance": {
+    "asia": "15436257307e3fdfa495c6a4cf786ff0e3d29a43",
+    "child": "1ed4e0ef902de99dcf71ba6b228e17ab714d8469",
+    "alarm": "78f3c9b805249aa8018edec97ed920d8ef1dedaf",
+    "insurance": "040f4753a807fe150b14023afdb8c21da6eedda0"
+  },
+  "validation": [
+    {
+      "name": "asia",
+      "n": 8,
+      "maxCptDeviation": 0
+    },
+    {
+      "name": "child",
+      "n": 20,
+      "maxCptDeviation": 2.220446049250313e-16
+    },
+    {
+      "name": "alarm",
+      "n": 37,
+      "maxCptDeviation": 1.0000000005838672e-7
+    },
+    {
+      "name": "insurance",
+      "n": 27,
+      "maxCptDeviation": 7.499999510329758e-10
+    }
+  ],
+  "rows": [
+    {
+      "net": "asia",
+      "id": 0,
+      "target": {
+        "xray": 0
+      },
+      "evidence": {
+        "lung": 0
+      },
+      "reference": 0.9800000000000001,
+      "independent": true,
+      "error": 0,
+      "results": {
+        "ve": {
+          "value": 0.9800000000000001,
+          "mul": 32,
+          "add": 14,
+          "peak": 8,
+          "steps": 6,
+          "ms": 16
+        },
+        "pruned": {
+          "value": 0.9800000000000001,
+          "mul": 16,
+          "add": 7,
+          "peak": 4,
+          "steps": 4,
+          "ms": 1
+        },
+        "pair": {
+          "value": 0.9800000000000001,
+          "mul": 16,
+          "add": 7,
+          "peak": 4,
+          "steps": 5,
+          "ms": 1
+        }
+      }
+    },
+    {
+      "net": "asia",
+      "id": 1,
+      "target": {
+        "either": 1,
+        "smoke": 1
+      },
+      "evidence": {
+        "asia": 1
+      },
+      "reference": 0.49004999999999993,
+      "independent": true,
+      "error": 5.551115123125783e-17,
+      "results": {
+        "ve": {
+          "value": 0.49005,
+          "mul": 40,
+          "add": 18,
+          "peak": 8,
+          "steps": 5,
+          "ms": 0
+        },
+        "pruned": {
+          "value": 0.49005,
+          "mul": 24,
+          "add": 8,
+          "peak": 8,
+          "steps": 2,
+          "ms": 0
+        },
+        "pair": {
+          "value": 0.49005,
+          "mul": 22,
+          "add": 8,
+          "peak": 8,
+          "steps": 4,
+          "ms": 0
+        }
+      }
+    },
+    {
+      "net": "asia",
+      "id": 2,
+      "target": {
+        "xray": 1
+      },
+      "evidence": {
+        "dysp": 1,
+        "bronc": 0
+      },
+      "reference": 0.9114154665244687,
+      "independent": true,
+      "error": 0,
+      "results": {
+        "ve": {
+          "value": 0.9114154665244687,
+          "mul": 32,
+          "add": 12,
+          "peak": 8,
+          "steps": 5,
+          "ms": 0
+        },
+        "pruned": {
+          "value": 0.9114154665244687,
+          "mul": 32,
+          "add": 12,
+          "peak": 8,
+          "steps": 5,
+          "ms": 0
+        },
+        "pair": {
+          "value": 0.9114154665244687,
+          "mul": 30,
+          "add": 12,
+          "peak": 8,
+          "steps": 7,
+          "ms": 1
+        }
+      }
+    },
+    {
+      "net": "asia",
+      "id": 3,
+      "target": {
+        "bronc": 0,
+        "lung": 1
+      },
+      "evidence": {
+        "dysp": 0,
+        "smoke": 1
+      },
+      "reference": 0.7454845813597584,
+      "independent": true,
+      "error": 2.220446049250313e-16,
+      "results": {
+        "ve": {
+          "value": 0.7454845813597584,
+          "mul": 40,
+          "add": 12,
+          "peak": 8,
+          "steps": 4,
+          "ms": 0
+        },
+        "pruned": {
+          "value": 0.7454845813597584,
+          "mul": 32,
+          "add": 10,
+          "peak": 8,
+          "steps": 3,
+          "ms": 1
+        },
+        "pair": {
+          "value": 0.7454845813597581,
+          "mul": 34,
+          "add": 10,
+          "peak": 8,
+          "steps": 6,
+          "ms": 0
+        }
+      }
+    },
+    {
+      "net": "asia",
+      "id": 4,
+      "target": {
+        "tub": 0
+      },
+      "evidence": {
+        "either": 1
+      },
+      "reference": 0,
+      "independent": true,
+      "error": 0,
+      "results": {
+        "ve": {
+          "value": 0,
+          "mul": 24,
+          "add": 11,
+          "peak": 4,
+          "steps": 6,
+          "ms": 0
+        },
+        "pruned": {
+          "value": 0,
+          "mul": 14,
+          "add": 6,
+          "peak": 4,
+          "steps": 3,
+          "ms": 0
+        },
+        "pair": {
+          "value": 0,
+          "mul": 16,
+          "add": 6,
+          "peak": 4,
+          "steps": 4,
+          "ms": 0
+        }
+      }
+    },
+    {
+      "net": "asia",
+      "id": 5,
+      "target": {
+        "asia": 1,
+        "lung": 1
+      },
+      "evidence": {
+        "smoke": 1
+      },
+      "reference": 0.9801,
+      "independent": true,
+      "error": 0,
+      "results": {
+        "ve": {
+          "value": 0.9801,
+          "mul": 44,
+          "add": 16,
+          "peak": 8,
+          "steps": 5,
+          "ms": 1
+        },
+        "pruned": {
+          "value": 0.9801,
+          "mul": 8,
+          "add": 0,
+          "peak": 4,
+          "steps": 0,
+          "ms": 0
+        },
+        "pair": {
+          "value": 0.9801,
+          "mul": 6,
+          "add": 0,
+          "peak": 4,
+          "steps": 2,
+          "ms": 0
+        }
+      }
+    },
+    {
+      "net": "asia",
+      "id": 6,
+      "target": {
+        "lung": 1
+      },
+      "evidence": {
+        "smoke": 1,
+        "either": 0
+      },
+      "reference": 0.5072920772566023,
+      "independent": true,
+      "error": 0,
+      "results": {
+        "ve": {
+          "value": 0.5072920772566023,
+          "mul": 20,
+          "add": 8,
+          "peak": 4,
+          "steps": 5,
+          "ms": 1
+        },
+        "pruned": {
+          "value": 0.5072920772566023,
+          "mul": 12,
+          "add": 4,
+          "peak": 4,
+          "steps": 2,
+          "ms": 0
+        },
+        "pair": {
+          "value": 0.5072920772566023,
+          "mul": 14,
+          "add": 4,
+          "peak": 4,
+          "steps": 4,
+          "ms": 0
+        }
+      }
+    },
+    {
+      "net": "asia",
+      "id": 7,
+      "target": {
+        "either": 0,
+        "lung": 0
+      },
+      "evidence": {
+        "bronc": 1,
+        "dysp": 0
+      },
+      "reference": 0.22725589815399141,
+      "independent": true,
+      "error": 5.551115123125783e-17,
+      "results": {
+        "ve": {
+          "value": 0.22725589815399136,
+          "mul": 32,
+          "add": 10,
+          "peak": 8,
+          "steps": 4,
+          "ms": 0
+        },
+        "pruned": {
+          "value": 0.22725589815399136,
+          "mul": 28,
+          "add": 8,
+          "peak": 8,
+          "steps": 3,
+          "ms": 0
+        },
+        "pair": {
+          "value": 0.22725589815399136,
+          "mul": 30,
+          "add": 8,
+          "peak": 8,
+          "steps": 6,
+          "ms": 0
+        }
+      }
+    },
+    {
+      "net": "asia",
+      "id": 8,
+      "target": {
+        "lung": 0
+      },
+      "evidence": {
+        "xray": 1
+      },
+      "reference": 0.0012363579699613565,
+      "independent": true,
+      "error": 6.505213034913027e-19,
+      "results": {
+        "ve": {
+          "value": 0.0012363579699613567,
+          "mul": 48,
+          "add": 20,
+          "peak": 8,
+          "steps": 6,
+          "ms": 0
+        },
+        "pruned": {
+          "value": 0.001236357969961357,
+          "mul": 22,
+          "add": 10,
+          "peak": 8,
+          "steps": 4,
+          "ms": 0
+        },
+        "pair": {
+          "value": 0.001236357969961357,
+          "mul": 28,
+          "add": 10,
+          "peak": 8,
+          "steps": 5,
+          "ms": 0
+        }
+      }
+    },
+    {
+      "net": "asia",
+      "id": 9,
+      "target": {
+        "bronc": 1,
+        "dysp": 1
+      },
+      "evidence": {
+        "asia": 1
+      },
+      "reference": 0.4777409999999999,
+      "independent": true,
+      "error": 1.1102230246251565e-16,
+      "results": {
+        "ve": {
+          "value": 0.477741,
+          "mul": 52,
+          "add": 18,
+          "peak": 8,
+          "steps": 5,
+          "ms": 0
+        },
+        "pruned": {
+          "value": 0.477741,
+          "mul": 44,
+          "add": 16,
+          "peak": 8,
+          "steps": 4,
+          "ms": 0
+        },
+        "pair": {
+          "value": 0.477741,
+          "mul": 54,
+          "add": 24,
+          "peak": 16,
+          "steps": 6,
+          "ms": 0
+        }
+      }
+    },
+    {
+      "net": "asia",
+      "id": 10,
+      "target": {
+        "bronc": 1
+      },
+      "evidence": {
+        "smoke": 0,
+        "lung": 1
+      },
+      "reference": 0.4,
+      "independent": true,
+      "error": 5.551115123125783e-17,
+      "results": {
+        "ve": {
+          "value": 0.4,
+          "mul": 22,
+          "add": 12,
+          "peak": 8,
+          "steps": 5,
+          "ms": 0
+        },
+        "pruned": {
+          "value": 0.39999999999999997,
+          "mul": 4,
+          "add": 0,
+          "peak": 2,
+          "steps": 0,
+          "ms": 0
+        },
+        "pair": {
+          "value": 0.39999999999999997,
+          "mul": 3,
+          "add": 0,
+          "peak": 2,
+          "steps": 2,
+          "ms": 0
+        }
+      }
+    },
+    {
+      "net": "asia",
+      "id": 11,
+      "target": {
+        "either": 0,
+        "asia": 0
+      },
+      "evidence": {
+        "smoke": 0,
+        "bronc": 1
+      },
+      "reference": 0.00145,
+      "independent": true,
+      "error": 2.168404344971009e-19,
+      "results": {
+        "ve": {
+          "value": 0.0014500000000000001,
+          "mul": 36,
+          "add": 12,
+          "peak": 8,
+          "steps": 4,
+          "ms": 0
+        },
+        "pruned": {
+          "value": 0.0014500000000000001,
+          "mul": 28,
+          "add": 8,
+          "peak": 8,
+          "steps": 2,
+          "ms": 0
+        },
+        "pair": {
+          "value": 0.0014500000000000001,
+          "mul": 23,
+          "add": 8,
+          "peak": 8,
+          "steps": 5,
+          "ms": 0
+        }
+      }
+    },
+    {
+      "net": "asia",
+      "id": 12,
+      "target": {
+        "tub": 1
+      },
+      "evidence": {
+        "bronc": 1
+      },
+      "reference": 0.9895999999999999,
+      "independent": true,
+      "error": 2.220446049250313e-16,
+      "results": {
+        "ve": {
+          "value": 0.9896000000000001,
+          "mul": 34,
+          "add": 14,
+          "peak": 8,
+          "steps": 6,
+          "ms": 0
+        },
+        "pruned": {
+          "value": 0.9896000000000001,
+          "mul": 8,
+          "add": 3,
+          "peak": 4,
+          "steps": 2,
+          "ms": 0
+        },
+        "pair": {
+          "value": 0.9896000000000001,
+          "mul": 8,
+          "add": 3,
+          "peak": 4,
+          "steps": 3,
+          "ms": 0
+        }
+      }
+    },
+    {
+      "net": "asia",
+      "id": 13,
+      "target": {
+        "smoke": 1,
+        "xray": 1
+      },
+      "evidence": {
+        "either": 0
+      },
+      "reference": 0.003130745973961868,
+      "independent": true,
+      "error": 8.673617379884035e-19,
+      "results": {
+        "ve": {
+          "value": 0.003130745973961869,
+          "mul": 28,
+          "add": 10,
+          "peak": 4,
+          "steps": 5,
+          "ms": 1
+        },
+        "pruned": {
+          "value": 0.003130745973961869,
+          "mul": 20,
+          "add": 6,
+          "peak": 4,
+          "steps": 3,
+          "ms": 0
+        },
+        "pair": {
+          "value": 0.003130745973961869,
+          "mul": 24,
+          "add": 8,
+          "peak": 8,
+          "steps": 5,
+          "ms": 0
+        }
+      }
+    },
+    {
+      "net": "asia",
+      "id": 14,
+      "target": {
+        "smoke": 0
+      },
+      "evidence": {
+        "asia": 0,
+        "xray": 0
+      },
+      "reference": 0.6370074262970173,
+      "independent": true,
+      "error": 1.1102230246251565e-16,
+      "results": {
+        "ve": {
+          "value": 0.6370074262970175,
+          "mul": 40,
+          "add": 18,
+          "peak": 8,
+          "steps": 5,
+          "ms": 1
+        },
+        "pruned": {
+          "value": 0.6370074262970175,
+          "mul": 20,
+          "add": 8,
+          "peak": 8,
+          "steps": 3,
+          "ms": 0
+        },
+        "pair": {
+          "value": 0.6370074262970175,
+          "mul": 22,
+          "add": 8,
+          "peak": 8,
+          "steps": 5,
+          "ms": 0
+        }
+      }
+    },
+    {
+      "net": "asia",
+      "id": 15,
+      "target": {
+        "xray": 0,
+        "tub": 0
+      },
+      "evidence": {
+        "asia": 1,
+        "either": 1
+      },
+      "reference": 0,
+      "independent": true,
+      "error": 0,
+      "results": {
+        "ve": {
+          "value": 0,
+          "mul": 28,
+          "add": 8,
+          "peak": 4,
+          "steps": 4,
+          "ms": 0
+        },
+        "pruned": {
+          "value": 0,
+          "mul": 20,
+          "add": 4,
+          "peak": 4,
+          "steps": 2,
+          "ms": 1
+        },
+        "pair": {
+          "value": 0,
+          "mul": 22,
+          "add": 6,
+          "peak": 8,
+          "steps": 5,
+          "ms": 0
+        }
+      }
+    },
+    {
+      "net": "asia",
+      "id": 16,
+      "target": {
+        "tub": 1
+      },
+      "evidence": {
+        "dysp": 1
+      },
+      "reference": 0.9961278614199899,
+      "independent": true,
+      "error": 0,
+      "results": {
+        "ve": {
+          "value": 0.9961278614199899,
+          "mul": 46,
+          "add": 18,
+          "peak": 8,
+          "steps": 6,
+          "ms": 1
+        },
+        "pruned": {
+          "value": 0.9961278614199899,
+          "mul": 38,
+          "add": 16,
+          "peak": 8,
+          "steps": 5,
+          "ms": 0
+        },
+        "pair": {
+          "value": 0.9961278614199899,
+          "mul": 40,
+          "add": 16,
+          "peak": 8,
+          "steps": 6,
+          "ms": 0
+        }
+      }
+    },
+    {
+      "net": "asia",
+      "id": 17,
+      "target": {
+        "xray": 0,
+        "asia": 0
+      },
+      "evidence": {
+        "either": 0
+      },
+      "reference": 0.015457055593262168,
+      "independent": true,
+      "error": 6.938893903907228e-18,
+      "results": {
+        "ve": {
+          "value": 0.015457055593262175,
+          "mul": 28,
+          "add": 10,
+          "peak": 4,
+          "steps": 5,
+          "ms": 0
+        },
+        "pruned": {
+          "value": 0.015457055593262175,
+          "mul": 20,
+          "add": 6,
+          "peak": 4,
+          "steps": 3,
+          "ms": 0
+        },
+        "pair": {
+          "value": 0.015457055593262175,
+          "mul": 24,
+          "add": 8,
+          "peak": 8,
+          "steps": 5,
+          "ms": 0
+        }
+      }
+    },
+    {
+      "net": "asia",
+      "id": 18,
+      "target": {
+        "bronc": 1
+      },
+      "evidence": {
+        "smoke": 1,
+        "xray": 0
+      },
+      "reference": 0.7,
+      "independent": true,
+      "error": 1.1102230246251565e-16,
+      "results": {
+        "ve": {
+          "value": 0.7000000000000001,
+          "mul": 28,
+          "add": 14,
+          "peak": 8,
+          "steps": 5,
+          "ms": 0
+        },
+        "pruned": {
+          "value": 0.7,
+          "mul": 22,
+          "add": 9,
+          "peak": 8,
+          "steps": 4,
+          "ms": 0
+        },
+        "pair": {
+          "value": 0.7000000000000001,
+          "mul": 26,
+          "add": 10,
+          "peak": 8,
+          "steps": 6,
+          "ms": 0
+        }
+      }
+    },
+    {
+      "net": "asia",
+      "id": 19,
+      "target": {
+        "xray": 0,
+        "dysp": 1
+      },
+      "evidence": {
+        "asia": 1,
+        "lung": 1
+      },
+      "reference": 0.031277,
+      "independent": true,
+      "error": 6.938893903907228e-18,
+      "results": {
+        "ve": {
+          "value": 0.031277000000000006,
+          "mul": 40,
+          "add": 12,
+          "peak": 8,
+          "steps": 4,
+          "ms": 0
+        },
+        "pruned": {
+          "value": 0.031277000000000006,
+          "mul": 40,
+          "add": 12,
+          "peak": 8,
+          "steps": 4,
+          "ms": 0
+        },
+        "pair": {
+          "value": 0.031277000000000006,
+          "mul": 32,
+          "add": 12,
+          "peak": 8,
+          "steps": 7,
+          "ms": 0
+        }
+      }
+    },
+    {
+      "net": "asia",
+      "id": 20,
+      "target": {
+        "either": 0
+      },
+      "evidence": {
+        "asia": 1
+      },
+      "reference": 0.06445000000000002,
+      "independent": true,
+      "error": 4.163336342344337e-17,
+      "results": {
+        "ve": {
+          "value": 0.06444999999999998,
+          "mul": 40,
+          "add": 20,
+          "peak": 8,
+          "steps": 6,
+          "ms": 0
+        },
+        "pruned": {
+          "value": 0.06444999999999998,
+          "mul": 18,
+          "add": 8,
+          "peak": 8,
+          "steps": 3,
+          "ms": 0
+        },
+        "pair": {
+          "value": 0.06445000000000001,
+          "mul": 18,
+          "add": 8,
+          "peak": 8,
+          "steps": 4,
+          "ms": 0
+        }
+      }
+    },
+    {
+      "net": "asia",
+      "id": 21,
+      "target": {
+        "either": 0,
+        "dysp": 0
+      },
+      "evidence": {
+        "tub": 1
+      },
+      "reference": 0.0448,
+      "independent": true,
+      "error": 6.938893903907228e-18,
+      "results": {
+        "ve": {
+          "value": 0.044800000000000006,
+          "mul": 42,
+          "add": 15,
+          "peak": 8,
+          "steps": 5,
+          "ms": 0
+        },
+        "pruned": {
+          "value": 0.044800000000000006,
+          "mul": 38,
+          "add": 13,
+          "peak": 8,
+          "steps": 4,
+          "ms": 1
+        },
+        "pair": {
+          "value": 0.044800000000000006,
+          "mul": 32,
+          "add": 13,
+          "peak": 8,
+          "steps": 6,
+          "ms": 0
+        }
+      }
+    },
+    {
+      "net": "asia",
+      "id": 22,
+      "target": {
+        "asia": 0
+      },
+      "evidence": {
+        "tub": 0,
+        "xray": 0
+      },
+      "reference": 0.04807692307692309,
+      "independent": true,
+      "error": 6.938893903907228e-18,
+      "results": {
+        "ve": {
+          "value": 0.04807692307692308,
+          "mul": 34,
+          "add": 15,
+          "peak": 8,
+          "steps": 5,
+          "ms": 1
+        },
+        "pruned": {
+          "value": 0.04807692307692308,
+          "mul": 14,
+          "add": 5,
+          "peak": 4,
+          "steps": 3,
+          "ms": 0
+        },
+        "pair": {
+          "value": 0.04807692307692308,
+          "mul": 14,
+          "add": 5,
+          "peak": 4,
+          "steps": 5,
+          "ms": 0
+        }
+      }
+    },
+    {
+      "net": "asia",
+      "id": 23,
+      "target": {
+        "either": 0,
+        "bronc": 0
+      },
+      "evidence": {
+        "tub": 0,
+        "lung": 1
+      },
+      "reference": 0.4428571428571429,
+      "independent": true,
+      "error": 0,
+      "results": {
+        "ve": {
+          "value": 0.4428571428571429,
+          "mul": 26,
+          "add": 9,
+          "peak": 8,
+          "steps": 4,
+          "ms": 1
+        },
+        "pruned": {
+          "value": 0.4428571428571429,
+          "mul": 18,
+          "add": 3,
+          "peak": 4,
+          "steps": 2,
+          "ms": 0
+        },
+        "pair": {
+          "value": 0.4428571428571429,
+          "mul": 14,
+          "add": 3,
+          "peak": 4,
+          "steps": 5,
+          "ms": 0
+        }
+      }
+    },
+    {
+      "net": "child",
+      "id": 0,
+      "target": {
+        "CardiacMixing": 1
+      },
+      "evidence": {
+        "XrayReport": 1
+      },
+      "reference": 0.11936642662165113,
+      "independent": false,
+      "error": 2.7755575615628914e-17,
+      "results": {
+        "ve": {
+          "value": 0.11936642662165113,
+          "mul": 1848,
+          "add": 483,
+          "peak": 216,
+          "steps": 18,
+          "ms": 2
+        },
+        "pruned": {
+          "value": 0.11936642662165116,
+          "mul": 177,
+          "add": 110,
+          "peak": 54,
+          "steps": 5,
+          "ms": 0
+        },
+        "pair": {
+          "value": 0.11936642662165116,
+          "mul": 388,
+          "add": 230,
+          "peak": 108,
+          "steps": 6,
+          "ms": 1
+        }
+      }
+    },
+    {
+      "net": "child",
+      "id": 1,
+      "target": {
+        "LVH": 1,
+        "LVHreport": 1
+      },
+      "evidence": {
+        "HypDistrib": 1
+      },
+      "reference": 0.7688965080531005,
+      "independent": false,
+      "error": 0,
+      "results": {
+        "ve": {
+          "value": 0.7688965080531005,
+          "mul": 592,
+          "add": 317,
+          "peak": 72,
+          "steps": 17,
+          "ms": 1
+        },
+        "pruned": {
+          "value": 0.7688965080531005,
+          "mul": 130,
+          "add": 82,
+          "peak": 72,
+          "steps": 4,
+          "ms": 1
+        },
+        "pair": {
+          "value": 0.7688965080531005,
+          "mul": 200,
+          "add": 110,
+          "peak": 72,
+          "steps": 6,
+          "ms": 0
+        }
+      }
+    },
+    {
+      "net": "child",
+      "id": 2,
+      "target": {
+        "CardiacMixing": 2
+      },
+      "evidence": {
+        "LungParench": 1,
+        "Age": 0
+      },
+      "reference": 0.5722368404700818,
+      "independent": false,
+      "error": 0,
+      "results": {
+        "ve": {
+          "value": 0.5722368404700818,
+          "mul": 611,
+          "add": 187,
+          "peak": 72,
+          "steps": 17,
+          "ms": 1
+        },
+        "pruned": {
+          "value": 0.5722368404700818,
+          "mul": 96,
+          "add": 32,
+          "peak": 24,
+          "steps": 3,
+          "ms": 0
+        },
+        "pair": {
+          "value": 0.5722368404700818,
+          "mul": 60,
+          "add": 32,
+          "peak": 24,
+          "steps": 5,
+          "ms": 0
+        }
+      }
+    },
+    {
+      "net": "child",
+      "id": 3,
+      "target": {
+        "Disease": 0,
+        "XrayReport": 3
+      },
+      "evidence": {
+        "LungParench": 1,
+        "LowerBodyO2": 2
+      },
+      "reference": 0.014998663851702588,
+      "independent": false,
+      "error": 1.734723475976807e-18,
+      "results": {
+        "ve": {
+          "value": 0.014998663851702588,
+          "mul": 565,
+          "add": 273,
+          "peak": 90,
+          "steps": 16,
+          "ms": 1
+        },
+        "pruned": {
+          "value": 0.01499866385170259,
+          "mul": 405,
+          "add": 220,
+          "peak": 90,
+          "steps": 7,
+          "ms": 0
+        },
+        "pair": {
+          "value": 0.014998663851702586,
+          "mul": 609,
+          "add": 350,
+          "peak": 144,
+          "steps": 10,
+          "ms": 1
+        }
+      }
+    },
+    {
+      "net": "child",
+      "id": 4,
+      "target": {
+        "ChestXray": 2
+      },
+      "evidence": {
+        "Disease": 5
+      },
+      "reference": 0.08680000000000002,
+      "independent": false,
+      "error": 2.7755575615628914e-17,
+      "results": {
+        "ve": {
+          "value": 0.08680000000000002,
+          "mul": 288,
+          "add": 167,
+          "peak": 45,
+          "steps": 18,
+          "ms": 1
+        },
+        "pruned": {
+          "value": 0.08679999999999999,
+          "mul": 67,
+          "add": 41,
+          "peak": 45,
+          "steps": 3,
+          "ms": 0
+        },
+        "pair": {
+          "value": 0.0868,
+          "mul": 59,
+          "add": 41,
+          "peak": 45,
+          "steps": 4,
+          "ms": 0
+        }
+      }
+    },
+    {
+      "net": "child",
+      "id": 5,
+      "target": {
+        "BirthAsphyxia": 1,
+        "LowerBodyO2": 2
+      },
+      "evidence": {
+        "LVHreport": 1
+      },
+      "reference": 0.12338948380434933,
+      "independent": false,
+      "error": 0,
+      "results": {
+        "ve": {
+          "value": 0.12338948380434933,
+          "mul": 2676,
+          "add": 781,
+          "peak": 288,
+          "steps": 17,
+          "ms": 2
+        },
+        "pruned": {
+          "value": 0.12338948380434933,
+          "mul": 1674,
+          "add": 624,
+          "peak": 288,
+          "steps": 7,
+          "ms": 1
+        },
+        "pair": {
+          "value": 0.12338948380434933,
+          "mul": 1276,
+          "add": 822,
+          "peak": 432,
+          "steps": 9,
+          "ms": 2
+        }
+      }
+    },
+    {
+      "net": "child",
+      "id": 6,
+      "target": {
+        "RUQO2": 2
+      },
+      "evidence": {
+        "LVHreport": 1,
+        "Disease": 2
+      },
+      "reference": 0.155805,
+      "independent": false,
+      "error": 2.7755575615628914e-17,
+      "results": {
+        "ve": {
+          "value": 0.155805,
+          "mul": 280,
+          "add": 179,
+          "peak": 45,
+          "steps": 17,
+          "ms": 1
+        },
+        "pruned": {
+          "value": 0.15580500000000003,
+          "mul": 64,
+          "add": 41,
+          "peak": 36,
+          "steps": 5,
+          "ms": 0
+        },
+        "pair": {
+          "value": 0.155805,
+          "mul": 65,
+          "add": 41,
+          "peak": 36,
+          "steps": 7,
+          "ms": 1
+        }
+      }
+    },
+    {
+      "net": "child",
+      "id": 7,
+      "target": {
+        "LVH": 0,
+        "XrayReport": 1
+      },
+      "evidence": {
+        "Disease": 4,
+        "Sick": 0
+      },
+      "reference": 0.005207300000000003,
+      "independent": false,
+      "error": 3.469446951953614e-18,
+      "results": {
+        "ve": {
+          "value": 0.005207300000000003,
+          "mul": 326,
+          "add": 158,
+          "peak": 45,
+          "steps": 16,
+          "ms": 1
+        },
+        "pruned": {
+          "value": 0.0052073000000000015,
+          "mul": 117,
+          "add": 61,
+          "peak": 45,
+          "steps": 4,
+          "ms": 0
+        },
+        "pair": {
+          "value": 0.0052073,
+          "mul": 169,
+          "add": 121,
+          "peak": 90,
+          "steps": 7,
+          "ms": 0
+        }
+      }
+    },
+    {
+      "net": "child",
+      "id": 8,
+      "target": {
+        "LowerBodyO2": 0
+      },
+      "evidence": {
+        "CardiacMixing": 3
+      },
+      "reference": 0.4648404186285314,
+      "independent": false,
+      "error": 0,
+      "results": {
+        "ve": {
+          "value": 0.4648404186285314,
+          "mul": 603,
+          "add": 276,
+          "peak": 54,
+          "steps": 18,
+          "ms": 1
+        },
+        "pruned": {
+          "value": 0.4648404186285314,
+          "mul": 192,
+          "add": 87,
+          "peak": 36,
+          "steps": 6,
+          "ms": 0
+        },
+        "pair": {
+          "value": 0.4648404186285314,
+          "mul": 240,
+          "add": 141,
+          "peak": 72,
+          "steps": 7,
+          "ms": 0
+        }
+      }
+    },
+    {
+      "net": "child",
+      "id": 9,
+      "target": {
+        "GruntingReport": 1,
+        "LungFlow": 2
+      },
+      "evidence": {
+        "HypoxiaInO2": 2
+      },
+      "reference": 0.36983856838074874,
+      "independent": false,
+      "error": 5.551115123125783e-17,
+      "results": {
+        "ve": {
+          "value": 0.36983856838074874,
+          "mul": 1068,
+          "add": 373,
+          "peak": 108,
+          "steps": 17,
+          "ms": 2
+        },
+        "pruned": {
+          "value": 0.3698385683807488,
+          "mul": 348,
+          "add": 162,
+          "peak": 72,
+          "steps": 6,
+          "ms": 0
+        },
+        "pair": {
+          "value": 0.36983856838074874,
+          "mul": 1106,
+          "add": 738,
+          "peak": 576,
+          "steps": 8,
+          "ms": 2
+        }
+      }
+    },
+    {
+      "net": "child",
+      "id": 10,
+      "target": {
+        "GruntingReport": 1
+      },
+      "evidence": {
+        "Grunting": 0,
+        "CO2Report": 1
+      },
+      "reference": 0.19999999999999998,
+      "independent": false,
+      "error": 0,
+      "results": {
+        "ve": {
+          "value": 0.19999999999999998,
+          "mul": 1037,
+          "add": 495,
+          "peak": 216,
+          "steps": 17,
+          "ms": 1
+        },
+        "pruned": {
+          "value": 0.19999999999999998,
+          "mul": 107,
+          "add": 47,
+          "peak": 36,
+          "steps": 5,
+          "ms": 0
+        },
+        "pair": {
+          "value": 0.19999999999999998,
+          "mul": 163,
+          "add": 88,
+          "peak": 72,
+          "steps": 7,
+          "ms": 0
+        }
+      }
+    },
+    {
+      "net": "child",
+      "id": 11,
+      "target": {
+        "Age": 0,
+        "HypDistrib": 0
+      },
+      "evidence": {
+        "ChestXray": 0,
+        "XrayReport": 4
+      },
+      "reference": 0.5724839571009167,
+      "independent": false,
+      "error": 1.1102230246251565e-16,
+      "results": {
+        "ve": {
+          "value": 0.5724839571009167,
+          "mul": 1455,
+          "add": 493,
+          "peak": 144,
+          "steps": 16,
+          "ms": 2
+        },
+        "pruned": {
+          "value": 0.5724839571009167,
+          "mul": 414,
+          "add": 234,
+          "peak": 144,
+          "steps": 7,
+          "ms": 1
+        },
+        "pair": {
+          "value": 0.5724839571009168,
+          "mul": 458,
+          "add": 282,
+          "peak": 144,
+          "steps": 10,
+          "ms": 1
+        }
+      }
+    },
+    {
+      "net": "child",
+      "id": 12,
+      "target": {
+        "CO2": 2
+      },
+      "evidence": {
+        "CO2Report": 1
+      },
+      "reference": 0.6864114655948501,
+      "independent": false,
+      "error": 2.220446049250313e-16,
+      "results": {
+        "ve": {
+          "value": 0.6864114655948501,
+          "mul": 1047,
+          "add": 501,
+          "peak": 216,
+          "steps": 18,
+          "ms": 2
+        },
+        "pruned": {
+          "value": 0.6864114655948499,
+          "mul": 42,
+          "add": 27,
+          "peak": 18,
+          "steps": 3,
+          "ms": 0
+        },
+        "pair": {
+          "value": 0.6864114655948499,
+          "mul": 78,
+          "add": 45,
+          "peak": 36,
+          "steps": 4,
+          "ms": 0
+        }
+      }
+    },
+    {
+      "net": "child",
+      "id": 13,
+      "target": {
+        "Grunting": 1,
+        "CardiacMixing": 2
+      },
+      "evidence": {
+        "LVH": 0
+      },
+      "reference": 0.6491231015742188,
+      "independent": false,
+      "error": 0,
+      "results": {
+        "ve": {
+          "value": 0.6491231015742188,
+          "mul": 1672,
+          "add": 576,
+          "peak": 216,
+          "steps": 17,
+          "ms": 1
+        },
+        "pruned": {
+          "value": 0.6491231015742188,
+          "mul": 252,
+          "add": 106,
+          "peak": 72,
+          "steps": 4,
+          "ms": 1
+        },
+        "pair": {
+          "value": 0.6491231015742188,
+          "mul": 186,
+          "add": 106,
+          "peak": 72,
+          "steps": 6,
+          "ms": 0
+        }
+      }
+    },
+    {
+      "net": "child",
+      "id": 14,
+      "target": {
+        "Grunting": 0
+      },
+      "evidence": {
+        "HypDistrib": 0,
+        "LVH": 0
+      },
+      "reference": 0.19566177974547488,
+      "independent": false,
+      "error": 5.551115123125783e-17,
+      "results": {
+        "ve": {
+          "value": 0.19566177974547488,
+          "mul": 652,
+          "add": 312,
+          "peak": 72,
+          "steps": 17,
+          "ms": 1
+        },
+        "pruned": {
+          "value": 0.19566177974547494,
+          "mul": 258,
+          "add": 112,
+          "peak": 72,
+          "steps": 6,
+          "ms": 0
+        },
+        "pair": {
+          "value": 0.19566177974547488,
+          "mul": 222,
+          "add": 124,
+          "peak": 72,
+          "steps": 8,
+          "ms": 1
+        }
+      }
+    },
+    {
+      "net": "child",
+      "id": 15,
+      "target": {
+        "CardiacMixing": 0,
+        "ChestXray": 0
+      },
+      "evidence": {
+        "HypoxiaInO2": 1,
+        "LVH": 1
+      },
+      "reference": 0.0027740879383844515,
+      "independent": false,
+      "error": 1.734723475976807e-18,
+      "results": {
+        "ve": {
+          "value": 0.0027740879383844515,
+          "mul": 1857,
+          "add": 492,
+          "peak": 216,
+          "steps": 16,
+          "ms": 1
+        },
+        "pruned": {
+          "value": 0.0027740879383844497,
+          "mul": 1116,
+          "add": 346,
+          "peak": 216,
+          "steps": 4,
+          "ms": 0
+        },
+        "pair": {
+          "value": 0.00277408793838445,
+          "mul": 558,
+          "add": 346,
+          "peak": 216,
+          "steps": 7,
+          "ms": 1
+        }
+      }
+    },
+    {
+      "net": "child",
+      "id": 16,
+      "target": {
+        "CO2": 1
+      },
+      "evidence": {
+        "LungFlow": 2
+      },
+      "reference": 0.08534128212860029,
+      "independent": false,
+      "error": 1.3877787807814457e-17,
+      "results": {
+        "ve": {
+          "value": 0.08534128212860029,
+          "mul": 972,
+          "add": 444,
+          "peak": 216,
+          "steps": 18,
+          "ms": 1
+        },
+        "pruned": {
+          "value": 0.0853412821286003,
+          "mul": 57,
+          "add": 27,
+          "peak": 18,
+          "steps": 3,
+          "ms": 0
+        },
+        "pair": {
+          "value": 0.08534128212860029,
+          "mul": 45,
+          "add": 27,
+          "peak": 18,
+          "steps": 4,
+          "ms": 0
+        }
+      }
+    },
+    {
+      "net": "child",
+      "id": 17,
+      "target": {
+        "CardiacMixing": 0,
+        "HypDistrib": 0
+      },
+      "evidence": {
+        "DuctFlow": 0
+      },
+      "reference": 0.026484997061553148,
+      "independent": false,
+      "error": 3.469446951953614e-18,
+      "results": {
+        "ve": {
+          "value": 0.026484997061553148,
+          "mul": 776,
+          "add": 283,
+          "peak": 72,
+          "steps": 17,
+          "ms": 1
+        },
+        "pruned": {
+          "value": 0.026484997061553144,
+          "mul": 68,
+          "add": 26,
+          "peak": 24,
+          "steps": 2,
+          "ms": 0
+        },
+        "pair": {
+          "value": 0.026484997061553144,
+          "mul": 50,
+          "add": 26,
+          "peak": 24,
+          "steps": 4,
+          "ms": 1
+        }
+      }
+    },
+    {
+      "net": "child",
+      "id": 18,
+      "target": {
+        "XrayReport": 4
+      },
+      "evidence": {
+        "LVHreport": 1,
+        "DuctFlow": 1
+      },
+      "reference": 0.1364808943030532,
+      "independent": false,
+      "error": 2.7755575615628914e-17,
+      "results": {
+        "ve": {
+          "value": 0.1364808943030532,
+          "mul": 694,
+          "add": 284,
+          "peak": 72,
+          "steps": 17,
+          "ms": 0
+        },
+        "pruned": {
+          "value": 0.13648089430305319,
+          "mul": 310,
+          "add": 117,
+          "peak": 54,
+          "steps": 6,
+          "ms": 1
+        },
+        "pair": {
+          "value": 0.13648089430305319,
+          "mul": 194,
+          "add": 123,
+          "peak": 54,
+          "steps": 8,
+          "ms": 0
+        }
+      }
+    },
+    {
+      "net": "child",
+      "id": 19,
+      "target": {
+        "DuctFlow": 0,
+        "LungFlow": 1
+      },
+      "evidence": {
+        "HypoxiaInO2": 1,
+        "CO2Report": 1
+      },
+      "reference": 0.44778696540279284,
+      "independent": false,
+      "error": 0,
+      "results": {
+        "ve": {
+          "value": 0.44778696540279284,
+          "mul": 1653,
+          "add": 459,
+          "peak": 216,
+          "steps": 16,
+          "ms": 1
+        },
+        "pruned": {
+          "value": 0.44778696540279284,
+          "mul": 291,
+          "add": 123,
+          "peak": 72,
+          "steps": 5,
+          "ms": 1
+        },
+        "pair": {
+          "value": 0.44778696540279284,
+          "mul": 552,
+          "add": 327,
+          "peak": 162,
+          "steps": 8,
+          "ms": 1
+        }
+      }
+    },
+    {
+      "net": "child",
+      "id": 20,
+      "target": {
+        "LVH": 0
+      },
+      "evidence": {
+        "HypDistrib": 1
+      },
+      "reference": 0.19063525468094678,
+      "independent": false,
+      "error": 2.7755575615628914e-17,
+      "results": {
+        "ve": {
+          "value": 0.19063525468094678,
+          "mul": 590,
+          "add": 319,
+          "peak": 72,
+          "steps": 18,
+          "ms": 1
+        },
+        "pruned": {
+          "value": 0.1906352546809468,
+          "mul": 126,
+          "add": 82,
+          "peak": 72,
+          "steps": 4,
+          "ms": 0
+        },
+        "pair": {
+          "value": 0.1906352546809468,
+          "mul": 168,
+          "add": 94,
+          "peak": 72,
+          "steps": 5,
+          "ms": 0
+        }
+      }
+    },
+    {
+      "net": "child",
+      "id": 21,
+      "target": {
+        "GruntingReport": 0,
+        "LungFlow": 0
+      },
+      "evidence": {
+        "CO2": 2
+      },
+      "reference": 0.10523896027901782,
+      "independent": false,
+      "error": 1.3877787807814457e-17,
+      "results": {
+        "ve": {
+          "value": 0.10523896027901782,
+          "mul": 1377,
+          "add": 569,
+          "peak": 216,
+          "steps": 17,
+          "ms": 2
+        },
+        "pruned": {
+          "value": 0.1052389602790178,
+          "mul": 276,
+          "add": 108,
+          "peak": 72,
+          "steps": 5,
+          "ms": 1
+        },
+        "pair": {
+          "value": 0.1052389602790178,
+          "mul": 384,
+          "add": 222,
+          "peak": 144,
+          "steps": 7,
+          "ms": 0
+        }
+      }
+    },
+    {
+      "net": "child",
+      "id": 22,
+      "target": {
+        "HypDistrib": 0
+      },
+      "evidence": {
+        "CO2": 0,
+        "LVH": 0
+      },
+      "reference": 0.9346638416804856,
+      "independent": false,
+      "error": 0,
+      "results": {
+        "ve": {
+          "value": 0.9346638416804856,
+          "mul": 961,
+          "add": 454,
+          "peak": 144,
+          "steps": 17,
+          "ms": 2
+        },
+        "pruned": {
+          "value": 0.9346638416804856,
+          "mul": 342,
+          "add": 100,
+          "peak": 72,
+          "steps": 5,
+          "ms": 0
+        },
+        "pair": {
+          "value": 0.9346638416804856,
+          "mul": 222,
+          "add": 124,
+          "peak": 72,
+          "steps": 7,
+          "ms": 0
+        }
+      }
+    },
+    {
+      "net": "child",
+      "id": 23,
+      "target": {
+        "Age": 0,
+        "LVH": 0
+      },
+      "evidence": {
+        "CO2": 1,
+        "XrayReport": 2
+      },
+      "reference": 0.12472881000873974,
+      "independent": false,
+      "error": 2.7755575615628914e-17,
+      "results": {
+        "ve": {
+          "value": 0.12472881000873974,
+          "mul": 1197,
+          "add": 533,
+          "peak": 216,
+          "steps": 16,
+          "ms": 1
+        },
+        "pruned": {
+          "value": 0.12472881000873971,
+          "mul": 291,
+          "add": 138,
+          "peak": 54,
+          "steps": 6,
+          "ms": 1
+        },
+        "pair": {
+          "value": 0.12472881000873974,
+          "mul": 492,
+          "add": 252,
+          "peak": 108,
+          "steps": 9,
+          "ms": 1
+        }
+      }
+    },
+    {
+      "net": "alarm",
+      "id": 0,
+      "target": {
+        "VENTLUNG": 1
+      },
+      "evidence": {
+        "SAO2": 0
+      },
+      "reference": 0.06224507220255592,
+      "independent": false,
+      "error": 5.631639599101845e-11,
+      "results": {
+        "ve": {
+          "value": 0.06224507220255592,
+          "mul": 1068,
+          "add": 564,
+          "peak": 96,
+          "steps": 35,
+          "ms": 4
+        },
+        "pruned": {
+          "value": 0.06224507225887232,
+          "mul": 438,
+          "add": 215,
+          "peak": 96,
+          "steps": 11,
+          "ms": 1
+        },
+        "pair": {
+          "value": 0.062245072258872304,
+          "mul": 2865,
+          "add": 2006,
+          "peak": 1152,
+          "steps": 12,
+          "ms": 7
+        }
+      }
+    },
+    {
+      "net": "alarm",
+      "id": 1,
+      "target": {
+        "MINVOLSET": 2,
+        "HRSAT": 2
+      },
+      "evidence": {
+        "HYPOVOLEMIA": 1
+      },
+      "reference": 0.03145500499006724,
+      "independent": false,
+      "error": 1.6650215928226686e-11,
+      "results": {
+        "ve": {
+          "value": 0.03145500499006724,
+          "mul": 2957,
+          "add": 1523,
+          "peak": 432,
+          "steps": 34,
+          "ms": 4
+        },
+        "pruned": {
+          "value": 0.03145500497341702,
+          "mul": 1334,
+          "add": 769,
+          "peak": 144,
+          "steps": 19,
+          "ms": 2
+        },
+        "pair": {
+          "value": 0.03145500497341703,
+          "mul": 11224,
+          "add": 9365,
+          "peak": 3456,
+          "steps": 21,
+          "ms": 21
+        }
+      }
+    },
+    {
+      "net": "alarm",
+      "id": 2,
+      "target": {
+        "VENTALV": 2
+      },
+      "evidence": {
+        "ARTCO2": 1,
+        "PRESS": 0
+      },
+      "reference": 0.8729851659641499,
+      "independent": false,
+      "error": 1.1321255044549616e-10,
+      "results": {
+        "ve": {
+          "value": 0.8729851659641499,
+          "mul": 914,
+          "add": 448,
+          "peak": 96,
+          "steps": 34,
+          "ms": 3
+        },
+        "pruned": {
+          "value": 0.8729851658509373,
+          "mul": 400,
+          "add": 164,
+          "peak": 96,
+          "steps": 7,
+          "ms": 1
+        },
+        "pair": {
+          "value": 0.8729851658509373,
+          "mul": 833,
+          "add": 428,
+          "peak": 192,
+          "steps": 9,
+          "ms": 1
+        }
+      }
+    },
+    {
+      "net": "alarm",
+      "id": 3,
+      "target": {
+        "PAP": 0,
+        "SAO2": 2
+      },
+      "evidence": {
+        "VENTALV": 1,
+        "TPR": 2
+      },
+      "reference": 0.0007969946709085397,
+      "independent": false,
+      "error": 3.699150577865518e-12,
+      "results": {
+        "ve": {
+          "value": 0.0007969946709085397,
+          "mul": 917,
+          "add": 528,
+          "peak": 96,
+          "steps": 33,
+          "ms": 3
+        },
+        "pruned": {
+          "value": 0.0007969946746076903,
+          "mul": 431,
+          "add": 208,
+          "peak": 96,
+          "steps": 12,
+          "ms": 1
+        },
+        "pair": {
+          "value": 0.0007969946746076903,
+          "mul": 675,
+          "add": 441,
+          "peak": 192,
+          "steps": 15,
+          "ms": 1
+        }
+      }
+    },
+    {
+      "net": "alarm",
+      "id": 4,
+      "target": {
+        "HRBP": 1
+      },
+      "evidence": {
+        "PAP": 2
+      },
+      "reference": 0.06058028471298704,
+      "independent": false,
+      "error": 1.290455658997658e-9,
+      "results": {
+        "ve": {
+          "value": 0.06058028471298704,
+          "mul": 1791,
+          "add": 889,
+          "peak": 144,
+          "steps": 35,
+          "ms": 4
+        },
+        "pruned": {
+          "value": 0.0605802860034427,
+          "mul": 1008,
+          "add": 543,
+          "peak": 108,
+          "steps": 20,
+          "ms": 2
+        },
+        "pair": {
+          "value": 0.060580286003442695,
+          "mul": 7320,
+          "add": 5979,
+          "peak": 1944,
+          "steps": 21,
+          "ms": 13
+        }
+      }
+    },
+    {
+      "net": "alarm",
+      "id": 5,
+      "target": {
+        "CVP": 2,
+        "ANAPHYLAXIS": 1
+      },
+      "evidence": {
+        "HRSAT": 1
+      },
+      "reference": 0.15295440500952065,
+      "independent": false,
+      "error": 5.700301342059788e-12,
+      "results": {
+        "ve": {
+          "value": 0.15295440500952065,
+          "mul": 1956,
+          "add": 948,
+          "peak": 144,
+          "steps": 34,
+          "ms": 4
+        },
+        "pruned": {
+          "value": 0.15295440501522095,
+          "mul": 957,
+          "add": 506,
+          "peak": 108,
+          "steps": 22,
+          "ms": 2
+        },
+        "pair": {
+          "value": 0.15295440501522095,
+          "mul": 7168,
+          "add": 5889,
+          "peak": 1728,
+          "steps": 24,
+          "ms": 15
+        }
+      }
+    },
+    {
+      "net": "alarm",
+      "id": 6,
+      "target": {
+        "KINKEDTUBE": 1
+      },
+      "evidence": {
+        "HRSAT": 2,
+        "PAP": 1
+      },
+      "reference": 0.958385174894339,
+      "independent": false,
+      "error": 1.155653350792818e-11,
+      "results": {
+        "ve": {
+          "value": 0.958385174894339,
+          "mul": 1361,
+          "add": 800,
+          "peak": 144,
+          "steps": 34,
+          "ms": 5
+        },
+        "pruned": {
+          "value": 0.9583851749058956,
+          "mul": 791,
+          "add": 476,
+          "peak": 108,
+          "steps": 19,
+          "ms": 1
+        },
+        "pair": {
+          "value": 0.9583851749058956,
+          "mul": 5450,
+          "add": 4425,
+          "peak": 1728,
+          "steps": 21,
+          "ms": 11
+        }
+      }
+    },
+    {
+      "net": "alarm",
+      "id": 7,
+      "target": {
+        "DISCONNECT": 0,
+        "PVSAT": 0
+      },
+      "evidence": {
+        "PAP": 2,
+        "BP": 0
+      },
+      "reference": 0.04449530339499317,
+      "independent": false,
+      "error": 1.7019670395246322e-11,
+      "results": {
+        "ve": {
+          "value": 0.04449530339499317,
+          "mul": 2321,
+          "add": 1038,
+          "peak": 288,
+          "steps": 33,
+          "ms": 4
+        },
+        "pruned": {
+          "value": 0.0444953033779735,
+          "mul": 1028,
+          "add": 584,
+          "peak": 108,
+          "steps": 21,
+          "ms": 3
+        },
+        "pair": {
+          "value": 0.04449530337797352,
+          "mul": 2787,
+          "add": 2053,
+          "peak": 432,
+          "steps": 24,
+          "ms": 7
+        }
+      }
+    },
+    {
+      "net": "alarm",
+      "id": 8,
+      "target": {
+        "TPR": 0
+      },
+      "evidence": {
+        "VENTLUNG": 3
+      },
+      "reference": 0.3068000002978527,
+      "independent": false,
+      "error": 2.9785268695903255e-10,
+      "results": {
+        "ve": {
+          "value": 0.3068000002978527,
+          "mul": 1470,
+          "add": 614,
+          "peak": 108,
+          "steps": 35,
+          "ms": 4
+        },
+        "pruned": {
+          "value": 0.3068,
+          "mul": 105,
+          "add": 62,
+          "peak": 32,
+          "steps": 7,
+          "ms": 0
+        },
+        "pair": {
+          "value": 0.3068000000000001,
+          "mul": 262,
+          "add": 167,
+          "peak": 96,
+          "steps": 8,
+          "ms": 1
+        }
+      }
+    },
+    {
+      "net": "alarm",
+      "id": 9,
+      "target": {
+        "PULMEMBOLUS": 1,
+        "CO": 2
+      },
+      "evidence": {
+        "LVEDVOLUME": 2
+      },
+      "reference": 0.4524949298531849,
+      "independent": false,
+      "error": 2.7145792835803206e-9,
+      "results": {
+        "ve": {
+          "value": 0.4524949298531849,
+          "mul": 2163,
+          "add": 1051,
+          "peak": 216,
+          "steps": 34,
+          "ms": 5
+        },
+        "pruned": {
+          "value": 0.4524949271386057,
+          "mul": 861,
+          "add": 496,
+          "peak": 108,
+          "steps": 21,
+          "ms": 2
+        },
+        "pair": {
+          "value": 0.4524949271386056,
+          "mul": 3732,
+          "add": 2920,
+          "peak": 768,
+          "steps": 23,
+          "ms": 9
+        }
+      }
+    },
+    {
+      "net": "alarm",
+      "id": 10,
+      "target": {
+        "PULMEMBOLUS": 1
+      },
+      "evidence": {
+        "HRSAT": 1,
+        "FIO2": 1
+      },
+      "reference": 0.9899531107654034,
+      "independent": false,
+      "error": 4.856004487407972e-12,
+      "results": {
+        "ve": {
+          "value": 0.9899531107654034,
+          "mul": 1218,
+          "add": 751,
+          "peak": 108,
+          "steps": 34,
+          "ms": 5
+        },
+        "pruned": {
+          "value": 0.9899531107702594,
+          "mul": 769,
+          "add": 439,
+          "peak": 108,
+          "steps": 18,
+          "ms": 2
+        },
+        "pair": {
+          "value": 0.9899531107702594,
+          "mul": 6831,
+          "add": 5568,
+          "peak": 2304,
+          "steps": 20,
+          "ms": 13
+        }
+      }
+    },
+    {
+      "net": "alarm",
+      "id": 11,
+      "target": {
+        "PRESS": 1,
+        "PCWP": 0
+      },
+      "evidence": {
+        "HRBP": 0,
+        "PVSAT": 2
+      },
+      "reference": 0.031517699315511176,
+      "independent": false,
+      "error": 2.7568225480223418e-14,
+      "results": {
+        "ve": {
+          "value": 0.031517699315511176,
+          "mul": 2822,
+          "add": 1258,
+          "peak": 288,
+          "steps": 33,
+          "ms": 5
+        },
+        "pruned": {
+          "value": 0.03151769931548363,
+          "mul": 839,
+          "add": 421,
+          "peak": 108,
+          "steps": 22,
+          "ms": 2
+        },
+        "pair": {
+          "value": 0.03151769931548361,
+          "mul": 5056,
+          "add": 3803,
+          "peak": 1728,
+          "steps": 25,
+          "ms": 10
+        }
+      }
+    },
+    {
+      "net": "alarm",
+      "id": 12,
+      "target": {
+        "STROKEVOLUME": 2
+      },
+      "evidence": {
+        "KINKEDTUBE": 1
+      },
+      "reference": 0.04040000000000001,
+      "independent": false,
+      "error": 6.938893903907228e-18,
+      "results": {
+        "ve": {
+          "value": 0.04040000000000001,
+          "mul": 1653,
+          "add": 815,
+          "peak": 144,
+          "steps": 35,
+          "ms": 3
+        },
+        "pruned": {
+          "value": 0.040400000000000005,
+          "mul": 21,
+          "add": 9,
+          "peak": 12,
+          "steps": 2,
+          "ms": 0
+        },
+        "pair": {
+          "value": 0.040400000000000005,
+          "mul": 18,
+          "add": 9,
+          "peak": 12,
+          "steps": 3,
+          "ms": 0
+        }
+      }
+    },
+    {
+      "net": "alarm",
+      "id": 13,
+      "target": {
+        "ERRCAUTER": 1,
+        "VENTTUBE": 2
+      },
+      "evidence": {
+        "MINVOLSET": 0
+      },
+      "reference": 0.009864000062389867,
+      "independent": false,
+      "error": 6.238986584305994e-11,
+      "results": {
+        "ve": {
+          "value": 0.009864000062389867,
+          "mul": 2202,
+          "add": 1132,
+          "peak": 288,
+          "steps": 34,
+          "ms": 4
+        },
+        "pruned": {
+          "value": 0.009864000000000003,
+          "mul": 64,
+          "add": 28,
+          "peak": 32,
+          "steps": 2,
+          "ms": 0
+        },
+        "pair": {
+          "value": 0.009864000000000001,
+          "mul": 86,
+          "add": 56,
+          "peak": 64,
+          "steps": 4,
+          "ms": 0
+        }
+      }
+    },
+    {
+      "net": "alarm",
+      "id": 14,
+      "target": {
+        "HREKG": 1
+      },
+      "evidence": {
+        "PCWP": 1,
+        "PRESS": 1
+      },
+      "reference": 0.09884072974925011,
+      "independent": false,
+      "error": 7.469493634726376e-10,
+      "results": {
+        "ve": {
+          "value": 0.09884072974925011,
+          "mul": 1791,
+          "add": 815,
+          "peak": 144,
+          "steps": 34,
+          "ms": 4
+        },
+        "pruned": {
+          "value": 0.09884073049619947,
+          "mul": 1115,
+          "add": 554,
+          "peak": 108,
+          "steps": 23,
+          "ms": 2
+        },
+        "pair": {
+          "value": 0.09884073049619944,
+          "mul": 4701,
+          "add": 3588,
+          "peak": 864,
+          "steps": 25,
+          "ms": 10
+        }
+      }
+    },
+    {
+      "net": "alarm",
+      "id": 15,
+      "target": {
+        "VENTLUNG": 0,
+        "ERRLOWOUTPUT": 0
+      },
+      "evidence": {
+        "LVEDVOLUME": 1,
+        "DISCONNECT": 1
+      },
+      "reference": 0.03924302469212205,
+      "independent": false,
+      "error": 3.612203591796259e-11,
+      "results": {
+        "ve": {
+          "value": 0.03924302469212205,
+          "mul": 1884,
+          "add": 916,
+          "peak": 144,
+          "steps": 33,
+          "ms": 3
+        },
+        "pruned": {
+          "value": 0.03924302465600001,
+          "mul": 202,
+          "add": 115,
+          "peak": 96,
+          "steps": 7,
+          "ms": 1
+        },
+        "pair": {
+          "value": 0.03924302465600001,
+          "mul": 347,
+          "add": 247,
+          "peak": 192,
+          "steps": 10,
+          "ms": 0
+        }
+      }
+    },
+    {
+      "net": "alarm",
+      "id": 16,
+      "target": {
+        "STROKEVOLUME": 1
+      },
+      "evidence": {
+        "HR": 2
+      },
+      "reference": 0.7787999999999999,
+      "independent": false,
+      "error": 0,
+      "results": {
+        "ve": {
+          "value": 0.7787999999999999,
+          "mul": 1737,
+          "add": 859,
+          "peak": 144,
+          "steps": 35,
+          "ms": 4
+        },
+        "pruned": {
+          "value": 0.7787999999999999,
+          "mul": 858,
+          "add": 443,
+          "peak": 108,
+          "steps": 20,
+          "ms": 2
+        },
+        "pair": {
+          "value": 0.7787999999999999,
+          "mul": 6803,
+          "add": 5588,
+          "peak": 1728,
+          "steps": 21,
+          "ms": 12
+        }
+      }
+    },
+    {
+      "net": "alarm",
+      "id": 17,
+      "target": {
+        "VENTLUNG": 0,
+        "PCWP": 0
+      },
+      "evidence": {
+        "VENTMACH": 1
+      },
+      "reference": 0.04305169633358924,
+      "independent": false,
+      "error": 1.4538924231199957e-10,
+      "results": {
+        "ve": {
+          "value": 0.04305169633358924,
+          "mul": 2252,
+          "add": 1068,
+          "peak": 162,
+          "steps": 34,
+          "ms": 5
+        },
+        "pruned": {
+          "value": 0.0430516961882,
+          "mul": 206,
+          "add": 113,
+          "peak": 96,
+          "steps": 8,
+          "ms": 0
+        },
+        "pair": {
+          "value": 0.0430516961882,
+          "mul": 557,
+          "add": 406,
+          "peak": 288,
+          "steps": 10,
+          "ms": 1
+        }
+      }
+    },
+    {
+      "net": "alarm",
+      "id": 18,
+      "target": {
+        "FIO2": 1
+      },
+      "evidence": {
+        "INSUFFANESTH": 1,
+        "MINVOLSET": 1
+      },
+      "reference": 0.9499999999975883,
+      "independent": false,
+      "error": 2.4117374763932276e-12,
+      "results": {
+        "ve": {
+          "value": 0.9499999999975883,
+          "mul": 1434,
+          "add": 736,
+          "peak": 144,
+          "steps": 34,
+          "ms": 6
+        },
+        "pruned": {
+          "value": 0.9500000000000001,
+          "mul": 4,
+          "add": 0,
+          "peak": 2,
+          "steps": 0,
+          "ms": 0
+        },
+        "pair": {
+          "value": 0.9500000000000001,
+          "mul": 3,
+          "add": 0,
+          "peak": 2,
+          "steps": 2,
+          "ms": 0
+        }
+      }
+    },
+    {
+      "net": "alarm",
+      "id": 19,
+      "target": {
+        "VENTTUBE": 0,
+        "CATECHOL": 1
+      },
+      "evidence": {
+        "LVFAILURE": 1,
+        "FIO2": 1
+      },
+      "reference": 0.15169432812618336,
+      "independent": false,
+      "error": 3.682609217570132e-10,
+      "results": {
+        "ve": {
+          "value": 0.15169432812618336,
+          "mul": 2045,
+          "add": 1048,
+          "peak": 288,
+          "steps": 33,
+          "ms": 7
+        },
+        "pruned": {
+          "value": 0.15169432775792252,
+          "mul": 954,
+          "add": 538,
+          "peak": 108,
+          "steps": 15,
+          "ms": 2
+        },
+        "pair": {
+          "value": 0.15169432775792244,
+          "mul": 5869,
+          "add": 4634,
+          "peak": 2592,
+          "steps": 18,
+          "ms": 11
+        }
+      }
+    },
+    {
+      "net": "alarm",
+      "id": 20,
+      "target": {
+        "MINVOLSET": 1
+      },
+      "evidence": {
+        "HYPOVOLEMIA": 1
+      },
+      "reference": 0.9000000003055174,
+      "independent": false,
+      "error": 3.0551750018759094e-10,
+      "results": {
+        "ve": {
+          "value": 0.9000000003055174,
+          "mul": 1439,
+          "add": 829,
+          "peak": 144,
+          "steps": 35,
+          "ms": 3
+        },
+        "pruned": {
+          "value": 0.8999999999999999,
+          "mul": 3,
+          "add": 0,
+          "peak": 3,
+          "steps": 0,
+          "ms": 0
+        },
+        "pair": {
+          "value": 0.8999999999999999,
+          "mul": 3,
+          "add": 0,
+          "peak": 3,
+          "steps": 1,
+          "ms": 0
+        }
+      }
+    },
+    {
+      "net": "alarm",
+      "id": 21,
+      "target": {
+        "SHUNT": 0,
+        "CATECHOL": 0
+      },
+      "evidence": {
+        "STROKEVOLUME": 2
+      },
+      "reference": 0.08947699174333815,
+      "independent": false,
+      "error": 1.9485180968725757e-9,
+      "results": {
+        "ve": {
+          "value": 0.08947699174333815,
+          "mul": 1472,
+          "add": 758,
+          "peak": 108,
+          "steps": 34,
+          "ms": 5
+        },
+        "pruned": {
+          "value": 0.08947699369185624,
+          "mul": 766,
+          "add": 420,
+          "peak": 108,
+          "steps": 18,
+          "ms": 2
+        },
+        "pair": {
+          "value": 0.08947699369185623,
+          "mul": 34611,
+          "add": 29365,
+          "peak": 15552,
+          "steps": 20,
+          "ms": 87
+        }
+      }
+    },
+    {
+      "net": "alarm",
+      "id": 22,
+      "target": {
+        "PCWP": 1
+      },
+      "evidence": {
+        "LVEDVOLUME": 0,
+        "DISCONNECT": 0
+      },
+      "reference": 0.04,
+      "independent": false,
+      "error": 6.938893903907228e-18,
+      "results": {
+        "ve": {
+          "value": 0.04,
+          "mul": 1432,
+          "add": 783,
+          "peak": 144,
+          "steps": 34,
+          "ms": 3
+        },
+        "pruned": {
+          "value": 0.04000000000000001,
+          "mul": 12,
+          "add": 3,
+          "peak": 4,
+          "steps": 2,
+          "ms": 0
+        },
+        "pair": {
+          "value": 0.04000000000000001,
+          "mul": 11,
+          "add": 3,
+          "peak": 4,
+          "steps": 4,
+          "ms": 0
+        }
+      }
+    },
+    {
+      "net": "alarm",
+      "id": 23,
+      "target": {
+        "INTUBATION": 0,
+        "DISCONNECT": 0
+      },
+      "evidence": {
+        "STROKEVOLUME": 1,
+        "PVSAT": 1
+      },
+      "reference": 0.17023871087943032,
+      "independent": false,
+      "error": 2.603920412624916e-10,
+      "results": {
+        "ve": {
+          "value": 0.17023871087943032,
+          "mul": 1220,
+          "add": 698,
+          "peak": 144,
+          "steps": 33,
+          "ms": 3
+        },
+        "pruned": {
+          "value": 0.17023871113982234,
+          "mul": 292,
+          "add": 177,
+          "peak": 96,
+          "steps": 9,
+          "ms": 1
+        },
+        "pair": {
+          "value": 0.17023871113982236,
+          "mul": 600,
+          "add": 421,
+          "peak": 192,
+          "steps": 12,
+          "ms": 1
+        }
+      }
+    },
+    {
+      "net": "insurance",
+      "id": 0,
+      "target": {
+        "MedCost": 1
+      },
+      "evidence": {
+        "ThisCarCost": 0
+      },
+      "reference": 0.005097053115846267,
+      "independent": false,
+      "error": 2.3336627769099394e-13,
+      "results": {
+        "ve": {
+          "value": 0.005097053115846267,
+          "mul": 102656,
+          "add": 35084,
+          "peak": 9600,
+          "steps": 25,
+          "ms": 108
+        },
+        "pruned": {
+          "value": 0.005097053116079634,
+          "mul": 79460,
+          "add": 34984,
+          "peak": 9600,
+          "steps": 19,
+          "ms": 71
+        },
+        "pair": {
+          "value": 0.005097053116079631,
+          "mul": 371620,
+          "add": 341308,
+          "peak": 184320,
+          "steps": 20,
+          "ms": 709
+        }
+      }
+    },
+    {
+      "net": "insurance",
+      "id": 1,
+      "target": {
+        "OtherCarCost": 3,
+        "MakeModel": 3
+      },
+      "evidence": {
+        "SocioEcon": 3
+      },
+      "reference": 0.000004491842687138014,
+      "independent": false,
+      "error": 2.541098841762901e-21,
+      "results": {
+        "ve": {
+          "value": 0.000004491842687138014,
+          "mul": 47828,
+          "add": 22664,
+          "peak": 7200,
+          "steps": 24,
+          "ms": 50
+        },
+        "pruned": {
+          "value": 0.000004491842687138017,
+          "mul": 2100,
+          "add": 1088,
+          "peak": 480,
+          "steps": 10,
+          "ms": 3
+        },
+        "pair": {
+          "value": 0.000004491842687138016,
+          "mul": 4655,
+          "add": 3620,
+          "peak": 1440,
+          "steps": 12,
+          "ms": 7
+        }
+      }
+    },
+    {
+      "net": "insurance",
+      "id": 2,
+      "target": {
+        "MedCost": 2
+      },
+      "evidence": {
+        "Cushioning": 2,
+        "AntiTheft": 0
+      },
+      "reference": 0.0037983250392619465,
+      "independent": false,
+      "error": 1.2674453500616245e-13,
+      "results": {
+        "ve": {
+          "value": 0.0037983250392619465,
+          "mul": 142908,
+          "add": 93634,
+          "peak": 51200,
+          "steps": 24,
+          "ms": 195
+        },
+        "pruned": {
+          "value": 0.0037983250391352037,
+          "mul": 3426,
+          "add": 1372,
+          "peak": 480,
+          "steps": 13,
+          "ms": 4
+        },
+        "pair": {
+          "value": 0.003798325039135202,
+          "mul": 4128,
+          "add": 3090,
+          "peak": 1440,
+          "steps": 15,
+          "ms": 5
+        }
+      }
+    },
+    {
+      "net": "insurance",
+      "id": 3,
+      "target": {
+        "Theft": 0,
+        "ThisCarCost": 2
+      },
+      "evidence": {
+        "Cushioning": 1,
+        "Mileage": 3
+      },
+      "reference": 0.0002538416168930145,
+      "independent": false,
+      "error": 5.610746242612485e-16,
+      "results": {
+        "ve": {
+          "value": 0.0002538416168930145,
+          "mul": 50068,
+          "add": 16994,
+          "peak": 6400,
+          "steps": 23,
+          "ms": 38
+        },
+        "pruned": {
+          "value": 0.0002538416168935756,
+          "mul": 14040,
+          "add": 7066,
+          "peak": 3200,
+          "steps": 16,
+          "ms": 13
+        },
+        "pair": {
+          "value": 0.00025384161689357543,
+          "mul": 16571,
+          "add": 12992,
+          "peak": 4800,
+          "steps": 19,
+          "ms": 25
+        }
+      }
+    },
+    {
+      "net": "insurance",
+      "id": 4,
+      "target": {
+        "RuggedAuto": 1
+      },
+      "evidence": {
+        "Theft": 1
+      },
+      "reference": 0.34992782123019167,
+      "independent": false,
+      "error": 1.5304923994818864e-11,
+      "results": {
+        "ve": {
+          "value": 0.34992782123019167,
+          "mul": 33960,
+          "add": 11583,
+          "peak": 2400,
+          "steps": 25,
+          "ms": 24
+        },
+        "pruned": {
+          "value": 0.3499278212454966,
+          "mul": 3126,
+          "add": 1799,
+          "peak": 1280,
+          "steps": 9,
+          "ms": 4
+        },
+        "pair": {
+          "value": 0.3499278212454966,
+          "mul": 3852,
+          "add": 2879,
+          "peak": 1280,
+          "steps": 10,
+          "ms": 5
+        }
+      }
+    },
+    {
+      "net": "insurance",
+      "id": 5,
+      "target": {
+        "Age": 2,
+        "DrivQuality": 2
+      },
+      "evidence": {
+        "MakeModel": 2
+      },
+      "reference": 0.04915477005160235,
+      "independent": false,
+      "error": 1.6646822809107675e-12,
+      "results": {
+        "ve": {
+          "value": 0.04915477005160235,
+          "mul": 41465,
+          "add": 19439,
+          "peak": 11520,
+          "steps": 24,
+          "ms": 46
+        },
+        "pruned": {
+          "value": 0.04915477004993767,
+          "mul": 321,
+          "add": 171,
+          "peak": 108,
+          "steps": 4,
+          "ms": 0
+        },
+        "pair": {
+          "value": 0.049154770049937666,
+          "mul": 312,
+          "add": 171,
+          "peak": 108,
+          "steps": 6,
+          "ms": 0
+        }
+      }
+    },
+    {
+      "net": "insurance",
+      "id": 6,
+      "target": {
+        "DrivingSkill": 2
+      },
+      "evidence": {
+        "MakeModel": 4,
+        "Theft": 0
+      },
+      "reference": 0.1127996023168008,
+      "independent": false,
+      "error": 4.8485798709307915e-12,
+      "results": {
+        "ve": {
+          "value": 0.1127996023168008,
+          "mul": 8856,
+          "add": 3879,
+          "peak": 960,
+          "steps": 24,
+          "ms": 8
+        },
+        "pruned": {
+          "value": 0.11279960231195223,
+          "mul": 1136,
+          "add": 511,
+          "peak": 256,
+          "steps": 9,
+          "ms": 1
+        },
+        "pair": {
+          "value": 0.11279960231195228,
+          "mul": 1132,
+          "add": 607,
+          "peak": 256,
+          "steps": 11,
+          "ms": 2
+        }
+      }
+    },
+    {
+      "net": "insurance",
+      "id": 7,
+      "target": {
+        "PropCost": 1,
+        "SeniorTrain": 0
+      },
+      "evidence": {
+        "Theft": 1,
+        "DrivHist": 0
+      },
+      "reference": 0.05456342795971449,
+      "independent": false,
+      "error": 4.163336342344337e-17,
+      "results": {
+        "ve": {
+          "value": 0.05456342795971449,
+          "mul": 46080,
+          "add": 17224,
+          "peak": 3600,
+          "steps": 23,
+          "ms": 35
+        },
+        "pruned": {
+          "value": 0.05456342795971451,
+          "mul": 31392,
+          "add": 14284,
+          "peak": 4800,
+          "steps": 17,
+          "ms": 27
+        },
+        "pair": {
+          "value": 0.054563427959714535,
+          "mul": 189876,
+          "add": 174968,
+          "peak": 76800,
+          "steps": 20,
+          "ms": 328
+        }
+      }
+    },
+    {
+      "net": "insurance",
+      "id": 8,
+      "target": {
+        "Mileage": 0
+      },
+      "evidence": {
+        "MedCost": 3
+      },
+      "reference": 0.034228656259205285,
+      "independent": false,
+      "error": 2.846334279382745e-14,
+      "results": {
+        "ve": {
+          "value": 0.034228656259205285,
+          "mul": 220980,
+          "add": 63508,
+          "peak": 38400,
+          "steps": 25,
+          "ms": 169
+        },
+        "pruned": {
+          "value": 0.03422865625923375,
+          "mul": 3880,
+          "add": 1846,
+          "peak": 480,
+          "steps": 13,
+          "ms": 3
+        },
+        "pair": {
+          "value": 0.03422865625923374,
+          "mul": 48724,
+          "add": 41108,
+          "peak": 34560,
+          "steps": 14,
+          "ms": 82
+        }
+      }
+    },
+    {
+      "net": "insurance",
+      "id": 9,
+      "target": {
+        "CarValue": 3,
+        "ILiCost": 2
+      },
+      "evidence": {
+        "RiskAversion": 3
+      },
+      "reference": 0.000397976099433523,
+      "independent": false,
+      "error": 6.696520508248094e-15,
+      "results": {
+        "ve": {
+          "value": 0.000397976099433523,
+          "mul": 55592,
+          "add": 15497,
+          "peak": 7200,
+          "steps": 24,
+          "ms": 34
+        },
+        "pruned": {
+          "value": 0.0003979760994268265,
+          "mul": 3177,
+          "add": 2009,
+          "peak": 960,
+          "steps": 10,
+          "ms": 4
+        },
+        "pair": {
+          "value": 0.00039797609942682655,
+          "mul": 2875,
+          "add": 2267,
+          "peak": 960,
+          "steps": 12,
+          "ms": 3
+        }
+      }
+    },
+    {
+      "net": "insurance",
+      "id": 10,
+      "target": {
+        "CarValue": 4
+      },
+      "evidence": {
+        "MakeModel": 2,
+        "SeniorTrain": 1
+      },
+      "reference": 0,
+      "independent": false,
+      "error": 0,
+      "results": {
+        "ve": {
+          "value": 0,
+          "mul": 51880,
+          "add": 20847,
+          "peak": 15360,
+          "steps": 24,
+          "ms": 45
+        },
+        "pruned": {
+          "value": 0,
+          "mul": 258,
+          "add": 97,
+          "peak": 48,
+          "steps": 5,
+          "ms": 0
+        },
+        "pair": {
+          "value": 0,
+          "mul": 222,
+          "add": 97,
+          "peak": 48,
+          "steps": 7,
+          "ms": 0
+        }
+      }
+    },
+    {
+      "net": "insurance",
+      "id": 11,
+      "target": {
+        "AntiTheft": 0,
+        "Age": 0
+      },
+      "evidence": {
+        "RuggedAuto": 0,
+        "ThisCarCost": 3
+      },
+      "reference": 0.08572520854692925,
+      "independent": false,
+      "error": 1.249000902703301e-16,
+      "results": {
+        "ve": {
+          "value": 0.08572520854692925,
+          "mul": 53614,
+          "add": 20562,
+          "peak": 9600,
+          "steps": 23,
+          "ms": 42
+        },
+        "pruned": {
+          "value": 0.08572520854692925,
+          "mul": 39442,
+          "add": 19942,
+          "peak": 9600,
+          "steps": 14,
+          "ms": 38
+        },
+        "pair": {
+          "value": 0.08572520854692912,
+          "mul": 47380,
+          "add": 40806,
+          "peak": 30720,
+          "steps": 17,
+          "ms": 73
+        }
+      }
+    },
+    {
+      "net": "insurance",
+      "id": 12,
+      "target": {
+        "VehicleYear": 1
+      },
+      "evidence": {
+        "DrivingSkill": 1
+      },
+      "reference": 0.6520804698859983,
+      "independent": false,
+      "error": 1.2643219804431283e-12,
+      "results": {
+        "ve": {
+          "value": 0.6520804698859983,
+          "mul": 56240,
+          "add": 23550,
+          "peak": 9600,
+          "steps": 25,
+          "ms": 51
+        },
+        "pruned": {
+          "value": 0.652080469884734,
+          "mul": 200,
+          "add": 74,
+          "peak": 48,
+          "steps": 4,
+          "ms": 0
+        },
+        "pair": {
+          "value": 0.652080469884734,
+          "mul": 318,
+          "add": 142,
+          "peak": 96,
+          "steps": 5,
+          "ms": 1
+        }
+      }
+    },
+    {
+      "net": "insurance",
+      "id": 13,
+      "target": {
+        "Accident": 3,
+        "OtherCar": 1
+      },
+      "evidence": {
+        "OtherCarCost": 0
+      },
+      "reference": 0.006429508960068958,
+      "independent": false,
+      "error": 2.6020852139652106e-18,
+      "results": {
+        "ve": {
+          "value": 0.006429508960068958,
+          "mul": 196376,
+          "add": 45664,
+          "peak": 19200,
+          "steps": 24,
+          "ms": 122
+        },
+        "pruned": {
+          "value": 0.0064295089600689605,
+          "mul": 2588,
+          "add": 1248,
+          "peak": 480,
+          "steps": 11,
+          "ms": 3
+        },
+        "pair": {
+          "value": 0.006429508960068959,
+          "mul": 3396,
+          "add": 2440,
+          "peak": 960,
+          "steps": 13,
+          "ms": 5
+        }
+      }
+    },
+    {
+      "net": "insurance",
+      "id": 14,
+      "target": {
+        "RuggedAuto": 1
+      },
+      "evidence": {
+        "Age": 1,
+        "AntiTheft": 0
+      },
+      "reference": 0.3908682494726747,
+      "independent": false,
+      "error": 1.430427998272421e-11,
+      "results": {
+        "ve": {
+          "value": 0.3908682494726747,
+          "mul": 28191,
+          "add": 9685,
+          "peak": 3200,
+          "steps": 24,
+          "ms": 21
+        },
+        "pruned": {
+          "value": 0.39086824948697896,
+          "mul": 553,
+          "add": 177,
+          "peak": 160,
+          "steps": 4,
+          "ms": 0
+        },
+        "pair": {
+          "value": 0.39086824948697896,
+          "mul": 258,
+          "add": 177,
+          "peak": 160,
+          "steps": 6,
+          "ms": 1
+        }
+      }
+    },
+    {
+      "net": "insurance",
+      "id": 15,
+      "target": {
+        "MedCost": 0,
+        "ThisCarDam": 0
+      },
+      "evidence": {
+        "RiskAversion": 2,
+        "PropCost": 2
+      },
+      "reference": 0.011351696059368168,
+      "independent": false,
+      "error": 1.734723475976807e-18,
+      "results": {
+        "ve": {
+          "value": 0.011351696059368168,
+          "mul": 193976,
+          "add": 42261,
+          "peak": 28800,
+          "steps": 23,
+          "ms": 104
+        },
+        "pruned": {
+          "value": 0.011351696059368168,
+          "mul": 161245,
+          "add": 42227,
+          "peak": 28800,
+          "steps": 19,
+          "ms": 98
+        },
+        "pair": {
+          "value": 0.01135169605936817,
+          "mul": 169075,
+          "add": 156059,
+          "peak": 92160,
+          "steps": 22,
+          "ms": 288
+        }
+      }
+    },
+    {
+      "net": "insurance",
+      "id": 16,
+      "target": {
+        "VehicleYear": 1
+      },
+      "evidence": {
+        "ILiCost": 3
+      },
+      "reference": 0.7085674410520805,
+      "independent": false,
+      "error": 7.771561172376096e-16,
+      "results": {
+        "ve": {
+          "value": 0.7085674410520805,
+          "mul": 137624,
+          "add": 41442,
+          "peak": 28800,
+          "steps": 25,
+          "ms": 97
+        },
+        "pruned": {
+          "value": 0.7085674410520797,
+          "mul": 1464,
+          "add": 802,
+          "peak": 480,
+          "steps": 10,
+          "ms": 2
+        },
+        "pair": {
+          "value": 0.7085674410520797,
+          "mul": 1372,
+          "add": 898,
+          "peak": 480,
+          "steps": 11,
+          "ms": 2
+        }
+      }
+    },
+    {
+      "net": "insurance",
+      "id": 17,
+      "target": {
+        "OtherCar": 0,
+        "Age": 0
+      },
+      "evidence": {
+        "OtherCarCost": 1
+      },
+      "reference": 0.2087974419851577,
+      "independent": false,
+      "error": 8.326672684688674e-17,
+      "results": {
+        "ve": {
+          "value": 0.2087974419851577,
+          "mul": 50334,
+          "add": 27078,
+          "peak": 9600,
+          "steps": 24,
+          "ms": 52
+        },
+        "pruned": {
+          "value": 0.20879744198515768,
+          "mul": 1704,
+          "add": 1110,
+          "peak": 480,
+          "steps": 11,
+          "ms": 2
+        },
+        "pair": {
+          "value": 0.20879744198515762,
+          "mul": 2112,
+          "add": 1338,
+          "peak": 480,
+          "steps": 13,
+          "ms": 3
+        }
+      }
+    },
+    {
+      "net": "insurance",
+      "id": 18,
+      "target": {
+        "SeniorTrain": 1
+      },
+      "evidence": {
+        "MakeModel": 3,
+        "OtherCarCost": 1
+      },
+      "reference": 0.9514838911953204,
+      "independent": false,
+      "error": 0,
+      "results": {
+        "ve": {
+          "value": 0.9514838911953204,
+          "mul": 17280,
+          "add": 7062,
+          "peak": 2880,
+          "steps": 24,
+          "ms": 14
+        },
+        "pruned": {
+          "value": 0.9514838911953204,
+          "mul": 828,
+          "add": 356,
+          "peak": 96,
+          "steps": 10,
+          "ms": 1
+        },
+        "pair": {
+          "value": 0.9514838911953204,
+          "mul": 1256,
+          "add": 808,
+          "peak": 288,
+          "steps": 12,
+          "ms": 2
+        }
+      }
+    },
+    {
+      "net": "insurance",
+      "id": 19,
+      "target": {
+        "OtherCar": 0,
+        "Airbag": 1
+      },
+      "evidence": {
+        "RiskAversion": 2,
+        "SeniorTrain": 1
+      },
+      "reference": 0.36944999410428864,
+      "independent": false,
+      "error": 2.0606294448555218e-12,
+      "results": {
+        "ve": {
+          "value": 0.36944999410428864,
+          "mul": 29814,
+          "add": 15916,
+          "peak": 7200,
+          "steps": 23,
+          "ms": 28
+        },
+        "pruned": {
+          "value": 0.369449994102228,
+          "mul": 164,
+          "add": 92,
+          "peak": 80,
+          "steps": 4,
+          "ms": 0
+        },
+        "pair": {
+          "value": 0.369449994102228,
+          "mul": 163,
+          "add": 100,
+          "peak": 80,
+          "steps": 7,
+          "ms": 0
+        }
+      }
+    },
+    {
+      "net": "insurance",
+      "id": 20,
+      "target": {
+        "PropCost": 1
+      },
+      "evidence": {
+        "SocioEcon": 3
+      },
+      "reference": 0.2704783595730255,
+      "independent": false,
+      "error": 5.551115123125783e-17,
+      "results": {
+        "ve": {
+          "value": 0.2704783595730255,
+          "mul": 38900,
+          "add": 22248,
+          "peak": 7200,
+          "steps": 25,
+          "ms": 42
+        },
+        "pruned": {
+          "value": 0.2704783595730255,
+          "mul": 19780,
+          "add": 10696,
+          "peak": 3840,
+          "steps": 18,
+          "ms": 24
+        },
+        "pair": {
+          "value": 0.2704783595730256,
+          "mul": 181567,
+          "add": 165744,
+          "peak": 115200,
+          "steps": 19,
+          "ms": 306
+        }
+      }
+    },
+    {
+      "net": "insurance",
+      "id": 21,
+      "target": {
+        "CarValue": 0,
+        "Airbag": 0
+      },
+      "evidence": {
+        "VehicleYear": 1
+      },
+      "reference": 0.06955898695639928,
+      "independent": false,
+      "error": 5.025702076721927e-13,
+      "results": {
+        "ve": {
+          "value": 0.06955898695639928,
+          "mul": 121288,
+          "add": 36826,
+          "peak": 28800,
+          "steps": 24,
+          "ms": 91
+        },
+        "pruned": {
+          "value": 0.06955898695690185,
+          "mul": 456,
+          "add": 222,
+          "peak": 100,
+          "steps": 5,
+          "ms": 0
+        },
+        "pair": {
+          "value": 0.06955898695690184,
+          "mul": 468,
+          "add": 297,
+          "peak": 200,
+          "steps": 7,
+          "ms": 1
+        }
+      }
+    },
+    {
+      "net": "insurance",
+      "id": 22,
+      "target": {
+        "SocioEcon": 1
+      },
+      "evidence": {
+        "RiskAversion": 0,
+        "PropCost": 0
+      },
+      "reference": 0.3701047580677355,
+      "independent": false,
+      "error": 5.551115123125783e-17,
+      "results": {
+        "ve": {
+          "value": 0.3701047580677355,
+          "mul": 42964,
+          "add": 15417,
+          "peak": 7200,
+          "steps": 24,
+          "ms": 31
+        },
+        "pruned": {
+          "value": 0.37010475806773546,
+          "mul": 30017,
+          "add": 18167,
+          "peak": 12800,
+          "steps": 17,
+          "ms": 33
+        },
+        "pair": {
+          "value": 0.3701047580677355,
+          "mul": 23983,
+          "add": 19775,
+          "peak": 9600,
+          "steps": 19,
+          "ms": 37
+        }
+      }
+    },
+    {
+      "net": "insurance",
+      "id": 23,
+      "target": {
+        "AntiTheft": 0,
+        "PropCost": 1
+      },
+      "evidence": {
+        "VehicleYear": 0,
+        "SeniorTrain": 1
+      },
+      "reference": 0.13432610973514814,
+      "independent": false,
+      "error": 0,
+      "results": {
+        "ve": {
+          "value": 0.13432610973514814,
+          "mul": 66944,
+          "add": 20336,
+          "peak": 4800,
+          "steps": 23,
+          "ms": 51
+        },
+        "pruned": {
+          "value": 0.13432610973514814,
+          "mul": 34652,
+          "add": 14816,
+          "peak": 4800,
+          "steps": 16,
+          "ms": 29
+        },
+        "pair": {
+          "value": 0.13432610973514814,
+          "mul": 40563,
+          "add": 35232,
+          "peak": 19200,
+          "steps": 19,
+          "ms": 60
+        }
+      }
+    }
+  ],
+  "failures": [
+    {
+      "net": "alarm",
+      "id": 2,
+      "error": 1.1321255044549616e-10
+    },
+    {
+      "net": "alarm",
+      "id": 4,
+      "error": 1.290455658997658e-9
+    },
+    {
+      "net": "alarm",
+      "id": 8,
+      "error": 2.9785268695903255e-10
+    },
+    {
+      "net": "alarm",
+      "id": 9,
+      "error": 2.7145792835803206e-9
+    },
+    {
+      "net": "alarm",
+      "id": 14,
+      "error": 7.469493634726376e-10
+    },
+    {
+      "net": "alarm",
+      "id": 17,
+      "error": 1.4538924231199957e-10
+    },
+    {
+      "net": "alarm",
+      "id": 19,
+      "error": 3.682609217570132e-10
+    },
+    {
+      "net": "alarm",
+      "id": 20,
+      "error": 3.0551750018759094e-10
+    },
+    {
+      "net": "alarm",
+      "id": 21,
+      "error": 1.9485180968725757e-9
+    },
+    {
+      "net": "alarm",
+      "id": 23,
+      "error": 2.603920412624916e-10
+    }
+  ],
+  "summary": {
+    "ve": {
+      "queries": 96,
+      "mul": 1902970,
+      "add": 679003,
+      "peak": 51200,
+      "ms": 1651
+    },
+    "pruned": {
+      "queries": 96,
+      "mul": 456627,
+      "add": 185674,
+      "peak": 28800,
+      "ms": 401
+    },
+    "pair": {
+      "queries": 96,
+      "mul": 1232186,
+      "add": 1099293,
+      "peak": 184320,
+      "ms": 2191
+    }
+  },
+  "wallMs": 4263
+}
