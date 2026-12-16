@@ -87,3 +87,6 @@ See `research/V09_EVIDENCE_ARCHITECTURE.md`: evidence, partial mechanisms, revoc
 
 ## v0.9 evidence architecture headroom
 See `research/V09_EVIDENCE_ARCHITECTURE_HEADROOM.md`: ABCI reported 120s per utility evaluation and 1200s estimated design phase (20 nodes, 500 observations, CPU); ArCO-GP, CAASL and GO-CBED already attack the bottleneck. CAASL training budget 216 A100 GPU-hours/model; no all-in matched timing. Blackwell equivalence is prior art. No 100x evidence.
+
+## v0.9 constructive inference
+See `research/V09_CONSTRUCTIVE_INFERENCE.md`: Abrupt-SINDy, LS-CS, FlashMeta, SemFix, AI Feynman, sparse interpolation, Getafix, learned abstractions and AMURTH. Single-monomial residual 25-probe example is already tractable for classical controls; correlated-input counterexample demonstrates nonidentifiability. No matched 100x evidence.
