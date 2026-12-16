@@ -113,3 +113,6 @@ Decision: close technical smoke, no more repeats/tuning on known sinh fixture. P
 
 ## Latest: v0.9 architecture headroom audit
 `research/V09_EVIDENCE_ARCHITECTURE_HEADROOM.md`: NO_GO_IMPLEMENTATION at present. Old ABCI bottleneck is real but modern amortized/goal-oriented baselines already bypass online nested simulation. No qualified lifelong shift benchmark or measured residual 100x gap. No run or dependency changes. Preserve architecture as organizational hypothesis. Next research action: constructive error-driven mechanism inference, against inverse problems, incremental identification, constraint propagation and CEGIS, with same-information cost bound before any code.
+
+## Latest: constructive inference screen
+`research/V09_CONSTRUCTIVE_INFERENCE.md`: correction from error and reusable inference operators have close precedents. Conditional self-acquired inference operator remains a hypothesis, not a new algorithm or validated 100x candidate. No implementation or run. Stop broad synonym-by-synonym screens; next find a real external sequential model-change benchmark and measure/derive credible residual headroom vs strong incremental repair baselines. Related work alone does not disqualify combinations. A bounded falsification test need not prove 100x beforehand; claims and scaling require evidence. No hardware action yet.
