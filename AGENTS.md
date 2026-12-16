@@ -18,3 +18,6 @@ Find genuinely more compute-efficient intelligence (orders of magnitude, ultimat
 1. Add dated evidence to EXPERIMENTS.md with hypothesis, controls, setup, metrics, outcome, limitations, script/report paths and exact command.
 2. Update CURRENT_STATE.md (what is known, what remains, single next action); update DEAD_ENDS.md for rejected directions and RESEARCH.md for new papers/negative evidence; keep IDEAS.md for untested ideas.
 3. Commit source and any available sanitized evidence. Verify resulting commit/ref, disclose missing artifacts and unknowns. Do not promise future background updates. A later chat should be able to continue using this repo alone.
+
+## Research-only checkpoints
+Owner reiteration (2026-12-16): always preserve research and findings in this repository, including discarded ideas, source links, assumptions, analytical bounds, unresolved issues, and negative or inconclusive results. Do not wait until code or experiment exists. Record the next concrete action and verify the commit; no claim of novelty or background work.
