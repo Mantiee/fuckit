@@ -1,0 +1,1120 @@
+{
+  "dev": {
+    "lib": [],
+    "ms": 24370,
+    "devRows": [
+      {
+        "id": "68b16354.json",
+        "sha": "5f7e58e0634d4bc1a85a897a1a1eb3236aee15f5",
+        "solved": true,
+        "program": [
+          [
+            "grid",
+            null,
+            "flipV",
+            null
+          ]
+        ],
+        "trainError": 0,
+        "calls": 9,
+        "ms": 1
+      },
+      {
+        "id": "e26a3af2.json",
+        "sha": "a3ca80a8e015b01e7bfbc299516b90a6c0de2263",
+        "solved": false,
+        "program": [
+          [
+            "min",
+            null,
+            "paint",
+            "other"
+          ],
+          [
+            "min",
+            null,
+            "paint",
+            "near"
+          ]
+        ],
+        "trainError": 20,
+        "calls": 12000,
+        "ms": 12149
+      },
+      {
+        "id": "444801d8.json",
+        "sha": "527d29feafb6b8d316a3dd8a73d1787b155c51be",
+        "solved": false,
+        "program": [
+          [
+            "all",
+            null,
+            "fill",
+            2
+          ],
+          [
+            "color",
+            2,
+            "paint",
+            "single"
+          ]
+        ],
+        "trainError": 25,
+        "calls": 12000,
+        "ms": 913
+      },
+      {
+        "id": "868de0fa.json",
+        "sha": "2c14a0c03e79e53b924a8c70572e789e191674d0",
+        "solved": false,
+        "program": [
+          [
+            "size",
+            24,
+            "fill",
+            7
+          ],
+          [
+            "all",
+            null,
+            "fill",
+            2
+          ]
+        ],
+        "trainError": 30,
+        "calls": 12000,
+        "ms": 3519
+      },
+      {
+        "id": "7ddcd7ec.json",
+        "sha": "43f6c12703a2e06728b5f336a91e83fd61e99e0c",
+        "solved": false,
+        "program": [],
+        "trainError": 14,
+        "calls": 12000,
+        "ms": 306
+      },
+      {
+        "id": "447fd412.json",
+        "sha": "abb827a62ab0563f6d35673497fa7a4c75932f2d",
+        "solved": false,
+        "program": [
+          [
+            "size",
+            9,
+            "extend",
+            2
+          ],
+          [
+            "max",
+            null,
+            "paint",
+            1
+          ]
+        ],
+        "trainError": 41,
+        "calls": 12000,
+        "ms": 673
+      },
+      {
+        "id": "776ffc46.json",
+        "sha": "c3befd075e1ce355115f3703b5b345f10920106c",
+        "solved": false,
+        "program": [
+          [
+            "size",
+            6,
+            "paint",
+            2
+          ],
+          [
+            "size",
+            9,
+            "paint",
+            3
+          ]
+        ],
+        "trainError": 28,
+        "calls": 12000,
+        "ms": 3169
+      },
+      {
+        "id": "4093f84a.json",
+        "sha": "9298ba45dc8c0c440c67ac9fb11798c2096ba9d1",
+        "solved": false,
+        "program": [
+          [
+            "all",
+            null,
+            "moveMax",
+            "other"
+          ],
+          [
+            "all",
+            null,
+            "paint",
+            5
+          ]
+        ],
+        "trainError": 4,
+        "calls": 12000,
+        "ms": 1767
+      },
+      {
+        "id": "5521c0d9.json",
+        "sha": "1aae991e02889ed899a9eab67eec7da87ed3efaa",
+        "solved": false,
+        "program": [
+          [
+            "all",
+            null,
+            "remove",
+            null
+          ]
+        ],
+        "trainError": 84,
+        "calls": 12000,
+        "ms": 977
+      },
+      {
+        "id": "3618c87e.json",
+        "sha": "7b2810d7f230c41c3259772384df17ba08594994",
+        "solved": false,
+        "program": [
+          [
+            "min",
+            null,
+            "remove",
+            null
+          ]
+        ],
+        "trainError": 5,
+        "calls": 12000,
+        "ms": 219
+      },
+      {
+        "id": "ba26e723.json",
+        "sha": "4cad9cd34af21cafb2bcb1116b932ba02b116e78",
+        "solved": false,
+        "program": [],
+        "trainError": 44,
+        "calls": 12000,
+        "ms": 383
+      },
+      {
+        "id": "22233c11.json",
+        "sha": "ac29f2438b2459f1441233701321b32b596eed7b",
+        "solved": false,
+        "program": [],
+        "trainError": 12,
+        "calls": 12000,
+        "ms": 292
+      }
+    ],
+    "teacher": [
+      [
+        "[\"all\",\"paint\",\"slot\",\"slot\"]",
+        "[\"size\",\"paint\",\"slot\",\"slot\"]"
+      ]
+    ]
+  },
+  "calibration": {
+    "solved": 3,
+    "total": 4,
+    "wallMs": 1124
+  },
+  "heldout": {
+    "total": 12,
+    "stats": {
+      "direct2": {
+        "solved": 0,
+        "trainExact": 1,
+        "budgetHits": 10,
+        "calls": 131410,
+        "ms": 102756,
+        "maxDepth": 2
+      },
+      "direct3": {
+        "solved": 0,
+        "trainExact": 1,
+        "budgetHits": 11,
+        "calls": 132022,
+        "ms": 102549,
+        "maxDepth": 2
+      },
+      "macro2": {
+        "solved": 0,
+        "trainExact": 1,
+        "budgetHits": 10,
+        "calls": 131500,
+        "ms": 101331,
+        "maxDepth": 2
+      }
+    },
+    "identicalTeacherPredictions": 12,
+    "identicalDirectPredictions": 12,
+    "rows": [
+      {
+        "id": "e76a88a6.json",
+        "sha": "2f84c1c409ba8e32a87ac2c9492b8c549843e708",
+        "arms": {
+          "direct2": {
+            "program": [
+              [
+                "max",
+                null,
+                "paint",
+                "near"
+              ],
+              [
+                "color",
+                5,
+                "paint",
+                4
+              ]
+            ],
+            "trainError": 20,
+            "calls": 12000,
+            "attempts": 6000,
+            "budgetHit": true,
+            "ms": 1090,
+            "vocab": 596,
+            "exact": [
+              false
+            ],
+            "solved": false
+          },
+          "direct3": {
+            "program": [
+              [
+                "max",
+                null,
+                "paint",
+                "near"
+              ],
+              [
+                "color",
+                5,
+                "paint",
+                4
+              ]
+            ],
+            "trainError": 20,
+            "calls": 12000,
+            "attempts": 6000,
+            "budgetHit": true,
+            "ms": 1044,
+            "vocab": 596,
+            "exact": [
+              false
+            ],
+            "solved": false
+          },
+          "macro2": {
+            "program": [
+              [
+                "max",
+                null,
+                "paint",
+                "near"
+              ],
+              [
+                "color",
+                5,
+                "paint",
+                4
+              ]
+            ],
+            "trainError": 20,
+            "calls": 12000,
+            "attempts": 6000,
+            "budgetHit": true,
+            "ms": 1009,
+            "vocab": 596,
+            "exact": [
+              false
+            ],
+            "solved": false
+          }
+        }
+      },
+      {
+        "id": "83302e8f.json",
+        "sha": "d5abbac0b0e201d2bb8689bebe57b28aef17d51f",
+        "arms": {
+          "direct2": {
+            "program": [
+              [
+                "all",
+                null,
+                "fill",
+                4
+              ]
+            ],
+            "trainError": 490,
+            "calls": 12000,
+            "attempts": 4000,
+            "budgetHit": true,
+            "ms": 62118,
+            "vocab": 596,
+            "exact": [
+              false
+            ],
+            "solved": false
+          },
+          "direct3": {
+            "program": [
+              [
+                "all",
+                null,
+                "fill",
+                4
+              ]
+            ],
+            "trainError": 490,
+            "calls": 12000,
+            "attempts": 4000,
+            "budgetHit": true,
+            "ms": 61711,
+            "vocab": 596,
+            "exact": [
+              false
+            ],
+            "solved": false
+          },
+          "macro2": {
+            "program": [
+              [
+                "all",
+                null,
+                "fill",
+                4
+              ]
+            ],
+            "trainError": 490,
+            "calls": 12000,
+            "attempts": 4000,
+            "budgetHit": true,
+            "ms": 61548,
+            "vocab": 596,
+            "exact": [
+              false
+            ],
+            "solved": false
+          }
+        }
+      },
+      {
+        "id": "1caeab9d.json",
+        "sha": "747370193c68c75026e3cd75984145f692e62a09",
+        "arms": {
+          "direct2": {
+            "program": [
+              [
+                "color",
+                2,
+                "remove",
+                null
+              ],
+              [
+                "color",
+                4,
+                "remove",
+                null
+              ]
+            ],
+            "trainError": 24,
+            "calls": 12000,
+            "attempts": 4000,
+            "budgetHit": true,
+            "ms": 363,
+            "vocab": 376,
+            "exact": [
+              false
+            ],
+            "solved": false
+          },
+          "direct3": {
+            "program": [
+              [
+                "color",
+                2,
+                "remove",
+                null
+              ],
+              [
+                "color",
+                4,
+                "remove",
+                null
+              ]
+            ],
+            "trainError": 24,
+            "calls": 12000,
+            "attempts": 4000,
+            "budgetHit": true,
+            "ms": 350,
+            "vocab": 376,
+            "exact": [
+              false
+            ],
+            "solved": false
+          },
+          "macro2": {
+            "program": [
+              [
+                "color",
+                2,
+                "remove",
+                null
+              ],
+              [
+                "color",
+                4,
+                "remove",
+                null
+              ]
+            ],
+            "trainError": 24,
+            "calls": 12000,
+            "attempts": 4000,
+            "budgetHit": true,
+            "ms": 352,
+            "vocab": 376,
+            "exact": [
+              false
+            ],
+            "solved": false
+          }
+        }
+      },
+      {
+        "id": "855e0971.json",
+        "sha": "d3e7122a93b7d57229c9668a1dbbbae41ab4807e",
+        "arms": {
+          "direct2": {
+            "program": [],
+            "trainError": 56,
+            "calls": 12000,
+            "attempts": 3000,
+            "budgetHit": true,
+            "ms": 11281,
+            "vocab": 684,
+            "exact": [
+              false
+            ],
+            "solved": false
+          },
+          "direct3": {
+            "program": [],
+            "trainError": 56,
+            "calls": 12000,
+            "attempts": 3000,
+            "budgetHit": true,
+            "ms": 11664,
+            "vocab": 684,
+            "exact": [
+              false
+            ],
+            "solved": false
+          },
+          "macro2": {
+            "program": [],
+            "trainError": 56,
+            "calls": 12000,
+            "attempts": 3000,
+            "budgetHit": true,
+            "ms": 11274,
+            "vocab": 684,
+            "exact": [
+              false
+            ],
+            "solved": false
+          }
+        }
+      },
+      {
+        "id": "32597951.json",
+        "sha": "92cdd849e04e4745c075902c21ea33b582d39302",
+        "arms": {
+          "direct2": {
+            "program": [],
+            "trainError": 31,
+            "calls": 12000,
+            "attempts": 4000,
+            "budgetHit": true,
+            "ms": 18728,
+            "vocab": 438,
+            "exact": [
+              false
+            ],
+            "solved": false
+          },
+          "direct3": {
+            "program": [],
+            "trainError": 31,
+            "calls": 12000,
+            "attempts": 4000,
+            "budgetHit": true,
+            "ms": 18670,
+            "vocab": 438,
+            "exact": [
+              false
+            ],
+            "solved": false
+          },
+          "macro2": {
+            "program": [],
+            "trainError": 31,
+            "calls": 12000,
+            "attempts": 4000,
+            "budgetHit": true,
+            "ms": 18211,
+            "vocab": 438,
+            "exact": [
+              false
+            ],
+            "solved": false
+          }
+        }
+      },
+      {
+        "id": "363442ee.json",
+        "sha": "4ecbf3358441b8c0166fc4585cc63b2de053b139",
+        "arms": {
+          "direct2": {
+            "program": [
+              [
+                "color",
+                1,
+                "border",
+                2
+              ],
+              [
+                "color",
+                1,
+                "paint",
+                3
+              ]
+            ],
+            "trainError": 85,
+            "calls": 12000,
+            "attempts": 4000,
+            "budgetHit": true,
+            "ms": 1900,
+            "vocab": 984,
+            "exact": [
+              false
+            ],
+            "solved": false
+          },
+          "direct3": {
+            "program": [
+              [
+                "color",
+                1,
+                "border",
+                2
+              ],
+              [
+                "color",
+                1,
+                "paint",
+                3
+              ]
+            ],
+            "trainError": 85,
+            "calls": 12000,
+            "attempts": 4000,
+            "budgetHit": true,
+            "ms": 1822,
+            "vocab": 984,
+            "exact": [
+              false
+            ],
+            "solved": false
+          },
+          "macro2": {
+            "program": [
+              [
+                "color",
+                1,
+                "border",
+                2
+              ],
+              [
+                "color",
+                1,
+                "paint",
+                3
+              ]
+            ],
+            "trainError": 85,
+            "calls": 12000,
+            "attempts": 4000,
+            "budgetHit": true,
+            "ms": 1539,
+            "vocab": 984,
+            "exact": [
+              false
+            ],
+            "solved": false
+          }
+        }
+      },
+      {
+        "id": "b527c5c6.json",
+        "sha": "5f15f7169ec3513c923e3f1b36ecd79f6e85e614",
+        "arms": {
+          "direct2": {
+            "program": [
+              [
+                "max",
+                null,
+                "extend",
+                2
+              ],
+              [
+                "min",
+                null,
+                "extend",
+                1
+              ]
+            ],
+            "trainError": 277,
+            "calls": 12000,
+            "attempts": 3000,
+            "budgetHit": true,
+            "ms": 5146,
+            "vocab": 368,
+            "exact": [
+              false
+            ],
+            "solved": false
+          },
+          "direct3": {
+            "program": [
+              [
+                "max",
+                null,
+                "extend",
+                2
+              ],
+              [
+                "min",
+                null,
+                "extend",
+                1
+              ]
+            ],
+            "trainError": 277,
+            "calls": 12000,
+            "attempts": 3000,
+            "budgetHit": true,
+            "ms": 5188,
+            "vocab": 368,
+            "exact": [
+              false
+            ],
+            "solved": false
+          },
+          "macro2": {
+            "program": [
+              [
+                "max",
+                null,
+                "extend",
+                2
+              ],
+              [
+                "min",
+                null,
+                "extend",
+                1
+              ]
+            ],
+            "trainError": 277,
+            "calls": 12000,
+            "attempts": 3000,
+            "budgetHit": true,
+            "ms": 5300,
+            "vocab": 368,
+            "exact": [
+              false
+            ],
+            "solved": false
+          }
+        }
+      },
+      {
+        "id": "a61f2674.json",
+        "sha": "813e430f5cd607a89ee371c60ac5caf56972c591",
+        "arms": {
+          "direct2": {
+            "program": [
+              [
+                "max",
+                null,
+                "paint",
+                1
+              ],
+              [
+                "color",
+                5,
+                "remove",
+                null
+              ]
+            ],
+            "trainError": 5,
+            "calls": 11388,
+            "attempts": 5694,
+            "budgetHit": false,
+            "ms": 717,
+            "vocab": 438,
+            "exact": [
+              false
+            ],
+            "solved": false
+          },
+          "direct3": {
+            "program": [
+              [
+                "max",
+                null,
+                "paint",
+                1
+              ],
+              [
+                "color",
+                5,
+                "remove",
+                null
+              ]
+            ],
+            "trainError": 5,
+            "calls": 12000,
+            "attempts": 6000,
+            "budgetHit": true,
+            "ms": 734,
+            "vocab": 438,
+            "exact": [
+              false
+            ],
+            "solved": false
+          },
+          "macro2": {
+            "program": [
+              [
+                "max",
+                null,
+                "paint",
+                1
+              ],
+              [
+                "color",
+                5,
+                "remove",
+                null
+              ]
+            ],
+            "trainError": 5,
+            "calls": 11478,
+            "attempts": 5739,
+            "budgetHit": false,
+            "ms": 745,
+            "vocab": 438,
+            "exact": [
+              false
+            ],
+            "solved": false
+          }
+        }
+      },
+      {
+        "id": "ea786f4a.json",
+        "sha": "34692e530b44423407db289f2fbabe4fb552e391",
+        "arms": {
+          "direct2": {
+            "program": [],
+            "trainError": 24,
+            "calls": 12000,
+            "attempts": 4000,
+            "budgetHit": true,
+            "ms": 443,
+            "vocab": 376,
+            "exact": [
+              false
+            ],
+            "solved": false
+          },
+          "direct3": {
+            "program": [],
+            "trainError": 24,
+            "calls": 12000,
+            "attempts": 4000,
+            "budgetHit": true,
+            "ms": 410,
+            "vocab": 376,
+            "exact": [
+              false
+            ],
+            "solved": false
+          },
+          "macro2": {
+            "program": [],
+            "trainError": 24,
+            "calls": 12000,
+            "attempts": 4000,
+            "budgetHit": true,
+            "ms": 399,
+            "vocab": 376,
+            "exact": [
+              false
+            ],
+            "solved": false
+          }
+        }
+      },
+      {
+        "id": "60b61512.json",
+        "sha": "a5e5d1f5ceb7c7d2dd15cd38b5d9247221ba1651",
+        "arms": {
+          "direct2": {
+            "program": [
+              [
+                "all",
+                null,
+                "fill",
+                7
+              ]
+            ],
+            "trainError": 0,
+            "calls": 22,
+            "attempts": 11,
+            "budgetHit": false,
+            "ms": 1,
+            "vocab": 340,
+            "exact": [
+              false
+            ],
+            "solved": false
+          },
+          "direct3": {
+            "program": [
+              [
+                "all",
+                null,
+                "fill",
+                7
+              ]
+            ],
+            "trainError": 0,
+            "calls": 22,
+            "attempts": 11,
+            "budgetHit": false,
+            "ms": 0,
+            "vocab": 340,
+            "exact": [
+              false
+            ],
+            "solved": false
+          },
+          "macro2": {
+            "program": [
+              [
+                "all",
+                null,
+                "fill",
+                7
+              ]
+            ],
+            "trainError": 0,
+            "calls": 22,
+            "attempts": 11,
+            "budgetHit": false,
+            "ms": 1,
+            "vocab": 340,
+            "exact": [
+              false
+            ],
+            "solved": false
+          }
+        }
+      },
+      {
+        "id": "ea32f347.json",
+        "sha": "7c5f89c76c6c218f9564bc3ef20a320b64ec4f32",
+        "arms": {
+          "direct2": {
+            "program": [
+              [
+                "max",
+                null,
+                "paint",
+                1
+              ],
+              [
+                "color",
+                5,
+                "paint",
+                4
+              ]
+            ],
+            "trainError": 12,
+            "calls": 12000,
+            "attempts": 3000,
+            "budgetHit": true,
+            "ms": 492,
+            "vocab": 514,
+            "exact": [
+              false
+            ],
+            "solved": false
+          },
+          "direct3": {
+            "program": [
+              [
+                "max",
+                null,
+                "paint",
+                1
+              ],
+              [
+                "color",
+                5,
+                "paint",
+                4
+              ]
+            ],
+            "trainError": 12,
+            "calls": 12000,
+            "attempts": 3000,
+            "budgetHit": true,
+            "ms": 502,
+            "vocab": 514,
+            "exact": [
+              false
+            ],
+            "solved": false
+          },
+          "macro2": {
+            "program": [
+              [
+                "max",
+                null,
+                "paint",
+                1
+              ],
+              [
+                "color",
+                5,
+                "paint",
+                4
+              ]
+            ],
+            "trainError": 12,
+            "calls": 12000,
+            "attempts": 3000,
+            "budgetHit": true,
+            "ms": 496,
+            "vocab": 514,
+            "exact": [
+              false
+            ],
+            "solved": false
+          }
+        }
+      },
+      {
+        "id": "913fb3ed.json",
+        "sha": "a3061879d71247a5ff04969971c4d3240c3aac12",
+        "arms": {
+          "direct2": {
+            "program": [
+              [
+                "color",
+                3,
+                "border",
+                6
+              ],
+              [
+                "min",
+                null,
+                "border",
+                1
+              ]
+            ],
+            "trainError": 16,
+            "calls": 12000,
+            "attempts": 3000,
+            "budgetHit": true,
+            "ms": 477,
+            "vocab": 524,
+            "exact": [
+              false
+            ],
+            "solved": false
+          },
+          "direct3": {
+            "program": [
+              [
+                "color",
+                3,
+                "border",
+                6
+              ],
+              [
+                "min",
+                null,
+                "border",
+                1
+              ]
+            ],
+            "trainError": 16,
+            "calls": 12000,
+            "attempts": 3000,
+            "budgetHit": true,
+            "ms": 454,
+            "vocab": 524,
+            "exact": [
+              false
+            ],
+            "solved": false
+          },
+          "macro2": {
+            "program": [
+              [
+                "color",
+                3,
+                "border",
+                6
+              ],
+              [
+                "min",
+                null,
+                "border",
+                1
+              ]
+            ],
+            "trainError": 16,
+            "calls": 12000,
+            "attempts": 3000,
+            "budgetHit": true,
+            "ms": 457,
+            "vocab": 524,
+            "exact": [
+              false
+            ],
+            "solved": false
+          }
+        }
+      }
+    ],
+    "wallMs": 306639
+  },
+  "primary": "no autonomous macros; same as direct2 by construction, not separately executed",
+  "teacher": "exploratory published ARGA template; not autonomous",
+  "runtime": "JS tool Date.now shim",
+  "decision": "NO_GO_SCALE / FLOOR_EFFECT; full ARGA not executed",
+  "observedWallMs": 332133
+}
