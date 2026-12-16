@@ -31,3 +31,6 @@ Use PSE as external GPU-native symbolic-discovery baseline, if qualified. Seek a
 
 ## v0.9 iteration 8
 Unresolved mechanism families plus revocable decision certificates are a design question, not a new architecture claim. Closest methods and explicit counterexample in `research/V09_HYPOTHESIS_FAMILIES.md`. Need a distinct algorithm addressing unknown dependency structure and changing goals, with equal-quality all-in cost headroom.
+
+## Evidence-driven intelligence v0.9
+Maintain evidence, mechanism families, conditional decision proofs, reusable experiment programs and culture; couple counterexample-driven acquisition with cross-task recertification value. See `research/V09_EVIDENCE_ARCHITECTURE.md` for exact decision condition, invalidation, prior art, hard counterexample and qualification. Design hypothesis only.
