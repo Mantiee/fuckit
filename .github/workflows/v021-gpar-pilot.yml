@@ -1,0 +1,54 @@
+name: v021 GPAR native pilot
+on:
+  push:
+    branches: [v021-gpar-pilot]
+    paths: ['.github/workflows/v021-gpar-pilot.yml']
+permissions:
+  contents: read
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+      - name: Fetch pinned original GPAR
+        run: |
+          git clone --quiet https://github.com/you68681/GPAR.git gpar
+          git -C gpar checkout --quiet e04b5de77d4121abdf293884a1e758c154f1fd31
+          git -C gpar rev-parse HEAD
+      - name: Install original dependencies
+        run: python -m pip install -r gpar/ARC-PDDL/requirements.txt psutil==6.1.1
+      - name: Compile C++ original
+        run: |
+          cd gpar/ARC-Planner
+          mkdir -p experiments
+          (time bash scripts/compile_main.sh) > compile-main.log 2>&1 &
+          p=$!
+          (time bash scripts/compile_validator.sh) > compile-validator.log 2>&1 &
+          q=$!
+          while kill -0 "$p" 2>/dev/null || kill -0 "$q" 2>/dev/null; do echo "compile elapsed=$SECONDS"; sleep 5; done
+          wait "$p"; wait "$q"
+          tail -10 compile-main.log; tail -10 compile-validator.log
+      - name: Run baseline and gated transfer
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+          OMP_NUM_THREADS: '1'
+          NUMBA_NUM_THREADS: '1'
+        run: python experiments/fuckit_v021_gpar.py --root gpar --work v021work --out v021_report.json --workers 4
+      - if: always()
+        run: |
+          if [ -f v021_report.json ]; then
+            python -c "import json; d=json.load(open('v021_report.json')); print('V021_SUMMARY_JSON '+json.dumps(dict(ids=d['ids'],baseline_count=d['baseline_count'],counts=d.get('counts'),wall=d['wall'],total_s=d['total_s'],transfer_skipped=d.get('transfer_skipped'),teacher={k:v for k,v in d['teacher'].items() if k not in ('records','concrete')},setup={k:{'rc':v.get('rc'),'tail':v.get('output','')[-400:],'seconds':v.get('seconds')} for k,v in d['setup'].items()},base={k:{'program':v.get('program'),'seconds':v.get('seconds'),'attempts':len(v.get('attempts',[])),'error':v.get('error')} for k,v in d['baseline'].items()},scores={k:v.get('scores') for k,v in d['baseline_scores'].items()},transfer={k:{a:{'program':v[a].get('program'),'attempts':v[a].get('attempts'),'seconds':v[a].get('seconds')} for a in ('concrete','macro')} for k,v in d.get('transfer',{}).items() if 'concrete' in v},transfer_scores={k:v.get('scores') for k,v in d.get('transfer_scores',{}).items()}),separators=(',',':')))"
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v021-report
+          path: v021_report.json
+          if-no-files-found: ignore
+          retention-days: 7
