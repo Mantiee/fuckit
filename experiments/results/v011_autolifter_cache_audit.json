@@ -1,0 +1,2080 @@
+{
+  "status": "EXTERNAL_REPORTED_CACHE_AUDIT_ONLY",
+  "upstream": "jiry17/AutoLifter",
+  "revision": "4eef4cba765c6ee3687106b25c167bcd79441332",
+  "benchmark_blob": "f0750f6d4151eb170f7e850ba9636a39858870f3",
+  "cache_blobs": {
+    "AutoLifter": "9dcebee4e9a912f285f5cea67baec44d47c92fe6",
+    "OE": "bb4dd4a24bed29a667b0346d96364cf3bd07cf46",
+    "Relish": "5e0aa8411fcda55a27009bd572b5cefdb1bd6278",
+    "ESolver": "ccc7d8588a5e33be19b0ecc928076db841caec7a",
+    "Parsynt17": "3c15741839eac9411ee303e7b74f94c1ce09ea23",
+    "Parsynt21": "3964840529f86e6cca63e539582b319bff502059",
+    "DPASyn": "12e836f9b6ed421d168bcd491686dc9df4a64d7a",
+    "DPASyn_plus": "002660a46cca060c56dc87abd24e4a31d31e8384"
+  },
+  "scope": "Author-reported cached synthesis times; not fresh runs. Oracle minimum across methods is optimistic and not a realizable selector. External methods may receive different supplied assumptions; not matched comparison. Missing entries distinct from fail. No time assigned to failed tasks.",
+  "summary": {
+    "tasks": 96,
+    "AutoLifter_success": 82,
+    "AutoLifter_sum_s": 1653.6283999999998,
+    "AutoLifter_median_s": 2.166585,
+    "AutoLifter_mean_s": 20.166199999999996,
+    "any_cached_success": 88,
+    "oracle_best_sum_s": 1593.4744279999998,
+    "oracle_best_median_s": 2.3415730000000003,
+    "oracle_best_under_1s": 30,
+    "oracle_best_above_10s": 27,
+    "oracle_best_above_100s": 4
+  },
+  "byFamily": {
+    "dac": {
+      "tasks": 36,
+      "AutoLifter_success": 29,
+      "AutoLifter_sum_s": 638.1766040000001,
+      "AutoLifter_median_s": 3.96905,
+      "AutoLifter_mean_s": 22.006089793103452,
+      "any_cached_success": 34,
+      "oracle_best_sum_s": 619.3997840000001,
+      "oracle_best_median_s": 4.85794,
+      "oracle_best_under_1s": 6,
+      "oracle_best_above_10s": 8,
+      "oracle_best_above_100s": 1
+    },
+    "single-pass": {
+      "tasks": 39,
+      "AutoLifter_success": 33,
+      "AutoLifter_sum_s": 292.4001140000001,
+      "AutoLifter_median_s": 0.872375,
+      "AutoLifter_mean_s": 8.860609515151518,
+      "any_cached_success": 34,
+      "oracle_best_sum_s": 306.627575,
+      "oracle_best_median_s": 0.7615595,
+      "oracle_best_under_1s": 23,
+      "oracle_best_above_10s": 4,
+      "oracle_best_above_100s": 1
+    },
+    "longest-segment": {
+      "tasks": 8,
+      "AutoLifter_success": 7,
+      "AutoLifter_sum_s": 160.12168200000002,
+      "AutoLifter_median_s": 5.48964,
+      "AutoLifter_mean_s": 22.874526000000003,
+      "any_cached_success": 7,
+      "oracle_best_sum_s": 157.600709,
+      "oracle_best_median_s": 4.51712,
+      "oracle_best_under_1s": 1,
+      "oracle_best_above_10s": 3,
+      "oracle_best_above_100s": 1
+    },
+    "segment-tree": {
+      "tasks": 13,
+      "AutoLifter_success": 13,
+      "AutoLifter_sum_s": 562.9300000000001,
+      "AutoLifter_median_s": 25.1118,
+      "AutoLifter_mean_s": 43.3023076923077,
+      "any_cached_success": 13,
+      "oracle_best_sum_s": 509.84636,
+      "oracle_best_median_s": 25.1118,
+      "oracle_best_under_1s": 0,
+      "oracle_best_above_10s": 12,
+      "oracle_best_above_100s": 1
+    }
+  },
+  "rows": [
+    {
+      "family": "dac",
+      "task": "sum",
+      "times": {
+        "AutoLifter": 0.310108,
+        "OE": 0.503044,
+        "Relish": 0.283216,
+        "ESolver": 0.292194,
+        "Parsynt17": 1.6,
+        "Parsynt21": 0.01
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "success",
+        "Relish": "success",
+        "ESolver": "success",
+        "Parsynt17": "implicit",
+        "Parsynt21": "implicit",
+        "DPASyn": "missing",
+        "DPASyn_plus": "missing"
+      },
+      "fastest": "Parsynt21",
+      "fastest_s": 0.01
+    },
+    {
+      "family": "dac",
+      "task": "min",
+      "times": {
+        "AutoLifter": 0.146293,
+        "OE": 0.34105,
+        "Relish": 0.251175,
+        "ESolver": 0.972291,
+        "Parsynt17": 2,
+        "Parsynt21": 0
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "success",
+        "Relish": "success",
+        "ESolver": "success",
+        "Parsynt17": "implicit",
+        "Parsynt21": "implicit",
+        "DPASyn": "missing",
+        "DPASyn_plus": "missing"
+      },
+      "fastest": "Parsynt21",
+      "fastest_s": 0
+    },
+    {
+      "family": "dac",
+      "task": "max",
+      "times": {
+        "AutoLifter": 0.172135,
+        "OE": 0.365503,
+        "Relish": 0.234466,
+        "ESolver": 0.861813,
+        "Parsynt17": 1.7,
+        "Parsynt21": 0.01
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "success",
+        "Relish": "success",
+        "ESolver": "success",
+        "Parsynt17": "implicit",
+        "Parsynt21": "implicit",
+        "DPASyn": "missing",
+        "DPASyn_plus": "missing"
+      },
+      "fastest": "Parsynt21",
+      "fastest_s": 0.01
+    },
+    {
+      "family": "dac",
+      "task": "length",
+      "times": {
+        "AutoLifter": 0.110354,
+        "OE": 0.29743,
+        "Relish": 0.125921,
+        "ESolver": 0.099149,
+        "Parsynt17": 1.6,
+        "Parsynt21": 0
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "success",
+        "Relish": "success",
+        "ESolver": "success",
+        "Parsynt17": "implicit",
+        "Parsynt21": "implicit",
+        "DPASyn": "missing",
+        "DPASyn_plus": "missing"
+      },
+      "fastest": "Parsynt21",
+      "fastest_s": 0
+    },
+    {
+      "family": "dac",
+      "task": "2nd-min",
+      "times": {
+        "AutoLifter": 1.09307,
+        "OE": 1.22067,
+        "Parsynt17": 6.1,
+        "Parsynt21": 3.69
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "success",
+        "Relish": "fail",
+        "ESolver": "fail",
+        "Parsynt17": "implicit",
+        "Parsynt21": "implicit",
+        "DPASyn": "missing",
+        "DPASyn_plus": "missing"
+      },
+      "fastest": "AutoLifter",
+      "fastest_s": 1.09307
+    },
+    {
+      "family": "dac",
+      "task": "mps",
+      "times": {
+        "AutoLifter": 2.9726,
+        "OE": 6.4117,
+        "Relish": 136.854,
+        "Parsynt17": 3.1,
+        "Parsynt21": 1.41
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "success",
+        "Relish": "success",
+        "ESolver": "fail",
+        "Parsynt17": "implicit",
+        "Parsynt21": "implicit",
+        "DPASyn": "missing",
+        "DPASyn_plus": "missing"
+      },
+      "fastest": "Parsynt21",
+      "fastest_s": 1.41
+    },
+    {
+      "family": "dac",
+      "task": "mts",
+      "times": {
+        "AutoLifter": 1.71298,
+        "OE": 1.47162,
+        "Relish": 126.769,
+        "Parsynt17": 3.9
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "success",
+        "Relish": "success",
+        "ESolver": "fail",
+        "Parsynt17": "implicit",
+        "Parsynt21": "fail",
+        "DPASyn": "missing",
+        "DPASyn_plus": "missing"
+      },
+      "fastest": "OE",
+      "fastest_s": 1.47162
+    },
+    {
+      "family": "dac",
+      "task": "mss",
+      "times": {
+        "AutoLifter": 21.741,
+        "Parsynt17": 29.4
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "fail",
+        "Relish": "fail",
+        "ESolver": "fail",
+        "Parsynt17": "implicit",
+        "Parsynt21": "fail",
+        "DPASyn": "missing",
+        "DPASyn_plus": "missing"
+      },
+      "fastest": "AutoLifter",
+      "fastest_s": 21.741
+    },
+    {
+      "family": "dac",
+      "task": "mps_p",
+      "times": {
+        "AutoLifter": 17.4489,
+        "Parsynt17": 77.1,
+        "Parsynt21": 6.56
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "fail",
+        "Relish": "fail",
+        "ESolver": "fail",
+        "Parsynt17": "implicit",
+        "Parsynt21": "implicit",
+        "DPASyn": "missing",
+        "DPASyn_plus": "missing"
+      },
+      "fastest": "Parsynt21",
+      "fastest_s": 6.56
+    },
+    {
+      "family": "dac",
+      "task": "mts_p",
+      "times": {
+        "AutoLifter": 20.6971,
+        "Parsynt17": 82.2
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "fail",
+        "Relish": "fail",
+        "ESolver": "fail",
+        "Parsynt17": "implicit",
+        "Parsynt21": "fail",
+        "DPASyn": "missing",
+        "DPASyn_plus": "missing"
+      },
+      "fastest": "AutoLifter",
+      "fastest_s": 20.6971
+    },
+    {
+      "family": "dac",
+      "task": "is_sorted",
+      "times": {
+        "AutoLifter": 1.5955,
+        "OE": 11.1366,
+        "Parsynt17": 7
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "success",
+        "Relish": "fail",
+        "ESolver": "fail",
+        "Parsynt17": "implicit",
+        "Parsynt21": "fail",
+        "DPASyn": "missing",
+        "DPASyn_plus": "missing"
+      },
+      "fastest": "AutoLifter",
+      "fastest_s": 1.5955
+    },
+    {
+      "family": "dac",
+      "task": "atoi",
+      "times": {
+        "Parsynt17": 84.4
+      },
+      "statuses": {
+        "AutoLifter": "fail",
+        "OE": "fail",
+        "Relish": "fail",
+        "ESolver": "fail",
+        "Parsynt17": "implicit",
+        "Parsynt21": "fail",
+        "DPASyn": "missing",
+        "DPASyn_plus": "missing"
+      },
+      "fastest": "Parsynt17",
+      "fastest_s": 84.4
+    },
+    {
+      "family": "dac",
+      "task": "dropwhile",
+      "times": {
+        "AutoLifter": 0.552437,
+        "OE": 0.615976,
+        "Relish": 2.4476,
+        "Parsynt17": 3.7,
+        "Parsynt21": 4.53
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "success",
+        "Relish": "success",
+        "ESolver": "fail",
+        "Parsynt17": "implicit",
+        "Parsynt21": "implicit",
+        "DPASyn": "missing",
+        "DPASyn_plus": "missing"
+      },
+      "fastest": "AutoLifter",
+      "fastest_s": 0.552437
+    },
+    {
+      "family": "dac",
+      "task": "balanced",
+      "times": {
+        "AutoLifter": 3.96905,
+        "Parsynt17": 19.8
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "fail",
+        "Relish": "fail",
+        "ESolver": "fail",
+        "Parsynt17": "implicit",
+        "Parsynt21": "fail",
+        "DPASyn": "missing",
+        "DPASyn_plus": "missing"
+      },
+      "fastest": "AutoLifter",
+      "fastest_s": 3.96905
+    },
+    {
+      "family": "dac",
+      "task": "0s1s",
+      "times": {
+        "AutoLifter": 1.29218,
+        "OE": 4.3063,
+        "Relish": 43.4105,
+        "Parsynt17": 1.4,
+        "Parsynt21": 1.84
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "success",
+        "Relish": "success",
+        "ESolver": "fail",
+        "Parsynt17": "implicit",
+        "Parsynt21": "implicit",
+        "DPASyn": "missing",
+        "DPASyn_plus": "missing"
+      },
+      "fastest": "AutoLifter",
+      "fastest_s": 1.29218
+    },
+    {
+      "family": "dac",
+      "task": "0after1",
+      "times": {
+        "AutoLifter": 1.31486,
+        "OE": 1.96728,
+        "Relish": 35.8842,
+        "Parsynt17": 7.6,
+        "Parsynt21": 1.46
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "success",
+        "Relish": "success",
+        "ESolver": "fail",
+        "Parsynt17": "implicit",
+        "Parsynt21": "implicit",
+        "DPASyn": "missing",
+        "DPASyn_plus": "missing"
+      },
+      "fastest": "AutoLifter",
+      "fastest_s": 1.31486
+    },
+    {
+      "family": "dac",
+      "task": "cnt_1s",
+      "times": {
+        "AutoLifter": 1.36252,
+        "OE": 14.0498,
+        "Relish": 66.0415,
+        "Parsynt17": 3,
+        "Parsynt21": 2.92
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "success",
+        "Relish": "success",
+        "ESolver": "fail",
+        "Parsynt17": "implicit",
+        "Parsynt21": "implicit",
+        "DPASyn": "missing",
+        "DPASyn_plus": "missing"
+      },
+      "fastest": "AutoLifter",
+      "fastest_s": 1.36252
+    },
+    {
+      "family": "dac",
+      "task": "line_sight",
+      "times": {
+        "AutoLifter": 0.496277,
+        "OE": 0.59303,
+        "Relish": 1.73305,
+        "ESolver": 231.57,
+        "Parsynt17": 6.6,
+        "Parsynt21": 1.29
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "success",
+        "Relish": "success",
+        "ESolver": "success",
+        "Parsynt17": "implicit",
+        "Parsynt21": "implicit",
+        "DPASyn": "missing",
+        "DPASyn_plus": "missing"
+      },
+      "fastest": "AutoLifter",
+      "fastest_s": 0.496277
+    },
+    {
+      "family": "dac",
+      "task": "max_len_1s",
+      "times": {
+        "AutoLifter": 5.23346,
+        "Parsynt21": 5.84
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "fail",
+        "Relish": "fail",
+        "ESolver": "fail",
+        "Parsynt17": "fail",
+        "Parsynt21": "implicit",
+        "DPASyn": "missing",
+        "DPASyn_plus": "missing"
+      },
+      "fastest": "AutoLifter",
+      "fastest_s": 5.23346
+    },
+    {
+      "family": "dac",
+      "task": "average",
+      "times": {
+        "AutoLifter": 76.9474,
+        "Relish": 2.91643,
+        "Parsynt17": 22.9
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "fail",
+        "Relish": "success",
+        "ESolver": "fail",
+        "Parsynt17": "implicit",
+        "Parsynt21": "fail",
+        "DPASyn": "missing",
+        "DPASyn_plus": "missing"
+      },
+      "fastest": "Relish",
+      "fastest_s": 2.91643
+    },
+    {
+      "family": "dac",
+      "task": "count10p",
+      "times": {
+        "AutoLifter": 1.32388,
+        "Parsynt21": 9.37
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "fail",
+        "Relish": "fail",
+        "ESolver": "fail",
+        "Parsynt17": "missing",
+        "Parsynt21": "implicit",
+        "DPASyn": "missing",
+        "DPASyn_plus": "missing"
+      },
+      "fastest": "AutoLifter",
+      "fastest_s": 1.32388
+    },
+    {
+      "family": "dac",
+      "task": "count10s2",
+      "times": {
+        "Parsynt21": 4.91
+      },
+      "statuses": {
+        "AutoLifter": "fail",
+        "OE": "fail",
+        "Relish": "fail",
+        "ESolver": "fail",
+        "Parsynt17": "missing",
+        "Parsynt21": "implicit",
+        "DPASyn": "missing",
+        "DPASyn_plus": "missing"
+      },
+      "fastest": "Parsynt21",
+      "fastest_s": 4.91
+    },
+    {
+      "family": "dac",
+      "task": "count1s2s3s",
+      "times": {
+        "AutoLifter": 4.80588,
+        "Parsynt21": 10.06
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "fail",
+        "Relish": "fail",
+        "ESolver": "fail",
+        "Parsynt17": "missing",
+        "Parsynt21": "implicit",
+        "DPASyn": "missing",
+        "DPASyn_plus": "missing"
+      },
+      "fastest": "AutoLifter",
+      "fastest_s": 4.80588
+    },
+    {
+      "family": "dac",
+      "task": "max_sum_between_ones",
+      "times": {
+        "Parsynt21": 6.45
+      },
+      "statuses": {
+        "AutoLifter": "fail",
+        "OE": "fail",
+        "Relish": "fail",
+        "ESolver": "fail",
+        "Parsynt17": "missing",
+        "Parsynt21": "implicit",
+        "DPASyn": "missing",
+        "DPASyn_plus": "missing"
+      },
+      "fastest": "Parsynt21",
+      "fastest_s": 6.45
+    },
+    {
+      "family": "dac",
+      "task": "max_dist_between_zeros",
+      "times": {
+        "AutoLifter": 5.2752,
+        "Parsynt21": 5.11
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "fail",
+        "Relish": "fail",
+        "ESolver": "fail",
+        "Parsynt17": "missing",
+        "Parsynt21": "implicit",
+        "DPASyn": "missing",
+        "DPASyn_plus": "missing"
+      },
+      "fastest": "Parsynt21",
+      "fastest_s": 5.11
+    },
+    {
+      "family": "dac",
+      "task": "lis",
+      "times": {
+        "Parsynt21": 6.81
+      },
+      "statuses": {
+        "AutoLifter": "fail",
+        "OE": "fail",
+        "Relish": "fail",
+        "ESolver": "fail",
+        "Parsynt17": "missing",
+        "Parsynt21": "implicit",
+        "DPASyn": "missing",
+        "DPASyn_plus": "missing"
+      },
+      "fastest": "Parsynt21",
+      "fastest_s": 6.81
+    },
+    {
+      "family": "dac",
+      "task": "largest_peak",
+      "times": {
+        "Parsynt21": 6.58
+      },
+      "statuses": {
+        "AutoLifter": "fail",
+        "OE": "fail",
+        "Relish": "fail",
+        "ESolver": "fail",
+        "Parsynt17": "missing",
+        "Parsynt21": "implicit",
+        "DPASyn": "missing",
+        "DPASyn_plus": "missing"
+      },
+      "fastest": "Parsynt21",
+      "fastest_s": 6.58
+    },
+    {
+      "family": "dac",
+      "task": "longest1s",
+      "times": {
+        "AutoLifter": 5.27346,
+        "Parsynt21": 5.71
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "fail",
+        "Relish": "fail",
+        "ESolver": "fail",
+        "Parsynt17": "missing",
+        "Parsynt21": "implicit",
+        "DPASyn": "missing",
+        "DPASyn_plus": "missing"
+      },
+      "fastest": "AutoLifter",
+      "fastest_s": 5.27346
+    },
+    {
+      "family": "dac",
+      "task": "longest10s2",
+      "times": {},
+      "statuses": {
+        "AutoLifter": "fail",
+        "OE": "fail",
+        "Relish": "fail",
+        "ESolver": "fail",
+        "Parsynt17": "missing",
+        "Parsynt21": "fail",
+        "DPASyn": "missing",
+        "DPASyn_plus": "missing"
+      },
+      "fastest": null,
+      "fastest_s": null
+    },
+    {
+      "family": "dac",
+      "task": "longest00s",
+      "times": {
+        "AutoLifter": 70.6489,
+        "Parsynt21": 30.33
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "fail",
+        "Relish": "fail",
+        "ESolver": "fail",
+        "Parsynt17": "missing",
+        "Parsynt21": "implicit",
+        "DPASyn": "missing",
+        "DPASyn_plus": "missing"
+      },
+      "fastest": "Parsynt21",
+      "fastest_s": 30.33
+    },
+    {
+      "family": "dac",
+      "task": "longest_odd10s",
+      "times": {},
+      "statuses": {
+        "AutoLifter": "fail",
+        "OE": "fail",
+        "Relish": "fail",
+        "ESolver": "fail",
+        "Parsynt17": "missing",
+        "Parsynt21": "fail",
+        "DPASyn": "missing",
+        "DPASyn_plus": "missing"
+      },
+      "fastest": null,
+      "fastest_s": null
+    },
+    {
+      "family": "dac",
+      "task": "3rd-min",
+      "times": {
+        "AutoLifter": 6.02946,
+        "Parsynt21": 11.87
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "fail",
+        "Relish": "fail",
+        "ESolver": "fail",
+        "Parsynt17": "missing",
+        "Parsynt21": "implicit",
+        "DPASyn": "missing",
+        "DPASyn_plus": "missing"
+      },
+      "fastest": "AutoLifter",
+      "fastest_s": 6.02946
+    },
+    {
+      "family": "dac",
+      "task": "mpp",
+      "times": {
+        "AutoLifter": 39.0812
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "fail",
+        "Relish": "fail",
+        "ESolver": "fail",
+        "Parsynt17": "missing",
+        "Parsynt21": "fail",
+        "DPASyn": "missing",
+        "DPASyn_plus": "missing"
+      },
+      "fastest": "AutoLifter",
+      "fastest_s": 39.0812
+    },
+    {
+      "family": "dac",
+      "task": "mtp",
+      "times": {
+        "AutoLifter": 38.1821
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "fail",
+        "Relish": "fail",
+        "ESolver": "fail",
+        "Parsynt17": "missing",
+        "Parsynt21": "fail",
+        "DPASyn": "missing",
+        "DPASyn_plus": "missing"
+      },
+      "fastest": "AutoLifter",
+      "fastest_s": 38.1821
+    },
+    {
+      "family": "dac",
+      "task": "msp",
+      "times": {
+        "AutoLifter": 287.944
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "fail",
+        "Relish": "fail",
+        "ESolver": "fail",
+        "Parsynt17": "missing",
+        "Parsynt21": "fail",
+        "DPASyn": "missing",
+        "DPASyn_plus": "missing"
+      },
+      "fastest": "AutoLifter",
+      "fastest_s": 287.944
+    },
+    {
+      "family": "dac",
+      "task": "max_1s_p",
+      "times": {
+        "AutoLifter": 20.4443,
+        "Parsynt21": 35.1
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "fail",
+        "Relish": "fail",
+        "ESolver": "fail",
+        "Parsynt17": "missing",
+        "Parsynt21": "implicit",
+        "DPASyn": "missing",
+        "DPASyn_plus": "missing"
+      },
+      "fastest": "AutoLifter",
+      "fastest_s": 20.4443
+    },
+    {
+      "family": "single-pass",
+      "task": "sum",
+      "times": {
+        "AutoLifter": 0.158193,
+        "OE": 0.328793,
+        "Relish": 0.188703,
+        "ESolver": 0.145962,
+        "DPASyn": 0.08065,
+        "DPASyn_plus": 0.069253
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "success",
+        "Relish": "success",
+        "ESolver": "success",
+        "Parsynt17": "missing",
+        "Parsynt21": "missing",
+        "DPASyn": "true",
+        "DPASyn_plus": "true"
+      },
+      "fastest": "DPASyn_plus",
+      "fastest_s": 0.069253
+    },
+    {
+      "family": "single-pass",
+      "task": "min",
+      "times": {
+        "AutoLifter": 0.123286,
+        "OE": 0.260399,
+        "Relish": 0.196655,
+        "ESolver": 0.924714,
+        "DPASyn": 0.191235,
+        "DPASyn_plus": 0.111252
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "success",
+        "Relish": "success",
+        "ESolver": "success",
+        "Parsynt17": "missing",
+        "Parsynt21": "missing",
+        "DPASyn": "true",
+        "DPASyn_plus": "true"
+      },
+      "fastest": "DPASyn_plus",
+      "fastest_s": 0.111252
+    },
+    {
+      "family": "single-pass",
+      "task": "max",
+      "times": {
+        "AutoLifter": 0.118524,
+        "OE": 0.286911,
+        "Relish": 0.173245,
+        "ESolver": 0.87094,
+        "DPASyn": 0.246748,
+        "DPASyn_plus": 0.126946
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "success",
+        "Relish": "success",
+        "ESolver": "success",
+        "Parsynt17": "missing",
+        "Parsynt21": "missing",
+        "DPASyn": "true",
+        "DPASyn_plus": "true"
+      },
+      "fastest": "AutoLifter",
+      "fastest_s": 0.118524
+    },
+    {
+      "family": "single-pass",
+      "task": "length",
+      "times": {
+        "AutoLifter": 0.095469,
+        "OE": 0.248567,
+        "Relish": 0.104301,
+        "ESolver": 0.083964,
+        "DPASyn": 0.067303,
+        "DPASyn_plus": 0.086387
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "success",
+        "Relish": "success",
+        "ESolver": "success",
+        "Parsynt17": "missing",
+        "Parsynt21": "missing",
+        "DPASyn": "true",
+        "DPASyn_plus": "true"
+      },
+      "fastest": "DPASyn",
+      "fastest_s": 0.067303
+    },
+    {
+      "family": "single-pass",
+      "task": "2nd-min",
+      "times": {
+        "AutoLifter": 0.585836,
+        "OE": 0.661664,
+        "DPASyn": 21.270469,
+        "DPASyn_plus": 27.350681
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "success",
+        "Relish": "fail",
+        "ESolver": "fail",
+        "Parsynt17": "missing",
+        "Parsynt21": "missing",
+        "DPASyn": "true",
+        "DPASyn_plus": "true"
+      },
+      "fastest": "AutoLifter",
+      "fastest_s": 0.585836
+    },
+    {
+      "family": "single-pass",
+      "task": "mps",
+      "times": {
+        "AutoLifter": 0.885783,
+        "OE": 0.993655,
+        "Relish": 22.2477,
+        "DPASyn": 0.727326,
+        "DPASyn_plus": 3.627022
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "success",
+        "Relish": "success",
+        "ESolver": "fail",
+        "Parsynt17": "missing",
+        "Parsynt21": "missing",
+        "DPASyn": "true",
+        "DPASyn_plus": "true"
+      },
+      "fastest": "DPASyn",
+      "fastest_s": 0.727326
+    },
+    {
+      "family": "single-pass",
+      "task": "mts",
+      "times": {
+        "AutoLifter": 0.299037,
+        "OE": 0.507429,
+        "Relish": 1.7777,
+        "DPASyn": 0.389926,
+        "DPASyn_plus": 3.06056
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "success",
+        "Relish": "success",
+        "ESolver": "fail",
+        "Parsynt17": "missing",
+        "Parsynt21": "missing",
+        "DPASyn": "true",
+        "DPASyn_plus": "true"
+      },
+      "fastest": "AutoLifter",
+      "fastest_s": 0.299037
+    },
+    {
+      "family": "single-pass",
+      "task": "mss",
+      "times": {
+        "AutoLifter": 2.04353,
+        "OE": 2.09908,
+        "DPASyn": 19.736412,
+        "DPASyn_plus": 294.932457
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "success",
+        "Relish": "fail",
+        "ESolver": "fail",
+        "Parsynt17": "missing",
+        "Parsynt21": "missing",
+        "DPASyn": "true",
+        "DPASyn_plus": "true"
+      },
+      "fastest": "AutoLifter",
+      "fastest_s": 2.04353
+    },
+    {
+      "family": "single-pass",
+      "task": "mps_p",
+      "times": {
+        "AutoLifter": 8.23519
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "fail",
+        "Relish": "fail",
+        "ESolver": "fail",
+        "Parsynt17": "missing",
+        "Parsynt21": "missing",
+        "DPASyn": "false",
+        "DPASyn_plus": "false"
+      },
+      "fastest": "AutoLifter",
+      "fastest_s": 8.23519
+    },
+    {
+      "family": "single-pass",
+      "task": "mts_p",
+      "times": {
+        "AutoLifter": 2.22588
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "fail",
+        "Relish": "fail",
+        "ESolver": "fail",
+        "Parsynt17": "missing",
+        "Parsynt21": "missing",
+        "DPASyn": "false",
+        "DPASyn_plus": "false"
+      },
+      "fastest": "AutoLifter",
+      "fastest_s": 2.22588
+    },
+    {
+      "family": "single-pass",
+      "task": "is_sorted",
+      "times": {
+        "AutoLifter": 0.358112,
+        "OE": 0.464947,
+        "Relish": 0.254497,
+        "ESolver": 20.5362,
+        "DPASyn": 43.558932,
+        "DPASyn_plus": 0.844178
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "success",
+        "Relish": "success",
+        "ESolver": "success",
+        "Parsynt17": "missing",
+        "Parsynt21": "missing",
+        "DPASyn": "true",
+        "DPASyn_plus": "true"
+      },
+      "fastest": "Relish",
+      "fastest_s": 0.254497
+    },
+    {
+      "family": "single-pass",
+      "task": "atoi",
+      "times": {
+        "AutoLifter": 1.04831,
+        "OE": 1.13016,
+        "Relish": 0.925597,
+        "ESolver": 0.910193,
+        "DPASyn": 3.184946,
+        "DPASyn_plus": 0.458979
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "success",
+        "Relish": "success",
+        "ESolver": "success",
+        "Parsynt17": "missing",
+        "Parsynt21": "missing",
+        "DPASyn": "true",
+        "DPASyn_plus": "true"
+      },
+      "fastest": "DPASyn_plus",
+      "fastest_s": 0.458979
+    },
+    {
+      "family": "single-pass",
+      "task": "dropwhile",
+      "times": {
+        "AutoLifter": 0.363866,
+        "OE": 0.46177,
+        "Relish": 6.97018,
+        "DPASyn_plus": 19.47447
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "success",
+        "Relish": "success",
+        "ESolver": "fail",
+        "Parsynt17": "missing",
+        "Parsynt21": "missing",
+        "DPASyn": "false",
+        "DPASyn_plus": "true"
+      },
+      "fastest": "AutoLifter",
+      "fastest_s": 0.363866
+    },
+    {
+      "family": "single-pass",
+      "task": "balanced",
+      "times": {
+        "AutoLifter": 0.447057,
+        "OE": 0.502902,
+        "Relish": 2.3935,
+        "ESolver": 24.4913,
+        "DPASyn_plus": 71.200852
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "success",
+        "Relish": "success",
+        "ESolver": "success",
+        "Parsynt17": "missing",
+        "Parsynt21": "missing",
+        "DPASyn": "false",
+        "DPASyn_plus": "true"
+      },
+      "fastest": "AutoLifter",
+      "fastest_s": 0.447057
+    },
+    {
+      "family": "single-pass",
+      "task": "0s1s",
+      "times": {
+        "AutoLifter": 0.340918,
+        "OE": 0.439916,
+        "Relish": 0.487113,
+        "ESolver": 20.7519,
+        "DPASyn": 22.939096,
+        "DPASyn_plus": 11.239904
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "success",
+        "Relish": "success",
+        "ESolver": "success",
+        "Parsynt17": "missing",
+        "Parsynt21": "missing",
+        "DPASyn": "true",
+        "DPASyn_plus": "true"
+      },
+      "fastest": "AutoLifter",
+      "fastest_s": 0.340918
+    },
+    {
+      "family": "single-pass",
+      "task": "0after1",
+      "times": {
+        "AutoLifter": 0.346337,
+        "OE": 0.443199,
+        "Relish": 0.809234,
+        "ESolver": 17.1782,
+        "DPASyn": 6.043332,
+        "DPASyn_plus": 1.616
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "success",
+        "Relish": "success",
+        "ESolver": "success",
+        "Parsynt17": "missing",
+        "Parsynt21": "missing",
+        "DPASyn": "true",
+        "DPASyn_plus": "true"
+      },
+      "fastest": "AutoLifter",
+      "fastest_s": 0.346337
+    },
+    {
+      "family": "single-pass",
+      "task": "cnt_1s",
+      "times": {
+        "AutoLifter": 0.638075,
+        "OE": 0.440378,
+        "Relish": 1.44919,
+        "DPASyn_plus": 77.445583
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "success",
+        "Relish": "success",
+        "ESolver": "fail",
+        "Parsynt17": "missing",
+        "Parsynt21": "missing",
+        "DPASyn": "false",
+        "DPASyn_plus": "true"
+      },
+      "fastest": "OE",
+      "fastest_s": 0.440378
+    },
+    {
+      "family": "single-pass",
+      "task": "line_sight",
+      "times": {
+        "AutoLifter": 0.391039,
+        "OE": 0.481197,
+        "DPASyn": 34.208529,
+        "DPASyn_plus": 8.368847
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "success",
+        "Relish": "fail",
+        "ESolver": "fail",
+        "Parsynt17": "missing",
+        "Parsynt21": "missing",
+        "DPASyn": "true",
+        "DPASyn_plus": "true"
+      },
+      "fastest": "AutoLifter",
+      "fastest_s": 0.391039
+    },
+    {
+      "family": "single-pass",
+      "task": "max_len_1s",
+      "times": {
+        "AutoLifter": 0.872375,
+        "OE": 0.992902
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "success",
+        "Relish": "fail",
+        "ESolver": "fail",
+        "Parsynt17": "missing",
+        "Parsynt21": "missing",
+        "DPASyn": "false",
+        "DPASyn_plus": "false"
+      },
+      "fastest": "AutoLifter",
+      "fastest_s": 0.872375
+    },
+    {
+      "family": "single-pass",
+      "task": "average",
+      "times": {
+        "AutoLifter": 62.3434,
+        "OE": 103.774,
+        "Relish": 0.862557,
+        "DPASyn": 1.122743,
+        "DPASyn_plus": 0.899725
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "success",
+        "Relish": "success",
+        "ESolver": "fail",
+        "Parsynt17": "missing",
+        "Parsynt21": "missing",
+        "DPASyn": "true",
+        "DPASyn_plus": "true"
+      },
+      "fastest": "Relish",
+      "fastest_s": 0.862557
+    },
+    {
+      "family": "single-pass",
+      "task": "count10p",
+      "times": {
+        "AutoLifter": 0.352374,
+        "OE": 0.444174,
+        "Relish": 1.43927
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "success",
+        "Relish": "success",
+        "ESolver": "fail",
+        "Parsynt17": "missing",
+        "Parsynt21": "missing",
+        "DPASyn": "false",
+        "DPASyn_plus": "false"
+      },
+      "fastest": "AutoLifter",
+      "fastest_s": 0.352374
+    },
+    {
+      "family": "single-pass",
+      "task": "count10s2",
+      "times": {
+        "AutoLifter": 0.968145,
+        "OE": 1.09163
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "success",
+        "Relish": "fail",
+        "ESolver": "fail",
+        "Parsynt17": "missing",
+        "Parsynt21": "missing",
+        "DPASyn": "false",
+        "DPASyn_plus": "false"
+      },
+      "fastest": "AutoLifter",
+      "fastest_s": 0.968145
+    },
+    {
+      "family": "single-pass",
+      "task": "count1s2s3s",
+      "times": {
+        "AutoLifter": 0.924909,
+        "OE": 0.795793
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "success",
+        "Relish": "fail",
+        "ESolver": "fail",
+        "Parsynt17": "missing",
+        "Parsynt21": "missing",
+        "DPASyn": "false",
+        "DPASyn_plus": "false"
+      },
+      "fastest": "OE",
+      "fastest_s": 0.795793
+    },
+    {
+      "family": "single-pass",
+      "task": "max_sum_between_ones",
+      "times": {},
+      "statuses": {
+        "AutoLifter": "fail",
+        "OE": "fail",
+        "Relish": "fail",
+        "ESolver": "fail",
+        "Parsynt17": "missing",
+        "Parsynt21": "missing",
+        "DPASyn": "false",
+        "DPASyn_plus": "false"
+      },
+      "fastest": null,
+      "fastest_s": null
+    },
+    {
+      "family": "single-pass",
+      "task": "max_dist_between_zeros",
+      "times": {
+        "AutoLifter": 0.858259,
+        "OE": 0.868997
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "success",
+        "Relish": "fail",
+        "ESolver": "fail",
+        "Parsynt17": "missing",
+        "Parsynt21": "missing",
+        "DPASyn": "false",
+        "DPASyn_plus": "false"
+      },
+      "fastest": "AutoLifter",
+      "fastest_s": 0.858259
+    },
+    {
+      "family": "single-pass",
+      "task": "lis",
+      "times": {},
+      "statuses": {
+        "AutoLifter": "fail",
+        "OE": "fail",
+        "Relish": "fail",
+        "ESolver": "fail",
+        "Parsynt17": "missing",
+        "Parsynt21": "missing",
+        "DPASyn": "false",
+        "DPASyn_plus": "false"
+      },
+      "fastest": null,
+      "fastest_s": null
+    },
+    {
+      "family": "single-pass",
+      "task": "largest_peak",
+      "times": {},
+      "statuses": {
+        "AutoLifter": "fail",
+        "OE": "fail",
+        "Relish": "fail",
+        "ESolver": "fail",
+        "Parsynt17": "missing",
+        "Parsynt21": "missing",
+        "DPASyn": "false",
+        "DPASyn_plus": "false"
+      },
+      "fastest": null,
+      "fastest_s": null
+    },
+    {
+      "family": "single-pass",
+      "task": "longest1s",
+      "times": {
+        "AutoLifter": 0.85321,
+        "OE": 1.14347,
+        "Relish": 254.104
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "success",
+        "Relish": "success",
+        "ESolver": "fail",
+        "Parsynt17": "missing",
+        "Parsynt21": "missing",
+        "DPASyn": "false",
+        "DPASyn_plus": "false"
+      },
+      "fastest": "AutoLifter",
+      "fastest_s": 0.85321
+    },
+    {
+      "family": "single-pass",
+      "task": "longest10s2",
+      "times": {
+        "AutoLifter": 35.3063
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "fail",
+        "Relish": "fail",
+        "ESolver": "fail",
+        "Parsynt17": "missing",
+        "Parsynt21": "missing",
+        "DPASyn": "false",
+        "DPASyn_plus": "false"
+      },
+      "fastest": "AutoLifter",
+      "fastest_s": 35.3063
+    },
+    {
+      "family": "single-pass",
+      "task": "longest00s",
+      "times": {
+        "AutoLifter": 2.10729,
+        "OE": 2.60402
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "success",
+        "Relish": "fail",
+        "ESolver": "fail",
+        "Parsynt17": "missing",
+        "Parsynt21": "missing",
+        "DPASyn": "false",
+        "DPASyn_plus": "false"
+      },
+      "fastest": "AutoLifter",
+      "fastest_s": 2.10729
+    },
+    {
+      "family": "single-pass",
+      "task": "longest_odd10s",
+      "times": {},
+      "statuses": {
+        "AutoLifter": "fail",
+        "OE": "fail",
+        "Relish": "fail",
+        "ESolver": "fail",
+        "Parsynt17": "missing",
+        "Parsynt21": "missing",
+        "DPASyn": "false",
+        "DPASyn_plus": "false"
+      },
+      "fastest": null,
+      "fastest_s": null
+    },
+    {
+      "family": "single-pass",
+      "task": "3rd-min",
+      "times": {
+        "AutoLifter": 1.24238,
+        "OE": 1.55733,
+        "DPASyn_plus": 30.867543
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "success",
+        "Relish": "fail",
+        "ESolver": "fail",
+        "Parsynt17": "missing",
+        "Parsynt21": "missing",
+        "DPASyn": "false",
+        "DPASyn_plus": "true"
+      },
+      "fastest": "AutoLifter",
+      "fastest_s": 1.24238
+    },
+    {
+      "family": "single-pass",
+      "task": "mpp",
+      "times": {
+        "AutoLifter": 6.06313,
+        "OE": 4.45572,
+        "DPASyn_plus": 2.457266
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "success",
+        "Relish": "fail",
+        "ESolver": "fail",
+        "Parsynt17": "missing",
+        "Parsynt21": "missing",
+        "DPASyn": "false",
+        "DPASyn_plus": "true"
+      },
+      "fastest": "DPASyn_plus",
+      "fastest_s": 2.457266
+    },
+    {
+      "family": "single-pass",
+      "task": "mtp",
+      "times": {
+        "AutoLifter": 29.9788,
+        "OE": 27.4044
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "success",
+        "Relish": "fail",
+        "ESolver": "fail",
+        "Parsynt17": "missing",
+        "Parsynt21": "missing",
+        "DPASyn": "false",
+        "DPASyn_plus": "false"
+      },
+      "fastest": "OE",
+      "fastest_s": 27.4044
+    },
+    {
+      "family": "single-pass",
+      "task": "msp",
+      "times": {
+        "AutoLifter": 127.772
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "fail",
+        "Relish": "fail",
+        "ESolver": "fail",
+        "Parsynt17": "missing",
+        "Parsynt21": "missing",
+        "DPASyn": "false",
+        "DPASyn_plus": "false"
+      },
+      "fastest": "AutoLifter",
+      "fastest_s": 127.772
+    },
+    {
+      "family": "single-pass",
+      "task": "max_1s_p",
+      "times": {
+        "AutoLifter": 2.92108
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "fail",
+        "Relish": "fail",
+        "ESolver": "fail",
+        "Parsynt17": "missing",
+        "Parsynt21": "missing",
+        "DPASyn": "false",
+        "DPASyn_plus": "false"
+      },
+      "fastest": "AutoLifter",
+      "fastest_s": 2.92108
+    },
+    {
+      "family": "single-pass",
+      "task": "mas",
+      "times": {},
+      "statuses": {
+        "AutoLifter": "fail",
+        "OE": "fail",
+        "Relish": "fail",
+        "ESolver": "fail",
+        "Parsynt17": "missing",
+        "Parsynt21": "missing",
+        "DPASyn": "false",
+        "DPASyn_plus": "false"
+      },
+      "fastest": null,
+      "fastest_s": null
+    },
+    {
+      "family": "single-pass",
+      "task": "mmm",
+      "times": {
+        "DPASyn_plus": 83.815223
+      },
+      "statuses": {
+        "AutoLifter": "fail",
+        "OE": "fail",
+        "Relish": "fail",
+        "ESolver": "fail",
+        "Parsynt17": "missing",
+        "Parsynt21": "missing",
+        "DPASyn": "false",
+        "DPASyn_plus": "true"
+      },
+      "fastest": "DPASyn_plus",
+      "fastest_s": 83.815223
+    },
+    {
+      "family": "single-pass",
+      "task": "mis",
+      "times": {
+        "AutoLifter": 1.13202,
+        "OE": 0.898406,
+        "DPASyn": 1.02347,
+        "DPASyn_plus": 0.512721
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "success",
+        "Relish": "fail",
+        "ESolver": "fail",
+        "Parsynt17": "missing",
+        "Parsynt21": "missing",
+        "DPASyn": "true",
+        "DPASyn_plus": "true"
+      },
+      "fastest": "DPASyn_plus",
+      "fastest_s": 0.512721
+    },
+    {
+      "family": "longest-segment",
+      "task": "page9-1",
+      "times": {
+        "AutoLifter": 0.529772,
+        "OE": 0.485959,
+        "Relish": 0.625375,
+        "ESolver": 14.9924
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "success",
+        "Relish": "success",
+        "ESolver": "success",
+        "Parsynt17": "missing",
+        "Parsynt21": "missing",
+        "DPASyn": "missing",
+        "DPASyn_plus": "missing"
+      },
+      "fastest": "OE",
+      "fastest_s": 0.485959
+    },
+    {
+      "family": "longest-segment",
+      "task": "page9-2",
+      "times": {
+        "AutoLifter": 1.1123,
+        "OE": 1.00356,
+        "Relish": 4.35386
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "success",
+        "Relish": "success",
+        "ESolver": "fail",
+        "Parsynt17": "missing",
+        "Parsynt21": "missing",
+        "DPASyn": "missing",
+        "DPASyn_plus": "missing"
+      },
+      "fastest": "OE",
+      "fastest_s": 1.00356
+    },
+    {
+      "family": "longest-segment",
+      "task": "page10-1",
+      "times": {
+        "AutoLifter": 1.76597,
+        "OE": 5.88311
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "success",
+        "Relish": "fail",
+        "ESolver": "fail",
+        "Parsynt17": "missing",
+        "Parsynt21": "missing",
+        "DPASyn": "missing",
+        "DPASyn_plus": "missing"
+      },
+      "fastest": "AutoLifter",
+      "fastest_s": 1.76597
+    },
+    {
+      "family": "longest-segment",
+      "task": "page12",
+      "times": {
+        "AutoLifter": 5.48964,
+        "OE": 4.51712,
+        "Relish": 7.70809
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "success",
+        "Relish": "success",
+        "ESolver": "fail",
+        "Parsynt17": "missing",
+        "Parsynt21": "missing",
+        "DPASyn": "missing",
+        "DPASyn_plus": "missing"
+      },
+      "fastest": "OE",
+      "fastest_s": 4.51712
+    },
+    {
+      "family": "longest-segment",
+      "task": "page20",
+      "times": {
+        "AutoLifter": 12.1461,
+        "OE": 10.7502
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "success",
+        "Relish": "fail",
+        "ESolver": "fail",
+        "Parsynt17": "missing",
+        "Parsynt21": "missing",
+        "DPASyn": "missing",
+        "DPASyn_plus": "missing"
+      },
+      "fastest": "OE",
+      "fastest_s": 10.7502
+    },
+    {
+      "family": "longest-segment",
+      "task": "page21",
+      "times": {},
+      "statuses": {
+        "AutoLifter": "fail",
+        "OE": "fail",
+        "Relish": "fail",
+        "ESolver": "fail",
+        "Parsynt17": "missing",
+        "Parsynt21": "missing",
+        "DPASyn": "missing",
+        "DPASyn_plus": "missing"
+      },
+      "fastest": null,
+      "fastest_s": null
+    },
+    {
+      "family": "longest-segment",
+      "task": "page22-1",
+      "times": {
+        "AutoLifter": 39.0559,
+        "OE": 160.617
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "success",
+        "Relish": "fail",
+        "ESolver": "fail",
+        "Parsynt17": "missing",
+        "Parsynt21": "missing",
+        "DPASyn": "missing",
+        "DPASyn_plus": "missing"
+      },
+      "fastest": "AutoLifter",
+      "fastest_s": 39.0559
+    },
+    {
+      "family": "longest-segment",
+      "task": "page22-2",
+      "times": {
+        "AutoLifter": 100.022,
+        "OE": 144.252
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "success",
+        "Relish": "fail",
+        "ESolver": "fail",
+        "Parsynt17": "missing",
+        "Parsynt21": "missing",
+        "DPASyn": "missing",
+        "DPASyn_plus": "missing"
+      },
+      "fastest": "AutoLifter",
+      "fastest_s": 100.022
+    },
+    {
+      "family": "segment-tree",
+      "task": "sum-plus",
+      "times": {
+        "AutoLifter": 20.7377,
+        "OE": 27.0103,
+        "Relish": 20.7149,
+        "ESolver": 21.5056
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "success",
+        "Relish": "success",
+        "ESolver": "success",
+        "Parsynt17": "missing",
+        "Parsynt21": "missing",
+        "DPASyn": "missing",
+        "DPASyn_plus": "missing"
+      },
+      "fastest": "Relish",
+      "fastest_s": 20.7149
+    },
+    {
+      "family": "segment-tree",
+      "task": "sum-cover",
+      "times": {
+        "AutoLifter": 18.7586,
+        "OE": 24.8257,
+        "Relish": 18.5484,
+        "ESolver": 18.4771
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "success",
+        "Relish": "success",
+        "ESolver": "success",
+        "Parsynt17": "missing",
+        "Parsynt21": "missing",
+        "DPASyn": "missing",
+        "DPASyn_plus": "missing"
+      },
+      "fastest": "ESolver",
+      "fastest_s": 18.4771
+    },
+    {
+      "family": "segment-tree",
+      "task": "sqrsum-plus",
+      "times": {
+        "AutoLifter": 173.655,
+        "OE": 218.256,
+        "Relish": 122.462
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "success",
+        "Relish": "success",
+        "ESolver": "fail",
+        "Parsynt17": "missing",
+        "Parsynt21": "missing",
+        "DPASyn": "missing",
+        "DPASyn_plus": "missing"
+      },
+      "fastest": "Relish",
+      "fastest_s": 122.462
+    },
+    {
+      "family": "segment-tree",
+      "task": "sqrsum-cover",
+      "times": {
+        "AutoLifter": 29.1935,
+        "OE": 29.792,
+        "Relish": 29.1322,
+        "ESolver": 219.919
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "success",
+        "Relish": "success",
+        "ESolver": "success",
+        "Parsynt17": "missing",
+        "Parsynt21": "missing",
+        "DPASyn": "missing",
+        "DPASyn_plus": "missing"
+      },
+      "fastest": "Relish",
+      "fastest_s": 29.1322
+    },
+    {
+      "family": "segment-tree",
+      "task": "mts-neg",
+      "times": {
+        "AutoLifter": 17.2264,
+        "OE": 18.107,
+        "Relish": 243.719
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "success",
+        "Relish": "success",
+        "ESolver": "fail",
+        "Parsynt17": "missing",
+        "Parsynt21": "missing",
+        "DPASyn": "missing",
+        "DPASyn_plus": "missing"
+      },
+      "fastest": "AutoLifter",
+      "fastest_s": 17.2264
+    },
+    {
+      "family": "segment-tree",
+      "task": "mts-cover",
+      "times": {
+        "AutoLifter": 25.1118,
+        "OE": 25.6763,
+        "Relish": 161.557
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "success",
+        "Relish": "success",
+        "ESolver": "fail",
+        "Parsynt17": "missing",
+        "Parsynt21": "missing",
+        "DPASyn": "missing",
+        "DPASyn_plus": "missing"
+      },
+      "fastest": "AutoLifter",
+      "fastest_s": 25.1118
+    },
+    {
+      "family": "segment-tree",
+      "task": "mss-neg",
+      "times": {
+        "AutoLifter": 63.152
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "fail",
+        "Relish": "fail",
+        "ESolver": "fail",
+        "Parsynt17": "missing",
+        "Parsynt21": "missing",
+        "DPASyn": "missing",
+        "DPASyn_plus": "missing"
+      },
+      "fastest": "AutoLifter",
+      "fastest_s": 63.152
+    },
+    {
+      "family": "segment-tree",
+      "task": "mss-cover",
+      "times": {
+        "AutoLifter": 46.0883
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "fail",
+        "Relish": "fail",
+        "ESolver": "fail",
+        "Parsynt17": "missing",
+        "Parsynt21": "missing",
+        "DPASyn": "missing",
+        "DPASyn_plus": "missing"
+      },
+      "fastest": "AutoLifter",
+      "fastest_s": 46.0883
+    },
+    {
+      "family": "segment-tree",
+      "task": "min-neg",
+      "times": {
+        "AutoLifter": 10.688,
+        "OE": 13.3983,
+        "Relish": 9.16296,
+        "ESolver": 200.343
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "success",
+        "Relish": "success",
+        "ESolver": "success",
+        "Parsynt17": "missing",
+        "Parsynt21": "missing",
+        "DPASyn": "missing",
+        "DPASyn_plus": "missing"
+      },
+      "fastest": "Relish",
+      "fastest_s": 9.16296
+    },
+    {
+      "family": "segment-tree",
+      "task": "second_min-neg",
+      "times": {
+        "AutoLifter": 21.9378,
+        "OE": 32.4159
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "success",
+        "Relish": "fail",
+        "ESolver": "fail",
+        "Parsynt17": "missing",
+        "Parsynt21": "missing",
+        "DPASyn": "missing",
+        "DPASyn_plus": "missing"
+      },
+      "fastest": "AutoLifter",
+      "fastest_s": 21.9378
+    },
+    {
+      "family": "segment-tree",
+      "task": "third_min-neg",
+      "times": {
+        "AutoLifter": 79.7952
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "fail",
+        "Relish": "fail",
+        "ESolver": "fail",
+        "Parsynt17": "missing",
+        "Parsynt21": "missing",
+        "DPASyn": "missing",
+        "DPASyn_plus": "missing"
+      },
+      "fastest": "AutoLifter",
+      "fastest_s": 79.7952
+    },
+    {
+      "family": "segment-tree",
+      "task": "max1s-cover",
+      "times": {
+        "AutoLifter": 20.7104
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "fail",
+        "Relish": "fail",
+        "ESolver": "fail",
+        "Parsynt17": "missing",
+        "Parsynt21": "missing",
+        "DPASyn": "missing",
+        "DPASyn_plus": "missing"
+      },
+      "fastest": "AutoLifter",
+      "fastest_s": 20.7104
+    },
+    {
+      "family": "segment-tree",
+      "task": "max1s_p-cover",
+      "times": {
+        "AutoLifter": 35.8753
+      },
+      "statuses": {
+        "AutoLifter": "success",
+        "OE": "fail",
+        "Relish": "fail",
+        "ESolver": "fail",
+        "Parsynt17": "missing",
+        "Parsynt21": "missing",
+        "DPASyn": "missing",
+        "DPASyn_plus": "missing"
+      },
+      "fastest": "AutoLifter",
+      "fastest_s": 35.8753
+    }
+  ]
+}
