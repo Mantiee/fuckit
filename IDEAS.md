@@ -28,3 +28,6 @@ Focus on a measured problem rather than architecture names: continually discover
 
 ## v0.9 iteration 7
 Use PSE as external GPU-native symbolic-discovery baseline, if qualified. Seek a mechanism that learns which computational candidates need not be generated at all across novel structures; no novelty or efficiency claim. The acquisition-cost screen gives quantitative constraints and rejects confusing component speed with end-to-end cost. See `research/V09_ACQUISITION_COST_SCREEN.md`.
+
+## v0.9 iteration 8
+Unresolved mechanism families plus revocable decision certificates are a design question, not a new architecture claim. Closest methods and explicit counterexample in `research/V09_HYPOTHESIS_FAMILIES.md`. Need a distinct algorithm addressing unknown dependency structure and changing goals, with equal-quality all-in cost headroom.
