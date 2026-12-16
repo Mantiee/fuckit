@@ -57,3 +57,6 @@ These are primary-paper abstract/method search results, not an exhaustive novelt
 
 ## v0.9 breakthrough research checkpoint
 See `research/V09_BREAKTHROUGH_SCREEN.md` for verified literature links, overlapping mechanisms, adverse baselines and analytical 100–1000x cost filter. Self-adjusting computation, sparse causal mechanism transfer, CAMPs, CEGAR, generalized planning with soundness conditions, iSAM2 and incremental SAT/#SAT are established. No distinct validated breakthrough mechanism found; do not implement a known technique under a new name. Research-only, no run.
+
+## v0.9 iteration 2: active information acquisition
+See `research/V09_ACTIVE_INFORMATION_SCREEN.md`: automatic reformulation, hidden tractable backdoors, learned constraints, active causal design, adaptive automata learning, compositional contracts, group testing, active synthesis queries and robot scientist prior art. Analytical example exposes query-count vs actual work confound; no breakthrough candidate or experiment.
