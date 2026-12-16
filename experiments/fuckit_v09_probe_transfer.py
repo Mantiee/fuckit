@@ -249,8 +249,13 @@ def self_test():
     refs=[model(0),model(1),model(2)]
     a,m=compile_probes(refs,["a","b"],"culture")
     b,n=compile_probes(refs,["a","b"],"coverage")
-    assert ("a",) in a and m["feature_count"]>0
-    assert sum(map(len,b))<=BUDGET and n["feature_count"]==12
+    # b resets either state to s; a then distinguishes all 12 cross-model pairs.
+    # The single-letter a distinguishes only 7 cross-model pairs.
+    assert a==[("b","a")] and m["feature_count"]==12, (a,m)
+    assert b==[("a",),("b",),("a","a"),("a","b")] and n["feature_count"]==12, (b,n)
+    d,p=compile_probes(refs,["a","b"],"characterization")
+    assert d==[("a",)] and p["feature_count"]==2, (d,p)
+    assert all(sum(map(len,words))<=BUDGET for words in (a,b,d))
     assert compile_probes(refs,["a","b"],"culture")[0]==a
     print("PROBE COMPILER SELF-TEST PASS",flush=True)
 
