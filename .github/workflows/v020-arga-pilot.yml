@@ -1,4 +1,4 @@
-name: v020 ARGA bounded pilot
+name: v020 ARGA bounded pilot corrected split
 on:
   push:
     branches: [v020-arga-pilot]
