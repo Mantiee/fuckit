@@ -21,3 +21,5 @@ Do not repeat these unchanged. A rejected experiment is not necessarily a reject
 | v0.6 single-vector plastic memory on switching linear classification | NO_GO_SCALE: consistent benefit over chance-level GRU and disabled plastic state, but classical switch-aware logistic mixture wins every seed, ID and OOD. Keep as diagnostic; do not scale unchanged. Short training budget and classical timing prior limit interpretation. |
 
 | Iterating v0.7/v0.7b fixed classifiers as architecture research | Closed diagnostic: both neural and classical learners benefit from full failure outcomes; not evidence of architectural novelty. Use as positive control only, no more classifier leaderboard work. |
+
+| v0.8 fixed grid DSL plus learned macros/contextual search priorities | NO_BREAKTHROUGH. Real ARC-AGI-2 training holdout, 5/160 solved for all arms; learned brain ~2.35x slower parallel wall than static at same solved count. Reject unchanged direction; DSL expressivity vs search failure not yet separated. |
