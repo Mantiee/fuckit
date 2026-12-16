@@ -1,0 +1,322 @@
+{
+  "ids": [
+    "6aa20dc0",
+    "39e1d7f9",
+    "8d510a79",
+    "6c434453",
+    "a1570a43",
+    "3c9b0459",
+    "dc433765",
+    "4093f84a",
+    "25d8a9c8",
+    "e509e548",
+    "0d3d703e",
+    "7447852a"
+  ],
+  "baseline_count": 0,
+  "counts": null,
+  "wall": {
+    "prep": 60.045153868,
+    "base": 50.134314750000016,
+    "verify": 0.0015104640000060954
+  },
+  "total_s": 110.19920597199999,
+  "transfer_skipped": "baseline <3/12 or no templates",
+  "teacher": {
+    "templates": [
+      {
+        "ab": "cc4",
+        "ptr": "no1:node",
+        "seq": [
+          "check-condition(node-color(no1,$color0$))",
+          "goto(3,!(( zf = 1 )))",
+          "hollow-rectangle(no1,$color1$)",
+          "inc(no1)",
+          "goto(0,!(( zf = 1 )))",
+          "end"
+        ],
+        "support": [
+          "50cb2852",
+          "bb43febb"
+        ],
+        "examples": [
+          [
+            "color-0",
+            "color-8"
+          ],
+          [
+            "color-0",
+            "color-2"
+          ]
+        ]
+      },
+      {
+        "ab": "cc4_background_removed_corner_check",
+        "ptr": "no1:node,no2:node",
+        "seq": [
+          "check-condition(node-color(no1,$color0$))",
+          "goto(3,!(( zf = 0 )))",
+          "mirror(no2,no1)",
+          "inc(no1)",
+          "goto(0,!(( zf = 1 )))",
+          "clear(no1)",
+          "inc(no2)",
+          "goto(0,!(( zf = 1 )))",
+          "end"
+        ],
+        "support": [
+          "6855a6e4",
+          "f8a8fe49"
+        ],
+        "examples": [
+          [
+            "color-2"
+          ],
+          [
+            "color-2"
+          ]
+        ]
+      },
+      {
+        "ab": "pixels",
+        "ptr": "no1:node,co1:color",
+        "seq": [
+          "check-condition(node-similar(no1,co1))",
+          "goto(3,!(( zf = 1 )))",
+          "update-color(no1,co1,$color0$)",
+          "inc(no1)",
+          "goto(0,!(( zf = 1 )))",
+          "clear(no1)",
+          "inc(co1)",
+          "goto(0,!(( zf = 1 )))",
+          "end"
+        ],
+        "support": [
+          "7f4411dc",
+          "91714a58"
+        ],
+        "examples": [
+          [
+            "color-0"
+          ],
+          [
+            "color-0"
+          ]
+        ]
+      },
+      {
+        "ab": "cc4",
+        "ptr": "no1:node",
+        "seq": [
+          "check-condition(node-size(no1,$size0$))",
+          "goto(5,!(( zf = 1 )))",
+          "check-condition(node-size(no1,$size1$))",
+          "goto(6,!(( zf = 0 )))",
+          "update-color(no1,$color2$,$color3$)",
+          "update-color(no1,$color2$,$color4$)",
+          "update-color(no1,$color2$,$color5$)",
+          "inc(no1)",
+          "goto(0,!(( zf = 1 )))",
+          "end"
+        ],
+        "support": [
+          "6e82a1ae",
+          "e8593010"
+        ],
+        "examples": [
+          [
+            "size-3",
+            "size-2",
+            "color-5",
+            "color-3",
+            "color-2",
+            "color-1"
+          ],
+          [
+            "size-1",
+            "size-2",
+            "color-0",
+            "color-2",
+            "color-3",
+            "color-1"
+          ]
+        ]
+      }
+    ],
+    "seconds": 0.004948742999999922,
+    "teacher_reported_seconds": 4004
+  },
+  "setup": {
+    "6aa20dc0": {
+      "rc": 0,
+      "tail": "\n  0%|          | 0/1 [00:00<?, ?it/s]\n100%|██████████| 1/1 [00:06<00:00,  6.08s/it]\n100%|██████████| 1/1 [00:06<00:00,  6.08s/it]\n",
+      "seconds": 26.950685726000003
+    },
+    "39e1d7f9": {
+      "rc": null,
+      "tail": "TIMEOUT",
+      "seconds": 60.038475881
+    },
+    "8d510a79": {
+      "rc": 0,
+      "tail": "\n  0%|          | 0/1 [00:00<?, ?it/s]\n100%|██████████| 1/1 [00:01<00:00,  1.15s/it]\n100%|██████████| 1/1 [00:01<00:00,  1.15s/it]\n",
+      "seconds": 22.023267417999996
+    },
+    "6c434453": {
+      "rc": 0,
+      "tail": "\n  0%|          | 0/1 [00:00<?, ?it/s]\n100%|██████████| 1/1 [00:00<00:00,  1.66it/s]\n100%|██████████| 1/1 [00:00<00:00,  1.66it/s]\n",
+      "seconds": 21.452832517999994
+    },
+    "a1570a43": {
+      "rc": 0,
+      "tail": "\n  0%|          | 0/1 [00:00<?, ?it/s]\n100%|██████████| 1/1 [00:00<00:00,  1.30it/s]\n100%|██████████| 1/1 [00:00<00:00,  1.29it/s]\n",
+      "seconds": 1.4215590059999954
+    },
+    "3c9b0459": {
+      "rc": 0,
+      "tail": "\n  0%|          | 0/1 [00:00<?, ?it/s]\n100%|██████████| 1/1 [00:00<00:00,  5.54it/s]\n100%|██████████| 1/1 [00:00<00:00,  5.53it/s]\n",
+      "seconds": 0.9033338200000003
+    },
+    "dc433765": {
+      "rc": 0,
+      "tail": "\n  0%|          | 0/1 [00:00<?, ?it/s]\n100%|██████████| 1/1 [00:00<00:00,  2.63it/s]\n100%|██████████| 1/1 [00:00<00:00,  2.63it/s]\n",
+      "seconds": 1.0366991900000073
+    },
+    "4093f84a": {
+      "rc": 0,
+      "tail": "\n  0%|          | 0/1 [00:00<?, ?it/s]\n100%|██████████| 1/1 [00:02<00:00,  2.01s/it]\n100%|██████████| 1/1 [00:02<00:00,  2.01s/it]\n",
+      "seconds": 2.697186512000002
+    },
+    "25d8a9c8": {
+      "rc": 0,
+      "tail": "\n  0%|          | 0/1 [00:00<?, ?it/s]\n100%|██████████| 1/1 [00:00<00:00,  6.94it/s]\n100%|██████████| 1/1 [00:00<00:00,  6.93it/s]\n",
+      "seconds": 0.8214129190000108
+    },
+    "e509e548": {
+      "rc": 0,
+      "tail": "\n  0%|          | 0/1 [00:00<?, ?it/s]\n100%|██████████| 1/1 [00:01<00:00,  1.60s/it]\n100%|██████████| 1/1 [00:01<00:00,  1.60s/it]\n",
+      "seconds": 2.308665781000002
+    },
+    "0d3d703e": {
+      "rc": 0,
+      "tail": "\n  0%|          | 0/1 [00:00<?, ?it/s]\n100%|██████████| 1/1 [00:00<00:00,  7.48it/s]\n100%|██████████| 1/1 [00:00<00:00,  7.46it/s]\n",
+      "seconds": 0.8290195689999962
+    },
+    "7447852a": {
+      "rc": 0,
+      "tail": "\n  0%|          | 0/1 [00:00<?, ?it/s]\n100%|██████████| 1/1 [00:01<00:00,  1.70s/it]\n100%|██████████| 1/1 [00:01<00:00,  1.70s/it]\n",
+      "seconds": 2.3477413309999946
+    }
+  },
+  "base": {
+    "8d510a79": {
+      "program": null,
+      "seconds": 19.557938796000002,
+      "attempts": 20,
+      "error": null
+    },
+    "a1570a43": {
+      "program": null,
+      "seconds": 20.011173990999993,
+      "attempts": 29,
+      "error": null
+    },
+    "6c434453": {
+      "program": null,
+      "seconds": 20.022412339,
+      "attempts": 28,
+      "error": null
+    },
+    "6aa20dc0": {
+      "program": null,
+      "seconds": 20.032881422999992,
+      "attempts": 11,
+      "error": null
+    },
+    "25d8a9c8": {
+      "program": null,
+      "seconds": 7.592055740000006,
+      "attempts": 22,
+      "error": null
+    },
+    "3c9b0459": {
+      "program": null,
+      "seconds": 9.727590030000016,
+      "attempts": 28,
+      "error": null
+    },
+    "dc433765": {
+      "program": null,
+      "seconds": 11.298343953,
+      "attempts": 16,
+      "error": null
+    },
+    "0d3d703e": {
+      "program": null,
+      "seconds": 5.160453072999985,
+      "attempts": 18,
+      "error": null
+    },
+    "4093f84a": {
+      "program": null,
+      "seconds": 20.050896276999993,
+      "attempts": 15,
+      "error": null
+    },
+    "e509e548": {
+      "program": null,
+      "seconds": 20.042750329,
+      "attempts": 15,
+      "error": null
+    },
+    "7447852a": {
+      "program": null,
+      "seconds": 18.821794057999995,
+      "attempts": 24,
+      "error": null
+    }
+  },
+  "scores": {
+    "3c9b0459": {
+      "base": false
+    },
+    "8d510a79": {
+      "base": false
+    },
+    "4093f84a": {
+      "base": false
+    },
+    "6c434453": {
+      "base": false
+    },
+    "25d8a9c8": {
+      "base": false
+    },
+    "e509e548": {
+      "base": false
+    },
+    "39e1d7f9": {
+      "base": false
+    },
+    "6aa20dc0": {
+      "base": false
+    },
+    "dc433765": {
+      "base": false
+    },
+    "a1570a43": {
+      "base": false
+    },
+    "0d3d703e": {
+      "base": false
+    },
+    "7447852a": {
+      "base": false
+    }
+  },
+  "transfer": {},
+  "transfer_scores": {},
+  "run": 49935813437,
+  "job": 153910874129,
+  "workflow": "e603ed0f311b9e328ce46d0d1f5205f1c5b4c8b9"
+}
