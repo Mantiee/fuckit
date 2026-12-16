@@ -1,0 +1,73 @@
+# Experiment ledger (2026-12-16)
+
+Historical summaries below are reconstructed from the conversation and uploaded logs, not independently rerun. Scores are as printed. Scripts are preserved under experiments/; run them from that directory in native Windows CMD with required dependencies. Older numerical results are conversation-derived; raw JSON/checkpoints remain on user's PC. Distinguish reported results from hypotheses.
+
+## State-transfer probe
+Script: state_transfer_probe.py. Synthetic common similarity transform across 1024 operators, 3 seeds. Favorable transfer needed 32 vs 16384 target queries (512x); repaired cases 1054/1182 queries (13.9-15.5x). Including source observations only ~1.86-2x. Measured time ~0.13 vs 0.0003 s; diagnostic missed crafted blind spot 0/3. NO-GO: benchmark assumes common structure; sample efficiency is not compute efficiency.
+
+## v0.1 and v0.2
+- fuckit_v01.py: evolved feature mask and 3 plastic parameters, population 128, 40 generations, 3 seeds, 5.5 s. Held-out cost ID/OOD evolved 68.61/64.67%, classical selected-feature SGD 72.19/65.81% (historical reported metrics; direction/definition must be verified against code). NO-GO; simple feature selection and fixed learning rule, not emergent intelligence.
+- fuckit_v02.py: mutable four-instruction learning program, online regression, 3 seeds, 27.3 s. Mean OOD 0.6744 vs random .6883, SGD .7123, NLMS .7114, ~13x slower inference; search ~3.5 s vs classical .03-.136 s. Rediscovered variants of NLMS; no compelling compute advantage.
+
+## v0.3 ecosystem and audit
+fuckit_v03.py initially crashed due to shadowing init; use fuckit_v03_fixed.py. Four arms private/shared resource x board/no-board, 64 organisms each, 48 steps/life, 80 generations, 3 seeds, 33.6 s. Original solo energies per seed [private_no_board, shared_no_board, private_board, shared_board] = [26.448,12.194,25.395,12.037]; [25.608,10.687,14.291,12.405]; [24.330,12.100,26.269,12.391]. Heuristic 30.746,31.726,32.503. Solo gate NO_GO_OR_INCOMPLETE 3/3. Board message averages lost individual context; plasticity delta negative in 9/12. Simulated cost not hardware FLOPs.
+Audit: python fuckit_v03_audit.py, 67.6 s, 3 seeds, matched evaluation all four environments and mixed lineages pairwise duels, board on/off, reversed placements. Shared/no-board beat private/no-board in all 6 direct contests. Solo inferiority partly specialization, not proof competition worsens intelligence. Matched means in same order: private/no board [24.37,11.69,21.29,12.23]; competition/no board [31.13,29.78,28.57,28.39]; competition+board [17.21,27.51,31.42,28.77]. No reliable cultural benefit. No teacher/developmental genome.
+
+## v0.4 engineering qualification
+FUCKIT_V04_SPEC.md, fuckit_v04_core.py (30/30 PASS, 0.291 s), fuckit_v04_loop.py (16/16 PASS, 0.197 s). RTX 3090. DNA changes developed topology and operation; recurrent memory; newborn state reset; bounded compositional tools; individual failure records with context/provenance; public artifacts persist; exact checkpoint replay and RNG. Handwritten positive controls. No autonomous evolution, learning efficacy, teacher or structural growth. First toy y=(x+3)k mod 256 trivially invertible; not a scientific benchmark.
+
+## v0.4 cultural artifact gate
+python fuckit_v04_experiment.py, 3 seeds, 12 dev + 8 held-out tasks/seed, 1024 candidates/task, 24576 test candidates/arm, 26.89 s. No dev task fully solved by any arm; no cultural bootstrap. Held-out:
+| Arm | Solved/24 | Accuracy | Test s | Reused winners | Failure ancestry |
+|---|---:|---:|---:|---:|---:|
+| private | 1 | .1229 | 1.163 | 0 | 0 |
+| success | 3 | .1780 | 1.392 | 4 | 0 |
+| success_failure | 0 | .0903 | 1.534 | 16 | 16 |
+| selective | 1 | .1141 | 1.310 | 0 | 0 |
+| fixed_social | 1 | .1205 | 1.514 | 17 | 17 |
+| restart | 2 | .1427 | 1.152 | 0 | 0 |
+| immortal | 1 | .1377 | 1.187 | 15 | 0 |
+| beam | 0 | .0354 | .602 | 0 | 0 |
+No evidence of useful culture; reusing failed programs is not causal failure learning. Report folder 20261216_075625_experiment. No teacher/ecological duels/lifetime structural growth.
+
+## v0.4 teacher bootstrap
+python fuckit_v04_teacher_gate.py, frozen deterministic demonstrations, not LLM; no test-time teacher, 35 disjoint test tasks, 28.89 s.
+| Arm | Solved/35 | Accuracy | Test s |
+|---|---:|---:|---:|
+| private | 5 | .2045 | 1.691 |
+| demo_success | 6 | .2521 | 2.202 |
+| demo_success_failure | 6 | .2405 | 2.146 |
+| demo_fixed | 7 | .2461 | 2.151 |
+| beam_private | 3 | .1804 | 3.197 |
+| beam_demo | 5 | .1854 | 2.119 |
+| enumerate_demo | 12 | .3656 | .101 |
+Enumeration solved 11/11 one-step, 1/12 two-step, 0/12 unlinked. Success+failure two-step 3/12 vs success 1/12, unlinked both 0/12. Small heterogeneous samples, not proof of failure learning. Classical enumerator wins overall at ~22x lower test wall time than demo_success. Report folder 20261216_075904_teacher_gate.
+
+## v0.4 exact baseline - domain closed
+python fuckit_v04_exact_baseline.py; reversible permutation DSL, meet-in-the-middle. Prefix maps 194, suffix 2178, shared setup .1521 s. No hidden-label selection. 35/35 candidate coverage; unique 31/35. Exact_private 33/35 solved, .9995 acc, .1522 s test; exact_demo 35/35, 1.000, .2508 s test. Whole run .734 s. Report folder 20261216_080231_exact_baseline. NO-GO for domain: strong baseline trivially dominates; no further permutation training.
+
+## v0.5 Crafter pilot
+Native Windows CMD: `set "PYTHONUTF8=1" && python -m pip install crafter==1.8.3 && python fuckit_v05_crafter.py`. CP1252 decode issue fixed by PYTHONUTF8=1. CPU sim, CUDA training/inference. 121011 trainable params reported. 24 rounds x256 =6144 interactions/arm; one seed; 8 frozen held-out worlds; scores random 1.101, recurrent 1.013, plastic 1.969, plastic_disabled 1.221. Mean achievements 1.750/2.250/2.750/2.125. Test times 4.75/7.29/7.38/7.63 s. Not leaderboard protocol, no evolution or culture. Report folder 20261216_080920_crafter.
+
+## v0.5 frozen validation
+`python -m pip install psutil && python fuckit_v05_validate.py`; 32 fresh worlds/arm, batch8, life512, frozen. Scores 1.5047/1.5163/1.8450/1.6231; mean achievements 2.406/2.469/2.781/2.625; elapsed 72 s, ~293 interactions/s. Plastic vs random +.34036 CI [-.09858,.69450]; vs recurrent +.32870 [-.04888,.53928]; vs disabled +.22197 [-.11818,.41289]; all conditional world bootstrap intervals cross zero; same training seed. Report validate_20261216_081127.
+
+## v0.5 independent replication
+python fuckit_v05_replicate.py; seeds 1,2,3; 6144 train interactions/arm/seed; 16 fresh worlds/arm/seed; elapsed 4m18s. Scores in random/recurrent/plastic/disabled order:
+- 1: 1.5439/1.4091/1.3570/1.6241
+- 2: 1.4507/1.4282/1.8100/1.4045
+- 3: 1.1896/1.2097/1.2211/1.0860
+Plastic vs random/recurrent/disabled mean paired deltas +.06796/+.11371/+.09121, 2/3 wins each. Inconclusive. CPU process ~100% one logical core, total CPU ~10-25%, GPU often 10-40%, torch 20-22 MiB. Report folder 20261216_081545_replicate.
+
+## v0.5 throughput qualification
+python fuckit_v05_speed_probe.py; 16 worlds x96 ticks, workers 0,2,4,8,16: 514.55,775.56,1122.78,1203.88,1420.16 steps/s, max 2.76x, all parallel traces failed parity. Do not use this transport as-is.
+python fuckit_v05_speed_fixed.py; runtime-only stable creature ordering, duplicate serial reproducible; 32 worlds x160 ticks. All traces equal. Workers 0/0/2/4/8/12/16: 481.51/473.48/784.82/1209.12/1287.34/1562.46/1546.79 steps/s; best 12 workers 3.245x, 6.30 s including startup vs 17.54 s first serial. At 12 workers policy .4218 s, env+IPC 2.2916 s of 3.2769 s rollout; CPU ~42%, GPU ~27%. Report folder 20261216_082401_speed_fixed. Parity in this qualification is not proof of parity for every possible seed.
+
+## v0.5 parallel training (latest)
+python fuckit_v05_parallel_train.py; 12 persistent workers, 32 envs, seeds 4,5,6, 32768 train steps/arm/seed (196608 across two trained arms), 32 rounds, four eval arms x32 worlds x3 =384. 4m50s, 858.25 training steps/s (reported). Scores:
+| Seed | Random | Recurrent | Plastic | Disabled |
+|---|---:|---:|---:|---:|
+|4|1.5146|1.6416|1.7518|1.2490|
+|5|1.4022|1.4966|1.8606|1.6390|
+|6|1.1790|1.6844|1.4904|1.6639|
+Plastic paired differences vs random [.23718,.45841,.31131], mean .33563, 3/3; vs recurrent [.11022,.36402,-.19402], mean .09340, 2/3; vs disabled [.50278,.22161,-.17359], mean .18360, 2/3. No decisive plasticity evidence. Changed batch and environment ordering vs previous experiment. Report folder 20261216_082741_parallel_train. Latest bottleneck env+IPC+transfer; often ~0.6-1.2 s/round, hardware underutilized. No larger run until next informative test and optimization are planned.

@@ -1,0 +1,20 @@
+# Negative results and traps
+
+Do not repeat these unchanged. A rejected experiment is not necessarily a rejected entire hypothesis.
+
+| Direction | Status and why |
+|---|---|
+| Similarity-transform state transfer as massive compute gain | NO-GO. Artificial shared structure, expensive source learning, 512x target-query gain not comparable total cost, missed exceptions; slower wall time. |
+| Evolved feature selection / fixed plastic coefficients (v0.1) | NO-GO as intelligence research. Classical selected-feature SGD adequate, not developmental genome. |
+| Tiny evolved update program (v0.2) | NO-GO. Rediscovered known NLMS-like rule at higher total cost; no orders-of-magnitude benefit. |
+| Food-only fixed recurrent ecosystem (v0.3) | Not a general-intelligence test; selection for specialized foraging. Competition remains interesting after matched audit. |
+| Solo-only evaluation of competing populations | Invalid comparison due resource economy / specialization. Mixed duels and matched worlds required. |
+| Averaged public board as culture | No reliable benefit; averages discard individual provenance. Do not conclude culture itself fails. |
+| v0.4 affine modulo arithmetic | Trivial algebra. Engineering fixture only. |
+| v0.4 permutation DSL | CLOSED: exact meet-in-the-middle 33/35 without teacher, 35/35 with demos, <1 s whole run. Evolved search much worse. No more scale. |
+| Copying failed artifacts as learning from mistakes | Not causal inference; observed worse scores in v0.4, no reliable benefit even with deterministic demos. Need contextual counterfactual knowledge and independent exploration. |
+| Success-only social learning without successful dev tasks | Cannot test cumulative technology when no discoveries exist. Establish bootstrap and control information budgets. |
+| Small frozen validation as proof of plasticity | Inconclusive; confidence intervals cross zero; independent training seeds required. Larger v0.5 pilot still mixed. |
+| Parallelization without trace parity | Failed v05 speed probe; runtime stable creature ordering patch passed tested parity. Preserve patch and retest for new configurations. |
+| Maximizing utilization or simulated metabolism alone | Invalid efficiency goal. Useful end-to-end throughput and equal-quality total cost, not synthetic GPU usage or instruction counts. |
+| Coding before searching strong baselines | Repeated failure mode: benchmark solved by exact classical method. Research, adversarial audit, and baseline qualification first. |

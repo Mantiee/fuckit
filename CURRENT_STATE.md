@@ -1,0 +1,23 @@
+# Handoff - 2026-12-16
+
+## Current stage
+v0.5 Crafter. All experiments through the parallel-training run finished. No new training requested or started. Full project goal is not achieved; current model is a conventional small recurrent RL controller with a differentiable plasticity mechanism, NOT an evolved full Fuckit organism. v0.4 developmental DNA/tool/culture skeleton is a separate engineering fixture.
+
+Latest run: `experiments/fuckit_v05_parallel_train.py`, seeds 4,5,6; 12 persistent CPU processes, 32 environments, 32768 training interactions per arm/seed, 32 held-out worlds per arm/seed (384 evaluations total across four arms); elapsed 4m50s, reported training 858.25 steps/s.
+
+| Seed | Random | Recurrent | Plastic | Plastic disabled |
+|---|---:|---:|---:|---:|
+| 4 | 1.5146 | 1.6416 | 1.7518 | 1.2490 |
+| 5 | 1.4022 | 1.4966 | 1.8606 | 1.6390 |
+| 6 | 1.1790 | 1.6844 | 1.4904 | 1.6639 |
+
+Mean paired plastic advantage: +0.33563 vs random (3/3), +0.09340 vs recurrent (2/3), +0.18360 vs disabling plasticity (2/3). Recurrent mean 1.6075, plastic mean 1.7009, ~5.8% higher. This is inconsistent across seeds; no reliable superiority or breakthrough. Earlier 3 independent seeds with smaller budget also won 2/3, and initial validation's conditional world bootstrap intervals crossed zero. Do not pool differing training configurations as a controlled estimate.
+
+## Performance
+Serial-to-parallel frozen-policy parity passed after runtime-only stable creature ordering patch: 481.5 -> 1562.5 steps/s (3.245x), 12 workers, 32 worlds, 160 ticks. 16 workers slightly slower. The latest actual training remains much slower (858 steps/s); training logs show env+IPC+transfer commonly dominates. CPU often ~30-45%, GPU ~10-35%; torch allocated ~22 MiB. No reason to claim full utilization yet. Correctness gate: unchanged actions/observations/rewards/trace for fixed seeds and policy; changing batch/training configuration is a new experiment, not parity with previous learning results.
+
+## Next action (proposed, not implemented)
+Do not blindly scale current weak pilot. Research established GPU-native Crafter-like simulators (Craftax, JAX-based) and exact tradeoffs with native Windows/PyTorch CUDA; do not silently substitute JAX/WSL or change domain. Profile existing parallel trainer more finely: worker reset/world-generation versus simulation step versus serialization/copy/transfer, policy and backward; test whether persistent shared-memory batched observation buffers and overlapping independent rollouts improve throughput while maintaining trace parity and unchanged training data distribution. Benchmark meaningful end-to-end train steps/s and quality, not just frozen policy. Consider a much stronger standard RL baseline and a task where lifetime adaptation is actually necessary (latent-rule changes after training, memory and recovery tests). Only after qualification decide which experiment to run. Prioritize a small runnable next module. The user explicitly requested maximum useful compute and diagnostics, no Codex for now.
+
+## Artifacts and gaps
+Local user reports/checkpoints: `fuckit_v05_runs/20261216_082741_parallel_train/report.json`, earlier v05 run folders and v04 run folders. Full JSON and model checkpoints are not attached; only console output and scripts accessible. User ran CUDA; assistant container cannot verify CUDA. See EXPERIMENTS.md for prior negative results. No real LLM teacher, lifetime structural growth, ongoing open-ended ecological coevolution, or proven cultural cumulative intelligence yet.

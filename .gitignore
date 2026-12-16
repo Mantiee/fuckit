@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+fuckit_v04_runs/
+fuckit_v05_runs/
+*.tmp

@@ -1,0 +1,33 @@
+# Prior art and research map
+
+This is a historical research index, not a newly exhaustive literature review. Re-open primary methods and current literature before each new design. The v0.4 specification contains additional precise citations: experiments/FUCKIT_V04_SPEC.md. Unlinked entries below are search leads, not verified claims of novelty.
+
+## Biological inspiration
+- [Evolution of human intelligence](https://en.wikipedia.org/wiki/Evolution_of_human_intelligence), overview of competing ecological, social, energetic and cultural hypotheses.
+- [Evolution discussion](https://www.reddit.com/r/evolution/comments/1o7b32u/what_exactly_drove_humans_to_evolve_intelligence/), brainstorming only, not primary evidence. Path dependence and changing selective pressures inspired the project.
+- Richard Potts, Variability Selection: environmental variability can favor flexible adaptation. Flinn, Geary and Ward (2005), ecological dominance-social competition: social challenges can become important after ecological constraints loosen. Cultural Brain Hypothesis (2018): feedback between socially acquired knowledge and selection for brain capacity. These are hypotheses/models, not a proven linear sequence. Ecological/energetic alternatives matter.
+- Human vs LLM, fly connectome, mushroom bodies, ring attractors, multiple timescales, local plasticity, predictive coding, replay, compositional operators. The attractive general idea of state and biological credit assignment is not new; biological efficiency cannot be assumed transferable to GPU.
+- Animal intelligence inspiration: sensing, memory, adaptive learning, external memory, social learning, tool innovation, cooperation, planning, and generational culture. Preserve the concepts, not copyrighted video transcript.
+
+## Compute and learning
+- Baur-Strassen theorem: differentiating a fixed arithmetic computation can have constant-factor overhead. Merely replacing backprop does not guarantee orders-of-magnitude cost reduction at fixed forward pass and steps. Reduce amount of work, unnecessary learning, or exploit problem structure.
+- Prior art investigated: state-space models, DFA, predictive coding, CMP, PRISM, local learning, continual learning and dynamic sparse computation. These are search topics; compare their exact costs/scale and negative results rather than assuming a biological method is new.
+- Miconi et al., [Differentiable plasticity](https://arxiv.org/abs/1804.02464), and evolved plastic learning work (ICML 2023 search lead). v0.5 uses a plastic recurrent controller inspired by this; not a novel learning principle.
+
+## Evolution, competition and ecosystems
+- AutoML-Zero, HyperNEAT/embryogeny, gene regulation, Avida, AlphaEvolve/FunSearch, LLM-POET, XLand, POET, PAIRED. Established evolved programs, indirect genome encodings, coevolving environments and curriculum generation. Open-ended evolution remains unsolved; fitness cycling and specialization confound claims. Compare independent learners, archived generations, cross-play and total search cost.
+- [JaxLife](https://arxiv.org/abs/2409.00853) programmable multi-agent environment with evolving controllers/tools and social behavior; prior review noted lack of within-life weight updates. No demonstrated general intelligence. Verify exact methods before reusing.
+- [Artificial Generational Intelligence](https://arxiv.org/abs/2406.00392): prior review reported generational knowledge accumulation in-context and in-weights; need equal total cost, not merely equal experience.
+- Global progress in competitive co-evolution (2025 search lead): improvement vs contemporary opponents does not establish global progress.
+
+## Culture / negative experiences
+- [Social learning preserves both useful and useless theories by canalizing learners' exploration](https://pmc.ncbi.nlm.nih.gov/articles/PMC11775619/): culture can limit exploration.
+- [Trade-offs, control conditions, and alternative designs in the experimental study of cultural evolution](https://pubmed.ncbi.nlm.nih.gov/39556742/): prior review noted repeated individual learning outperformed social groups in its task. Include immortal/restart controls.
+- [Cultural evolution, social ratcheting and evolution of human division of labour](https://pmc.ncbi.nlm.nih.gov/articles/PMC11969390/): stylized model of limited individual memory/partial transmission, not a demonstration of general intelligence.
+- [No Experts, No Problem: Avoidance Learning from Bad Demonstrations](https://proceedings.nips.cc/paper_files/paper/2025/hash/292451739ffc63510bc8aac64c9ad23f-Abstract-Conference.html): negative demonstrations are established research. Need to distinguish context-dependent failures and causal constraints, and test whether a failed approach becomes valid after conditions change.
+- PNAS 2025 stable vs changing environments / transmission of procedures vs goals and causal relationships: historical search lead, precise bibliographic reference not retained; verify before relying on it.
+
+## Tool synthesis / benchmark selection
+- [Stitch](https://arxiv.org/abs/2211.16605), [DreamCoder](https://arxiv.org/abs/2006.08381): reusable program fragments and library induction already exist. Strong classical deduplicated search/composition control mandatory. v0.4 reversible DSL was trivial for exact MITM.
+- Alchemy (DeepMind), XLand-MiniGrid, Crafter: established domains for state, exploration, planning, adaptation. Research their actual controls and sample costs.
+- [Crafter paper](https://arxiv.org/abs/2109.06780), [implementation](https://github.com/danijar/crafter): 22 achievements, procedural survival, official protocol uses 1M interactions. Our short pilots not comparable to leaderboard. Crafter 1.8.3 observed cross-process nondeterminism fixed for our probe by runtime-only stable creature ordering; inspect preserved patch. Windows installation workaround PYTHONUTF8=1. GPU-native alternative Craftax is a research lead, not adopted.
