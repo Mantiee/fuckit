@@ -21,3 +21,6 @@ Do not blindly scale current weak pilot. Research established GPU-native Crafter
 
 ## Artifacts and gaps
 Local user reports/checkpoints: `fuckit_v05_runs/20261216_082741_parallel_train/report.json`, earlier v05 run folders and v04 run folders. Full JSON and model checkpoints are not attached; only console output and scripts accessible. User ran CUDA; assistant container cannot verify CUDA. See EXPERIMENTS.md for prior negative results. No real LLM teacher, lifetime structural growth, ongoing open-ended ecological coevolution, or proven cultural cumulative intelligence yet.
+
+## v0.6 prepared, not run
+See `experiments/FUCKIT_V06_SPEC.md`. New CUDA-native online prediction diagnostic with hidden A/B/A vs paired A/B/C, GRU/disabled-plastic and nine classical configurations including a switch-aware mixture. CPU logic smoke passed; classical CPU validation ~65.3%, no neural-training or GPU result. Script `fuckit_v06_adapt.py` delivered to user in chat (exact SHA256 in spec), not yet present in repo. Next single action: user runs `python fuckit_v06_adapt.py` and returns `report.json`; preserve script and results before further changes. This is a separate supervised diagnostic, not Crafter or evolved intelligence. Do not scale unless predeclared gate passes, then replicate only.
