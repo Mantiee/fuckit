@@ -63,3 +63,6 @@ See `research/V09_ACTIVE_INFORMATION_SCREEN.md`: automatic reformulation, hidden
 
 ## v0.9 iteration 3: self-invented senses
 See `research/V09_SELF_INVENTED_SENSES_SCREEN.md`. Metasensor (2025), earlier sensor evolution, learned measurement matrices, morphology/control co-design and adaptive materialized views overlap with our question. Optical encoder demonstrates task-specific ~123x reported per-image energy reduction in one system comparison, not digital general intelligence or all-in learning savings. Data-processing and Amdahl-style filters expose hidden measurement costs. No accepted mechanism.
+
+## v0.9 iteration 4: changing learning complexity
+See `research/V09_LEARNING_COMPLEXITY_SCREEN.md`: AutoML-Zero, AutoRobotics-Zero, DiscoRL, SynPlexity, AlphaEvolve, OOPS, Goedel Machines and PowerPlay. Disco103 discovery required 122,880 TPUv3 core-hours as reported, not comparable GPU-hours. Asymptotic improvements can have negligible practical gains; amortization filter rejects unsupported 100x claims. Research only.
