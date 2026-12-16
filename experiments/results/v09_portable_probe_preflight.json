@@ -1,0 +1,557 @@
+{
+  "status": "PORTABLE_SOURCE_PROBE_PREFLIGHT_ONLY",
+  "revision": "bba19eb5f5b0b2bd918e77bb64661a2005aee9a1",
+  "folds": [
+    {
+      "target": "CC2650",
+      "shared_alphabet": [
+        "feature_rsp",
+        "length_req",
+        "length_rsp",
+        "mtu_req",
+        "pairing_req",
+        "version_req"
+      ],
+      "coverage": {
+        "pool": 97,
+        "feature_count": 39,
+        "words": [
+          [
+            "feature_rsp"
+          ],
+          [
+            "length_req"
+          ],
+          [
+            "length_rsp"
+          ],
+          [
+            "mtu_req"
+          ],
+          [
+            "pairing_req"
+          ],
+          [
+            "version_req"
+          ],
+          [
+            "feature_rsp",
+            "feature_rsp"
+          ],
+          [
+            "feature_rsp",
+            "length_req"
+          ],
+          [
+            "feature_rsp",
+            "length_rsp"
+          ],
+          [
+            "feature_rsp",
+            "mtu_req"
+          ],
+          [
+            "feature_rsp",
+            "pairing_req"
+          ],
+          [
+            "feature_rsp",
+            "version_req"
+          ],
+          [
+            "mtu_req",
+            "feature_rsp"
+          ],
+          [
+            "mtu_req",
+            "length_req"
+          ],
+          [
+            "mtu_req",
+            "length_rsp"
+          ],
+          [
+            "mtu_req",
+            "mtu_req"
+          ],
+          [
+            "mtu_req",
+            "pairing_req"
+          ],
+          [
+            "mtu_req",
+            "version_req"
+          ],
+          [
+            "pairing_req",
+            "feature_rsp"
+          ],
+          [
+            "pairing_req",
+            "length_req"
+          ],
+          [
+            "pairing_req",
+            "length_rsp"
+          ],
+          [
+            "pairing_req",
+            "mtu_req"
+          ],
+          [
+            "pairing_req",
+            "pairing_req"
+          ],
+          [
+            "pairing_req",
+            "version_req"
+          ],
+          [
+            "version_req",
+            "feature_rsp"
+          ],
+          [
+            "version_req",
+            "length_req"
+          ],
+          [
+            "version_req",
+            "length_rsp"
+          ]
+        ],
+        "steps": 48,
+        "resets": 27
+      },
+      "characterization": {
+        "pool": 97,
+        "feature_count": 185,
+        "words": [
+          [
+            "version_req"
+          ],
+          [
+            "feature_rsp"
+          ],
+          [
+            "length_rsp"
+          ],
+          [
+            "pairing_req"
+          ],
+          [
+            "mtu_req"
+          ]
+        ],
+        "steps": 5,
+        "resets": 5
+      },
+      "culture": {
+        "pool": 97,
+        "feature_count": 310,
+        "words": [
+          [
+            "pairing_req"
+          ],
+          [
+            "length_rsp",
+            "length_rsp"
+          ]
+        ],
+        "steps": 3,
+        "resets": 2
+      }
+    },
+    {
+      "target": "nRF52832",
+      "shared_alphabet": [
+        "feature_rsp",
+        "length_req",
+        "length_rsp",
+        "mtu_req",
+        "pairing_req",
+        "version_req"
+      ],
+      "coverage": {
+        "pool": 97,
+        "feature_count": 39,
+        "words": [
+          [
+            "feature_rsp"
+          ],
+          [
+            "length_req"
+          ],
+          [
+            "length_rsp"
+          ],
+          [
+            "mtu_req"
+          ],
+          [
+            "pairing_req"
+          ],
+          [
+            "version_req"
+          ],
+          [
+            "feature_rsp",
+            "feature_rsp"
+          ],
+          [
+            "feature_rsp",
+            "length_req"
+          ],
+          [
+            "feature_rsp",
+            "length_rsp"
+          ],
+          [
+            "feature_rsp",
+            "mtu_req"
+          ],
+          [
+            "feature_rsp",
+            "pairing_req"
+          ],
+          [
+            "feature_rsp",
+            "version_req"
+          ],
+          [
+            "mtu_req",
+            "feature_rsp"
+          ],
+          [
+            "mtu_req",
+            "length_req"
+          ],
+          [
+            "mtu_req",
+            "length_rsp"
+          ],
+          [
+            "mtu_req",
+            "mtu_req"
+          ],
+          [
+            "mtu_req",
+            "pairing_req"
+          ],
+          [
+            "mtu_req",
+            "version_req"
+          ],
+          [
+            "pairing_req",
+            "feature_rsp"
+          ],
+          [
+            "pairing_req",
+            "length_req"
+          ],
+          [
+            "pairing_req",
+            "length_rsp"
+          ],
+          [
+            "pairing_req",
+            "mtu_req"
+          ],
+          [
+            "pairing_req",
+            "pairing_req"
+          ],
+          [
+            "pairing_req",
+            "version_req"
+          ],
+          [
+            "version_req",
+            "feature_rsp"
+          ],
+          [
+            "version_req",
+            "length_req"
+          ],
+          [
+            "version_req",
+            "length_rsp"
+          ]
+        ],
+        "steps": 48,
+        "resets": 27
+      },
+      "characterization": {
+        "pool": 97,
+        "feature_count": 185,
+        "words": [
+          [
+            "version_req"
+          ],
+          [
+            "feature_rsp"
+          ],
+          [
+            "pairing_req"
+          ],
+          [
+            "length_rsp"
+          ]
+        ],
+        "steps": 4,
+        "resets": 4
+      },
+      "culture": {
+        "pool": 97,
+        "feature_count": 310,
+        "words": [
+          [
+            "length_rsp"
+          ],
+          [
+            "pairing_req"
+          ],
+          [
+            "version_req"
+          ],
+          [
+            "length_rsp",
+            "length_rsp"
+          ]
+        ],
+        "steps": 5,
+        "resets": 4
+      }
+    },
+    {
+      "target": "CC2640R2-no-feature-req",
+      "shared_alphabet": [
+        "feature_rsp",
+        "length_req",
+        "length_rsp",
+        "mtu_req",
+        "pairing_req",
+        "version_req"
+      ],
+      "coverage": {
+        "pool": 96,
+        "feature_count": 39,
+        "words": [
+          [
+            "feature_rsp"
+          ],
+          [
+            "length_req"
+          ],
+          [
+            "length_rsp"
+          ],
+          [
+            "mtu_req"
+          ],
+          [
+            "pairing_req"
+          ],
+          [
+            "version_req"
+          ],
+          [
+            "feature_rsp",
+            "feature_rsp"
+          ],
+          [
+            "feature_rsp",
+            "length_req"
+          ],
+          [
+            "feature_rsp",
+            "length_rsp"
+          ],
+          [
+            "feature_rsp",
+            "mtu_req"
+          ],
+          [
+            "feature_rsp",
+            "pairing_req"
+          ],
+          [
+            "feature_rsp",
+            "version_req"
+          ],
+          [
+            "mtu_req",
+            "feature_rsp"
+          ],
+          [
+            "mtu_req",
+            "length_req"
+          ],
+          [
+            "mtu_req",
+            "length_rsp"
+          ],
+          [
+            "mtu_req",
+            "mtu_req"
+          ],
+          [
+            "mtu_req",
+            "pairing_req"
+          ],
+          [
+            "mtu_req",
+            "version_req"
+          ],
+          [
+            "pairing_req",
+            "feature_rsp"
+          ],
+          [
+            "pairing_req",
+            "length_req"
+          ],
+          [
+            "pairing_req",
+            "length_rsp"
+          ],
+          [
+            "pairing_req",
+            "mtu_req"
+          ],
+          [
+            "pairing_req",
+            "pairing_req"
+          ],
+          [
+            "pairing_req",
+            "version_req"
+          ],
+          [
+            "version_req",
+            "feature_rsp"
+          ],
+          [
+            "version_req",
+            "length_req"
+          ],
+          [
+            "version_req",
+            "length_rsp"
+          ]
+        ],
+        "steps": 48,
+        "resets": 27
+      },
+      "characterization": {
+        "pool": 96,
+        "feature_count": 140,
+        "words": [
+          [
+            "feature_rsp"
+          ],
+          [
+            "version_req"
+          ],
+          [
+            "pairing_req"
+          ],
+          [
+            "length_rsp"
+          ],
+          [
+            "mtu_req"
+          ]
+        ],
+        "steps": 5,
+        "resets": 5
+      },
+      "culture": {
+        "pool": 96,
+        "feature_count": 184,
+        "words": [
+          [
+            "length_rsp"
+          ],
+          [
+            "feature_rsp"
+          ]
+        ],
+        "steps": 2,
+        "resets": 2
+      }
+    },
+    {
+      "target": "CYW43455",
+      "shared_alphabet": [
+        "feature_rsp",
+        "length_req",
+        "length_rsp",
+        "mtu_req",
+        "pairing_req",
+        "version_req"
+      ],
+      "coverage": {
+        "pool": 6,
+        "feature_count": 18,
+        "words": [
+          [
+            "feature_rsp"
+          ],
+          [
+            "length_req"
+          ],
+          [
+            "length_rsp"
+          ],
+          [
+            "mtu_req"
+          ],
+          [
+            "pairing_req"
+          ],
+          [
+            "version_req"
+          ]
+        ],
+        "steps": 6,
+        "resets": 6
+      },
+      "characterization": {
+        "pool": 6,
+        "feature_count": 75,
+        "words": [
+          [
+            "version_req"
+          ],
+          [
+            "pairing_req"
+          ],
+          [
+            "length_rsp"
+          ],
+          [
+            "mtu_req"
+          ]
+        ],
+        "steps": 4,
+        "resets": 4
+      },
+      "culture": {
+        "pool": 6,
+        "feature_count": 132,
+        "words": [
+          [
+            "length_rsp"
+          ],
+          [
+            "feature_rsp"
+          ]
+        ],
+        "steps": 2,
+        "resets": 2
+      }
+    }
+  ],
+  "limitation": "Independent JS implementation, source-only. No target learning or evaluation. No timing claims."
+}
