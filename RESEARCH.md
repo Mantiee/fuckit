@@ -72,3 +72,6 @@ See `research/V09_PROBLEM_FIRST_SCREEN.md` for current ARC-AGI-3 results, execut
 
 ## v0.9 iteration 6: compositional headroom
 See `research/V09_COMPOSITIONAL_HEADROOM.md` for audited public benchmark budgets and throughput, conditional 1.933x step-count ceiling when only final composition learning is eliminated, and 51.72x minimum primitive-step reduction for a 100x total reference-step target. No matched-quality wall-time/trajectory cost decomposition found; no measured 100x gap. Research only.
+
+## v0.9 iteration 7: acquisition cost
+See `research/V09_ACQUISITION_COST_SCREEN.md`: PSE parallel symbolic enumeration reports ~10^4 expression-search and ~10x overall runtime gains, different denominators; SINDy-SHRED 17 min vs 24 min ResNet and 178 min PredRNN in reported comparison with lower error. GN-SINDy, active identification, FAE, WorldCoder, SRBench are strong precedents. No 100x all-in proof. PSE is an external GPU-native baseline, not a novel architecture.
