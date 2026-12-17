@@ -139,3 +139,8 @@ Decision NO_GO_SCALE. Reject this fixed suffix-splitting + heuristic exploration
 ## 2026-12-17: v0.24 - compiled transmission is classical elimination
 
 [v0.24 report](experiments/FUCKIT_V024_RESULTS.md). Intersecting finite temporal-predicate masks is a sufficient statistic for exact replay under deterministic labels and fixed known grammar. It offers a compact representation for the project, with no demonstrated compute improvement at the common quality threshold. Transferring a too-narrow version space slows adaptation after a rule change; waiting for a full contradiction leaves stale priors active. A common event grammar, a six-plan interface and a stable hidden rule made zero-shot transfer possible by design. Positive controls in this setting cannot establish general abstraction discovery, autonomous task selection, or transferable efficiency under a changed observation interface.
+
+
+## 2026-12-17: v0.25 - spherical intervention clusters
+
+[Results](experiments/FUCKIT_V025_RESULTS.md). Paired single-factor interventions plus separable linear mixing make direction clustering sufficient; a classical incremental learner is identical to inherited dictionary. Failure on simultaneous interventions and independent remixing rules out broad compositional or sensor-invariant generalization. Reject as scalable intelligence mechanism; preserve as narrow positive control. Do not equate root-direction cosine recall with exact latent factor or graph identification.
