@@ -469,7 +469,8 @@ def compare_forward(model,frames,device,torch,obs_fn,mode,graph):
     with torch.no_grad():
         full=model.forward(obs_fn(frames))
         if mode=="overlap":
-            left=graph(obs_fn(frames[:4]))
+            left0=graph(obs_fn(frames[:4]))
+            left={k:left0[k].clone() for k in ("latents","pi_logits","vpreds")}
             right=graph(obs_fn(frames[4:]))
             split={k:torch.cat((left[k],right[k]),dim=0) for k in ("latents","pi_logits","vpreds")}
         else:
@@ -569,6 +570,7 @@ def main():
         getattr(storage,k)[0].copy_(v.to(device))
     rr=ck["record"]
     start_steps=int(rr["physical_steps"])
+    start_bench_updates=len(rr["updates"]) if is_optimized_source else 0
     start_updates=len(rr["updates"]) if not is_optimized_source else int(rr.get("total_updates",len(rr["updates"])))
     source_rr=source_report["seeds"][key]
     if source_rr.get("physical_steps")==start_steps:
@@ -648,7 +650,6 @@ def main():
                 raise RuntimeError("CUDA graph / split-batch action parity failed; do not use this mode")
         torch.set_rng_state(ck["torch_rng"])
         torch.cuda.set_rng_state(ck["cuda_rng"],device)
-        random.setstate(random.getstate())
         monitor.phase="seed "+key+" benchmark"
         for j in range(args.updates):
             if monitor.elapsed()>=args.max_seconds: break
@@ -784,8 +785,9 @@ def main():
         report["status"]="BENCH_COMPLETE" if len(rr["updates"])>=args.updates else "PARTIAL_BUDGET"
         report["end_steps"]=rr["physical_steps"]
         report["benchmark_steps"]=rr["physical_steps"]-start_steps
-        report["benchmark_updates"]=len(rr["updates"])
-        report["benchmark_steps_per_s"]=report["benchmark_steps"]/max(1e-9,sum(x["wall_s"] for x in rr["updates"]))
+        report["benchmark_updates"]=len(rr["updates"])-start_bench_updates
+        new_updates=rr["updates"][start_bench_updates:]
+        report["benchmark_steps_per_s"]=report["benchmark_steps"]/max(1e-9,sum(x["wall_s"] for x in new_updates))
         save()
     except BaseException as e:
         report["status"]="ERROR_OR_INTERRUPT"
