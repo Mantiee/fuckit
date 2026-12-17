@@ -1,0 +1,26 @@
+v0.24  self-test  CPU experiment  workers=8
+SELF_TEST PASS  starting 32 chains
+chains=1/32 elapsed=0.3s ETA=9.6s rate=3.21 chains/s CPU=0% RAM=6%
+chains=8/32 elapsed=0.3s ETA=1.0s rate=23.09 chains/s CPU=0% RAM=6%
+chains=9/32 elapsed=0.5s ETA=1.4s rate=16.77 chains/s CPU=88% RAM=6%
+chains=10/32 elapsed=0.6s ETA=1.2s rate=17.88 chains/s CPU=84% RAM=6%
+chains=11/32 elapsed=0.6s ETA=1.1s rate=19.34 chains/s CPU=100% RAM=6%
+chains=13/32 elapsed=0.6s ETA=0.8s rate=22.75 chains/s CPU=0% RAM=6%
+chains=15/32 elapsed=0.6s ETA=0.7s rate=26.11 chains/s CPU=100% RAM=6%
+chains=16/32 elapsed=0.6s ETA=0.6s rate=27.64 chains/s CPU=75% RAM=6%
+chains=17/32 elapsed=0.8s ETA=0.7s rate=21.63 chains/s CPU=89% RAM=6%
+chains=18/32 elapsed=0.8s ETA=0.6s rate=22.39 chains/s CPU=90% RAM=6%
+chains=19/32 elapsed=0.8s ETA=0.6s rate=23.50 chains/s CPU=100% RAM=6%
+chains=20/32 elapsed=0.8s ETA=0.5s rate=24.52 chains/s CPU=75% RAM=6%
+chains=21/32 elapsed=0.8s ETA=0.4s rate=25.53 chains/s CPU=100% RAM=6%
+chains=22/32 elapsed=0.8s ETA=0.4s rate=26.70 chains/s CPU=100% RAM=6%
+chains=23/32 elapsed=0.8s ETA=0.3s rate=27.82 chains/s CPU=0% RAM=6%
+chains=24/32 elapsed=0.8s ETA=0.3s rate=28.75 chains/s CPU=88% RAM=6%
+chains=25/32 elapsed=1.0s ETA=0.3s rate=24.17 chains/s CPU=88% RAM=6%
+chains=26/32 elapsed=1.0s ETA=0.2s rate=24.78 chains/s CPU=79% RAM=6%
+chains=28/32 elapsed=1.1s ETA=0.2s rate=26.35 chains/s CPU=64% RAM=6%
+chains=29/32 elapsed=1.1s ETA=0.1s rate=27.16 chains/s CPU=25% RAM=6%
+chains=30/32 elapsed=1.1s ETA=0.1s rate=28.04 chains/s CPU=67% RAM=6%
+chains=31/32 elapsed=1.1s ETA=0.0s rate=28.95 chains/s CPU=0% RAM=6%
+chains=32/32 elapsed=1.1s ETA=0.0s rate=29.72 chains/s CPU=0% RAM=6%
+elapsed_with_write=3.799s  output=experiments/results/v024_report.json
