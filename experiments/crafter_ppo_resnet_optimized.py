@@ -605,6 +605,7 @@ def main():
     p.add_argument("--mode",choices=("baseline","fast","graph","overlap"))
     p.add_argument("--updates",type=int,default=8)
     p.add_argument("--max-seconds",type=float,default=1800)
+    p.add_argument("--deterministic",action="store_true",help="Use deterministic CUDA algorithms for reproducibility diagnosis")
     args=p.parse_args()
     if args.cpu_check:
         cpu_check((args.root or Path("crafter_ppo_runs/pinned_ppo_resnet")).resolve())
@@ -634,6 +635,8 @@ def main():
     out.mkdir(parents=True,exist_ok=True)
     process_start=time.perf_counter()
     for k in ("OMP_NUM_THREADS","MKL_NUM_THREADS","OPENBLAS_NUM_THREADS","NUMEXPR_NUM_THREADS"): os.environ[k]="1"
+    if args.deterministic:
+        os.environ["CUBLAS_WORKSPACE_CONFIG"]=":4096:8"
     import numpy as np
     import torch
     import gym
@@ -643,8 +646,11 @@ def main():
         raise RuntimeError("RTX 3090 CUDA required; no CPU fallback")
     torch.set_num_threads(1)
     torch.backends.cudnn.benchmark=False
+    torch.backends.cudnn.deterministic=bool(args.deterministic)
+    torch.use_deterministic_algorithms(bool(args.deterministic),warn_only=False)
     torch.backends.cudnn.allow_tf32=True
     torch.set_float32_matmul_precision("highest")
+    print("DETERMINISM_CONFIG",json.dumps(dict(requested=bool(args.deterministic),algorithms=torch.are_deterministic_algorithms_enabled(),cudnn_deterministic=torch.backends.cudnn.deterministic,cudnn_benchmark=torch.backends.cudnn.benchmark,cudnn_allow_tf32=torch.backends.cudnn.allow_tf32,cublas_workspace_config=os.environ.get("CUBLAS_WORKSPACE_CONFIG"),torch=str(torch.__version__),cuda=str(torch.version.cuda),cudnn=torch.backends.cudnn.version())),flush=True)
     device=torch.device("cuda:0")
     free,total=torch.cuda.mem_get_info(device)
     if free<16*2**30: raise RuntimeError("less than 16 GiB free VRAM; do not run beside the baseline")
@@ -719,10 +725,12 @@ def main():
         crafter=importlib.metadata.version("crafter"),numpy=np.__version__,
         gym=importlib.metadata.version("gym"),gpu=torch.cuda.get_device_name(0),
         model=MODEL,algorithm=ALGO,seed_list=list(SEEDS),rollout=N*H,
-        cudnn_tf32=True,matmul_precision="highest",mode=args.mode)
+        cudnn_tf32=True,matmul_precision="highest",mode=args.mode,
+        cudnn_deterministic=bool(args.deterministic),deterministic_algorithms=bool(args.deterministic),
+        cublas_workspace_config=os.environ.get("CUBLAS_WORKSPACE_CONFIG") if args.deterministic else None)
     if is_optimized_source and source_fp!=fingerprint:
         raise RuntimeError("optimized resume fingerprint mismatch")
-    report=dict(status="initializing",mode=args.mode,seed=args.seed,source_dir=str(source),
+    report=dict(status="initializing",mode=args.mode,deterministic=bool(args.deterministic),seed=args.seed,source_dir=str(source),
         source_checkpoint_sha256=hashlib.sha256(ckpath.read_bytes()).hexdigest(),
         start_steps=start_steps,start_updates=start_updates,requested_updates=args.updates,
         fingerprint=fingerprint,allocator_cap_mib=cap/2**20,seeds={key:rr})
