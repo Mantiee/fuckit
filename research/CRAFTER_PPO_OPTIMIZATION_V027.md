@@ -67,3 +67,14 @@ The first-action mismatch index in the audit is an offset inside the saved curre
 Source inspection found that the runner disables cuDNN benchmarking but leaves cuDNN deterministic algorithms disabled. This is insufficient for guaranteed repeatability: PyTorch 2.12 documents that the selected convolution algorithm may itself be nondeterministic unless `torch.backends.cudnn.deterministic=True` or `torch.use_deterministic_algorithms(True)` is enabled (https://docs.pytorch.org/docs/2.12/notes/randomness.html). The IMPALA encoder uses CUDA convolutions. This is the leading hypothesis, not a confirmed cause.
 
 The optimized runner now supports `--deterministic`. It enables strict deterministic algorithms, sets `CUBLAS_WORKSPACE_CONFIG=:4096:8` before importing PyTorch, records the settings in the fingerprint, and leaves TF32/matmul precision unchanged. The next test is a **one-update baseline pair** from the same immutable source checkpoint, in two fresh directories. Compare final model, optimizer, RNG and trajectory with the audit CLI. Do not run Fast, Graph, overlap, longer benchmarks, or full training until this pair is understood.
+
+
+## Deterministic baseline repeat PASS (2026-12-17)
+
+Two fresh one-update baseline runs from the same immutable seed2701 source checkpoint were exactly reproducible with strict deterministic mode on RTX 3090 / PyTorch 2.12.1+cu126 / CUDA 12.6 / cuDNN 91002. Model and optimizer states, CPU/CUDA RNG, all 8 worker action histories/rewards/final frames and trajectory SHA-256 matched exactly. Each update added 4,096 interactions. Update-only throughput was 322.84 vs 324.56 steps/s; all-in 180.44 vs 179.02 steps/s, so no speedup is claimed. Full evidence: [deterministic baseline repeat report](results/2026-12-17-ppo-optbench-deterministic-baseline-repeat.md).
+
+This supports strict deterministic mode as the control for the next bounded experiment. It does not isolate cuDNN as the sole cause because multiple determinism controls were enabled together, and one update does not establish an 8-update deterministic horizon.
+
+### Next GPU action: deterministic Fast repeat
+
+Run two sequential one-update Fast processes, both with `--deterministic`, from the same immutable source checkpoint, in fresh output directories. Audit Fast A vs Fast B for repeatability; then audit deterministic baseline A vs Fast A for cross-mode equivalence. Do not run Graph, overlap, a longer benchmark or full training yet. Fast must reproduce its own model, optimizer and trajectories exactly before its comparison with baseline is interpreted. Only after these gates pass should an 8-update matched baseline-vs-fast comparison be considered.
