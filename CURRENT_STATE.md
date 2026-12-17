@@ -336,3 +336,12 @@ User completed two fresh one-update deterministic Fast runs from the same immuta
 Throughput remains inconclusive: baseline A 322.84 update-only / 180.44 all-in steps/s; Fast A 326.44 / 172.18; Fast B 348.86 / 184.37. Baseline A -> Fast A: +1.11% update-only and -4.58% all-in. Fast A/B update-only variation: +6.87%. No repeatable speedup claim.
 
 Next: matched 8-update deterministic Baseline vs Fast from the same immutable seed2701 source checkpoint, sequentially, fresh output directories. Compare weights, optimizer, RNG, episodes, worker snapshots, trajectory hash and per-update metrics. If exact, repeat the pair once before claiming longer-horizon equivalence. No Graph, overlap or full three-seed training. Full report: `research/results/2026-12-17-ppo-optbench-deterministic-fast-parity.md`.
+
+
+## 2026-12-17: PPO performance optimization stopped
+
+Decision: stop v0.27 PPO optimization. Do not run the proposed 8-update parity benchmark, further throughput benchmarks, CUDA Graph/overlap experiments, or three-seed training for this track. Preserve all artifacts and keep Baseline as the reference implementation.
+
+Reason: one-update deterministic Fast repeatability and cross-mode parity passed, but throughput did not show a material repeatable end-to-end benefit. Baseline A was 322.84 update-only / 180.44 all-in steps/s; Fast A 326.44 / 172.18; Fast B 348.86 / 184.37. Baseline A -> Fast A was +1.11% update-only and -4.58% all-in; Fast A/B update-only variation was 6.87%.
+
+Return effort to the core Fuckit research objective: measurable learning, discovery of useful abstractions and competencies, transfer and generalization across environments. Future optimization requires a cheap controlled measurement indicating a material end-to-end gain before further engineering. Decision report: `research/results/2026-12-17-ppo-optimization-track-stopped.md`.
