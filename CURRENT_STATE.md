@@ -290,3 +290,8 @@ Decision NO_GO_SCALE. Reject this fixed suffix-splitting + heuristic exploration
 ## 2026-12-17: PPO throughput optimization candidate isolated
 
 [Evidence and protocol](research/CRAFTER_PPO_OPTIMIZATION_V027.md), [optimized runner](experiments/crafter_ppo_resnet_optimized.py), [PowerShell suite](experiments/run_crafter_ppo_optbench.ps1). Separate branch `v027-ppo-optimization`; original baseline script/checkpoints unchanged. Four matched modes fork same checkpoint: baseline, sync-free fast path, CUDA Graph inference, async 4+4 CPU/GPU overlap. Fast storage/PPO CPU equivalence passed; async worker pool matched serial across 512 transitions. No RTX3090 timing or speedup measured. Do not run while baseline training active; script refuses concurrent baseline. Next: run four-mode 8-update suite from a stopped/finished seed2701 checkpoint; compare model/trajectory hashes and aggregate steps/s. Do not merge candidate into baseline before GPU parity and measured gain.
+
+
+## 2026-12-17: First native PPO optimization benchmark
+
+Baseline and fast each completed 8 updates from the same seed2701 checkpoint. Update-only throughput: 356.42 vs 388.71 steps/s (+9.06%); all-in: 300.12 vs 346.19 (+15.35%), confounded by worker startup 12.41s vs 6.46s. Fast's final model and trajectory hashes differ from baseline, so it is not qualified. CUDA Graph failed action-parity gate before training; overlap not run. Original source checkpoint remains untouched. See [first-run report](research/results/2026-12-17-ppo-optbench-seed2701-first-run.md). Next: inspect graph parity JSON, compare model tensor deltas/optimizer/snapshot and rerun matched baseline-fast pair to estimate CUDA nondeterminism. No mode approved for full training.
