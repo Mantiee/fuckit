@@ -284,3 +284,8 @@ Decision NO_GO_SCALE. Reject this fixed suffix-splitting + heuristic exploration
 ## 2026-12-17: Crafter benchmark qualification / public data audit
 
 [Report](research/CRAFTER_FOUNDATION_V027.md). Actual recomputation of 34 official public episode logs from pinned Crafter commit; 5 budgets, per-seed scores and 22 achievement rates archived in experiments/results/crafter_public_reference_curve.json. Reproduce `node experiments/crafter_public_reference_curve.js` (native wrapper untested, actual JS computation done). Strong historical DreamerV2 reference score9.98495 at1M; PPO4.57420, random1.55047. Local archived v0.5 stage cost audit, no new GPU training; local ResNet competence and residual cost gate pending. No new architecture.
+
+
+## 2026-12-17: standard PPO ResNet local baseline technical preflight
+
+[Protocol and source](research/CRAFTER_PPO_RESNET_V027.md). First CI 49959653802 syntax passed, bootstrap failed on YAML hash typo; corrected and reran. CI 49959782833/job153991929606 completed CPU_CHECK_PASS, 1552 transitions, exact serial/parallel and restored-next-step parity, score fixtures and pinned source compilation. No CPU neural training, no RTX3090 training or timing. Source f026edf9fedb25d8b4d9c82f66ec16f059d4af1a. Status CPU_PREFLIGHT_PASS_GPU_SMOKE_PENDING; no full baseline qualification yet.
