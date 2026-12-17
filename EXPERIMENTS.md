@@ -294,3 +294,8 @@ Decision NO_GO_SCALE. Reject this fixed suffix-splitting + heuristic exploration
 ## 2026-12-17: v0.27 RTX3090 smoke (owner console)
 
 [Console-derived metrics](experiments/results/crafter_ppo_v027_smoke_console.json). Initial missing gym fixed via gym==0.26.2; second attempt reports SMOKE_PASS, 4096 transitions, 14.4723893 s update, 283.02 steps/s. Inference4.17377s, env+IPC4.44335s, optimization4.35489s, remaining1.50038s. GPU sampled99% during optimizer, system RAM98%; allocator peak4291.55 MiB. Full JSON not independently inspected. Single update qualifies technical execution, not competence or sustained speed. No full benchmark yet.
+
+
+## 2026-12-17: PPO ResNet throughput optimization candidate (CPU qualified, GPU pending)
+
+[Report/protocol](research/CRAFTER_PPO_OPTIMIZATION_V027.md), branch `v027-ppo-optimization`. Based on owner v0.27 timing: env+IPC36.28%, optimizer28.63%, inference22.53%; 72 `.item()` syncs/update and dead `states` branch in storage. Modes: exact baseline, fast sync removal/dead-state bypass, no-grad fixed-shape CUDA Graph inference, 4+4 async env/GPU inference overlap. CPU CI run `TORCH_UNIT_PASS`: fast storage's used fields exact, PPOModel outputs independent of states, fast PPO update model parameters exact and stats within1e-6. `CPU_OVERLAP_POOL_PASS`: 512 async two-group transitions exactly match serial env results. Syntax passed. No GPU execution, no speedup claim. All modes fork the same immutable checkpoint into separate directories; source script/checkpoint remains resumable. Require same-seed model/trajectory hashes and >=10% repeatable total wall throughput gain before selecting.
