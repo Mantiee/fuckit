@@ -275,3 +275,8 @@ Decision NO_GO_SCALE. Reject this fixed suffix-splitting + heuristic exploration
 ## 2026-12-17: Crafter foundation selected
 
 [Qualification report](research/CRAFTER_FOUNDATION_V027.md). Crafter is the fixed primary benchmark; MinAtar/POMDP are diagnostics. Recomputed 34 public seed logs: at 32768 steps PPO 1.975 vs DreamerV2 1.969; at 1M 4.574 vs 9.985, random 1.550. Public historical competence verified, not a local rerun. v0.5 actual frozen rollout environment+IPC+transfer 69.93% of wall; old training 858.25 steps/s, no strong baseline timing. Local PPO ResNet source inspected/pinned; actual RTX3090 run pending (no GPU/Crafter in assistant container). Next action: qualify original standard PPO ResNet on native Windows with matched protocol, profile all stages and run 3 seeds within budget; no Fuckit architecture changes before real baseline passes. No pending runs.
+
+
+## 2026-12-17: PPO ResNet runner ready; CPU preflight passed
+
+[Protocol](research/CRAFTER_PPO_RESNET_V027.md), [runner](experiments/crafter_ppo_resnet.py). Official upstream PPO model/algorithm/storage pinned, 8×512 rollouts, 3 seeds, 22 achievements, per-stage profiling, atomic checkpoints with environment replay. CPU_CHECK_PASS on GitHub Actions run 49959782833: 1552 simulator transitions, exact serial/parallel and restore continuation parity; first CI attempt rejected a mistyped YAML pin, corrected. No GPU or competence result. Next single action: native Windows RTX3090 smoke using the pinned runner command in the protocol, return report.json; full three-seed training gated on SMOKE_PASS. No new Fuckit architecture.
