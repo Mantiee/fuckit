@@ -1,0 +1,39 @@
+name: v022 MinAtar intervention event learning
+on:
+  push:
+    branches: [v022-event-pilot]
+    paths: ['.github/workflows/v022-event-pilot.yml']
+permissions:
+  contents: read
+jobs:
+  experiment:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Pinned public environment and CPU dependencies
+        run: |
+          git clone --quiet https://github.com/kenjyoung/MinAtar.git minatar-src
+          git -C minatar-src checkout --quiet 4241f24685622cfb52f843cab9bbcf385a53484a
+          git -C minatar-src rev-parse HEAD
+          python -m pip install numpy==1.26.4 scipy==1.13.1 scikit-learn==1.5.2 psutil==6.1.1
+          python -m pip install --no-deps ./minatar-src
+      - name: Smoke test
+        run: python experiments/fuckit_v022a_events.py --smoke --workers 1 --out smoke.json --pred smoke_pred
+      - name: Full experiment
+        run: python experiments/fuckit_v022a_events.py --workers 3 --out v022a_report.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v022a-report
+          path: |
+            smoke.json
+            v022a_report.json
+            v022a_predictions/
+          if-no-files-found: ignore
+          retention-days: 7
