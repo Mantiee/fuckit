@@ -602,7 +602,19 @@ def main():
     def save():
         report["elapsed_s"]=monitor.elapsed()
         report["telemetry"]=monitor.samples[:]
-        rr["profile"]=summarize_profile(rr)
+        if rr["updates"]:
+            import numpy as np
+            wall=sum(x["wall_s"] for x in rr["updates"])
+            keys=("inference_wall_s","d2h_wall_s","env_and_ipc_s","h2d_wall_s",
+                "preprocess_enqueue_s","storage_enqueue_s","inference_enqueue_s",
+                "env_overlap_wall_s","optimization_and_final_sync_s","bootstrap_gae_enqueue_s")
+            totals={k:sum(x.get(k,0.) for x in rr["updates"]) for k in keys}
+            rr["benchmark_profile"]=dict(wall_s=wall,steps_per_s=len(rr["updates"])*BATCH/wall,
+                update_p50_s=float(np.percentile([x["wall_s"] for x in rr["updates"]],50)),
+                update_p95_s=float(np.percentile([x["wall_s"] for x in rr["updates"]],95)),
+                stage_totals_s=totals,
+                peak_allocated_mib=max(x["peak_allocated_mib"] for x in rr["updates"]),
+                peak_reserved_mib=max(x["peak_reserved_mib"] for x in rr["updates"]))
         atomic_json(out/"report.json",report)
     def checkpoint():
         t=time.perf_counter()
@@ -656,8 +668,14 @@ def main():
                     acts_a=out_a["actions"].squeeze(-1).cpu().numpy()
                     pool.step_async_group("train",0,4,acts_a,[True]*4,True)
                     t0=time.perf_counter()
+                    rollout_out={}
+                    for name,value in out_a.items():
+                        rollout_out[name]=torch.empty((N,*value.shape[1:]),dtype=value.dtype,device=device)
+                        rollout_out[name][:4].copy_(value)
                     fwd_b=graph(obs_fn(frames[4:]))
                     out_b=sample_forward(model,fwd_b,torch,uniform[4:])
+                    for name,value in out_b.items():
+                        rollout_out[name][4:].copy_(value)
                     times["inference_enqueue_s"]=times.get("inference_enqueue_s",0.)+time.perf_counter()-t0
                     acts_b=out_b["actions"].squeeze(-1).cpu().numpy()
                     pool.step_async_group("train",4,8,acts_b,[True]*4,True)
@@ -669,16 +687,16 @@ def main():
                     rewards_a=torch.from_numpy(ra[:,None]).to(device)
                     masks_a=torch.from_numpy((~da).astype(np.float32)[:,None]).to(device)
                     success_a=torch.from_numpy(sa).to(device)
-                    storage.insert_group(0,4,obs_a,out_a["latents"],out_a["actions"],
-                        rewards_a,masks_a,out_a["vpreds"],out_a["log_probs"],success_a)
+                    storage.insert_group(0,4,obs_a,rollout_out["latents"][:4],rollout_out["actions"][:4],
+                        rewards_a,masks_a,rollout_out["vpreds"][:4],rollout_out["log_probs"][:4],success_a)
                     fb,rb,db,sb,rows_b,zb=pool.step_wait_group("train",4,8)
                     raw_b=torch.from_numpy(fb).to(device)
                     obs_b=raw_b.permute(0,3,1,2).float().div_(255)
                     rewards_b=torch.from_numpy(rb[:,None]).to(device)
                     masks_b=torch.from_numpy((~db).astype(np.float32)[:,None]).to(device)
                     success_b=torch.from_numpy(sb).to(device)
-                    storage.insert_group(4,8,obs_b,out_b["latents"],out_b["actions"],
-                        rewards_b,masks_b,out_b["vpreds"],out_b["log_probs"],success_b)
+                    storage.insert_group(4,8,obs_b,rollout_out["latents"][4:],rollout_out["actions"][4:],
+                        rewards_b,masks_b,rollout_out["vpreds"][4:],rollout_out["log_probs"][4:],success_b)
                     storage.finish_step()
                     frames=np.concatenate((fa,fb),axis=0)
                     for row in rows_a+rows_b:
@@ -727,14 +745,19 @@ def main():
                     t=time.perf_counter()
                     storage.insert(obs=obs_t,latents=outputs["latents"],actions=outputs["actions"],
                         rewards=rewards_t,masks=masks_t,vpreds=outputs["vpreds"],
-                        log_probs=outputs["log_probs"],successes=success,model=model)
+                        log_probs=outputs["log_probs"],successes=successes_t,model=model)
                     if args.mode=="baseline": torch.cuda.synchronize(device)
                     times["storage_enqueue_s"]=times.get("storage_enqueue_s",0.)+time.perf_counter()-t
             t=time.perf_counter()
             with torch.no_grad():
-                if args.mode in ("graph","overlap"):
-                    last=graph(obs_fn(frames if args.mode=="graph" else frames))
+                if args.mode=="graph":
+                    last=graph(obs_fn(frames))
                     storage.vpreds[-1].copy_(model.vf_head.denormalize(last["vpreds"]))
+                elif args.mode=="overlap":
+                    last_a=graph(obs_fn(frames[:4]))
+                    value_a=last_a["vpreds"].clone()
+                    last_b=graph(obs_fn(frames[4:]))
+                    storage.vpreds[-1].copy_(model.vf_head.denormalize(torch.cat((value_a,last_b["vpreds"]),dim=0)))
                 else:
                     storage.vpreds[-1].copy_(model.act(**storage.get_inputs(-1))["vpreds"])
                 storage.compute_returns(.95,.65)
@@ -752,6 +775,7 @@ def main():
                 peak_reserved_mib=torch.cuda.max_memory_reserved(device)/2**20)
             rr["updates"].append(times)
             rr["total_updates"]=int(times["total_updates"])
+            monitor.train_s+=times["wall_s"]
             print("mode",args.mode,"update",j+1,"total_update",rr["total_updates"],
                 "steps",rr["physical_steps"],"steps/s",round(BATCH/times["wall_s"],2),
                 "stages",json.dumps(times),flush=True)
