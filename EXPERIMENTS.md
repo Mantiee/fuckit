@@ -274,3 +274,8 @@ Decision NO_GO_SCALE. Reject this fixed suffix-splitting + heuristic exploration
 ## 2026-12-17: v0.26 retrospective and live computational memory
 
 [Audit and report](experiments/FUCKIT_V026_RESULTS.md), [preregistration](experiments/FUCKIT_V026_SPEC.md). 5 pinned public ISCAS85 generic-gate circuits, 4 synthetic demand/update regimes, 8 seeds each, 800 runs. 714880 requested bit results agree with full sweep; toy truth table passes. Dynamic active dependency graph vs static lazy, eager event-driven, scratch-cone and full-sweep controls. Actual JS tool run 24.093 s; per-arm sums 4.284/4.641/5.803/3.509/5.774 s. Candidate loses to fastest exact comparator in every regime; gate fails. No optimized EDA baseline, no external behavioral task, no GPU/native rerun, no hardware telemetry. [Source](experiments/fuckit_v026.js), [raw metrics](experiments/results/v026_report.json). Reproduce `node experiments/fuckit_v026.js v026_report.json` (Node18+, network, native wrapper untested). NO_GO_SCALE.
+
+
+## 2026-12-17: evidence-led consolidation (audit only)
+
+[Cross-experiment findings and conditional cost bounds](research/EVIDENCE_LED_CONSOLIDATION_V026.md). No new run; derived numerical ceilings from archived v0.9 and v0.22b costs, retained supported components and rejected blind architecture switching. Benchmark qualification and baseline first; no niche/pre-neural pilot commissioned.
