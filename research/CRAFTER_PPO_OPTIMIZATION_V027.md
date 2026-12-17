@@ -1,45 +1,48 @@
 # Crafter PPO ResNet throughput optimization (2026-12-17)
 ## Decision and guardrails
-No change to the original `experiments/crafter_ppo_resnet.py`, its fingerprint, or any baseline checkpoint. Optimization work is isolated on branch `v027-ppo-optimization`. The candidate forks an immutable atomic checkpoint into a new output directory. It cannot run while the original baseline process is active; a process guard rejects `crafter_ppo_resnet.py --train`. This preserves the old command and resume path exactly.
+No change to the original \`experiments/crafter_ppo_resnet.py\`, its fingerprint, or any baseline checkpoint. Optimization work is isolated on branch \`v027-ppo-optimization\`. The candidate forks an immutable atomic checkpoint into a new output directory. It cannot run while the original baseline process is active; a process guard rejects \`crafter_ppo_resnet.py --train\`. This preserves the old command and resume path exactly.
 No measured RTX 3090 speedup yet. Only CPU/static correctness tests are complete. Do not select a mode based on theoretical expectations.
 ## Evidence motivating the changes
 Owner's v0.27 profile, 63 updates and a later update80:
 - 327.92 steps/s over 63 updates; last20 347.20 steps/s.
 - Weighted wall breakdown: env+IPC36.28%, optimizer28.63%, inference22.53%, storage7.72%, H2D2.60%, preprocess.61%, D2H.36%, GAE1.13%.
 - Update80 wall12.55365s: inference2.72264s, env+IPC4.53136s, optimizer3.65798s, storage1.03488s, H2D.29993s. GPU sampled98–99% during optimizer, but only24% at one overall heartbeat; CPU78.7%, RAM55.4%.
-- The old algorithm calls `.item()` three times per each of 24 minibatches (72 device-host sync points/update). RolloutStorage also branches on `success_conds.any()` every step and conditionally runs another encoder forward. In PPOModel the `states` argument is ignored in `forward` and `compute_losses`; that encoder-derived state is dead for this model.
-- Explicit synchronizations after each phase prevent CPU queuing on the default stream. The action `.cpu().numpy()` is a necessary host boundary; extra synchronizations around it and around same-stream H2D/storage/GAE are not all necessary.
+- The old algorithm calls \`.item()\` three times per each of 24 minibatches (72 device-host sync points/update). RolloutStorage also branches on \`success_conds.any()\` every step and conditionally runs another encoder forward. In PPOModel the \`states\` argument is ignored in \`forward\` and \`compute_losses\`; that encoder-derived state is dead for this model.
+- Explicit synchronizations after each phase prevent CPU queuing on the default stream. The action \`.cpu().numpy()\` is a necessary host boundary; extra synchronizations around it and around same-stream H2D/storage/GAE are not all necessary.
 ## Research basis
-- PyTorch Performance Tuning Guide explicitly identifies `.item()`, CUDA-to-CPU copies and Python control flow depending on CUDA tensors as synchronization hazards: https://docs.pytorch.org/tutorials/recipes/recipes/tuning_guide
+- PyTorch Performance Tuning Guide explicitly identifies \`.item()\`, CUDA-to-CPU copies and Python control flow depending on CUDA tensors as synchronization hazards: https://docs.pytorch.org/tutorials/recipes/recipes/tuning_guide
 - PyTorch CUDA Graphs reuse fixed addresses/shapes and collapse repeated CPU/kernel dispatch overhead; intended when launch overhead matters, not as a substitute for GPU compute: https://docs.pytorch.org/docs/stable/notes/cuda.html
 - Gymnasium's async vectorization guidance notes subprocess overhead and recommends it when environment code is a bottleneck, with CPU saturation limiting scaling: https://gymnasium.farama.org/main/introduction/speed_up_env/
 This supports testing sync removal, fixed-shape inference graph and explicit CPU/GPU overlap; it does not predict which will win on the owner's RTX3090.
 ## Candidate modes
 [Runner](../experiments/crafter_ppo_resnet_optimized.py), [PowerShell suite](../experiments/run_crafter_ppo_optbench.ps1).
-- `baseline`: control reproducing the original synchronization boundaries, original RolloutStorage and original PPOAlgorithm.
-- `fast`: batch8 eager inference; removes redundant explicit syncs; fast storage avoids the per-step CUDA scalar branch and unused extra encode; PPO stats remain on GPU until one end-of-update host read.
-- `graph`: same fast path plus a fixed batch8 no-grad CUDA Graph for `model.forward`. Action sampling stays eager/outside graph to preserve the same CUDA RNG stream. Graph input copies from existing GPU rollout storage, not another CPU transfer.
-- `overlap`: same fast path plus two independent groups of four envs. Group A actions are dispatched asynchronously; while CPU workers step A, GPU runs group B inference. Then A's returned observations/rewards are copied into storage while B workers continue. Still eight envs, one 4096-sample rollout, same PPO epochs/minibatches/model/optimizer. The first state must pass batch8-vs-batch4 forward tolerance and 100% action parity or the mode aborts before training.
+- \`baseline\`: control reproducing the original synchronization boundaries, original RolloutStorage and original PPOAlgorithm.
+- \`fast\`: batch8 eager inference; removes redundant explicit syncs; fast storage avoids the per-step CUDA scalar branch and unused extra encode; PPO stats remain on GPU until one end-of-update host read.
+- \`graph\`: same fast path plus a fixed batch8 no-grad CUDA Graph for \`model.forward\`. Action sampling stays eager/outside graph to preserve the same CUDA RNG stream. Graph input copies from existing GPU rollout storage, not another CPU transfer.
+- \`overlap\`: same fast path plus two independent groups of four envs. Group A actions are dispatched asynchronously; while CPU workers step A, GPU runs group B inference. Then A's returned observations/rewards are copied into storage while B workers continue. Still eight envs, one 4096-sample rollout, same PPO epochs/minibatches/model/optimizer. The first state must pass batch8-vs-batch4 forward tolerance and 100% action parity or the mode aborts before training.
 CUDA Graph training/Adam capture is intentionally deferred. The measured optimizer stage was already GPU-saturated; first remove 72 scalar syncs and measure. Capturing optimizer would require capturable Adam state and extra resume/equivalence work, with no evidence it is the current bottleneck.
 ## Equivalence and safety
-- `FastRolloutStorage` keeps obs/actions/rewards/masks/vpreds/log_probs/successes/timesteps exactly; it zeros `states`. Actual PPOModel forward is independent of `states`, tested exactly. Original and candidate checkpoint directories are separate.
-- `FastPPOAlgorithm` performs the same minibatch order, loss, zero_grad, backward, clip and Adam step; only scalar logging is accumulated on-device. CPU test produced exactly equal model parameters; stats within 1e-6.
+- \`FastRolloutStorage\` keeps obs/actions/rewards/masks/vpreds/log_probs/successes/timesteps exactly; it zeros \`states\`. Actual PPOModel forward is independent of \`states\`, tested exactly. Original and candidate checkpoint directories are separate.
+- \`FastPPOAlgorithm\` performs the same minibatch order, loss, zero_grad, backward, clip and Adam step; only scalar logging is accumulated on-device. CPU test produced exactly equal model parameters; stats within 1e-6.
 - Async pool CPU test: 64 transitions × 8 envs = 512 steps, two async groups matched serial eight-env observations/rewards/dones/achievements and episode rows exactly.
 - CUDA Graph and split-batch numerical parity are checked at startup. Full-run model and trajectory hashes are written to each report for cross-mode comparison. The first-state parity gate does not guarantee all future actions; final trajectory/model hashes are also required.
-- The four modes each fork the exact same `seed2701.pt` and environment snapshot into separate output directories. Source report/checkpoint is never overwritten. `source_checkpoint_sha256`, model state SHA-256 and trajectory SHA-256 permit audit.
-- Script guard refuses to benchmark while the original `crafter_ppo_resnet.py --train` process is active. Stop only after a committed checkpoint or let it finish; do not run modes concurrently.
+- The four modes each fork the exact same \`seed2701.pt\` and environment snapshot into separate output directories. Source report/checkpoint is never overwritten. \`source_checkpoint_sha256\`, model state SHA-256 and trajectory SHA-256 permit audit.
+- Script guard refuses to benchmark while the original \`crafter_ppo_resnet.py --train\` process is active. Stop only after a committed checkpoint or let it finish; do not run modes concurrently.
 ## CPU tests (no CUDA claimed)
-GitHub Actions workflow `PPO optimization CPU parity preflight`:
-- `py_compile` passed.
-- CPU Crafter async pool parity passed: `CPU_OVERLAP_POOL_PASS`, 512 transitions.
-- PyTorch 2.12.1 CPU unit test passed: `TORCH_UNIT_PASS`; storage fields exact except intentionally unused states; actual PPOModel output independent of states; original vs fast PPO update parameters exactly equal, stats within 1e-6.
+GitHub Actions workflow \`PPO optimization CPU parity preflight\`:
+- \`py_compile\` passed.
+- CPU Crafter async pool parity passed: \`CPU_OVERLAP_POOL_PASS\`, 512 transitions.
+- PyTorch 2.12.1 CPU unit test passed: \`TORCH_UNIT_PASS\`; storage fields exact except intentionally unused states; actual PPOModel output independent of states; original vs fast PPO update parameters exactly equal, stats within 1e-6.
 These do not test CUDAGraph, GPU numerical parity, throughput, VRAM or quality.
 ## Matched GPU protocol
-After the original run has been paused at an atomic checkpoint or completed, run the suite from PowerShell in the directory containing the two scripts:
-`.experimentsun_crafter_ppo_optbench.ps1 -Source .crafter_ppo_runsaseline_v027 -Seed 2701 -Updates 8`
-(Download `crafter_ppo_resnet_optimized.py` and `run_crafter_ppo_optbench.ps1` from the same commit first.)
+After the original run has been paused at an atomic checkpoint or completed, download both scripts from the same commit into the current PowerShell directory:
+\`\`\`powershell
+curl.exe -fL "https://raw.githubusercontent.com/Mantiee/fuckit/v027-ppo-optimization/experiments/crafter_ppo_resnet_optimized.py" -o crafter_ppo_resnet_optimized.py
+curl.exe -fL "https://raw.githubusercontent.com/Mantiee/fuckit/v027-ppo-optimization/experiments/run_crafter_ppo_optbench.ps1" -o run_crafter_ppo_optbench.ps1
+.\\run_crafter_ppo_optbench.ps1 -Source .\\crafter_ppo_runs\\baseline_v027 -Seed 2701 -Updates 8
+\`\`\`
 Each mode runs 8 updates = 32,768 additional interactions from the same starting checkpoint; four modes, sequentially, about 6-10 minutes at current throughput plus graph capture. Each has a separate output directory. No concurrent training, no changes to source checkpoint, no CPU neural training, no hyperparameter changes.
-Read `crafter_ppo_runs\optbench_v027_*` reports. Compare steps/s and p50/p95. `fast` should have identical model and trajectory hashes to `baseline`; if not, reject pending diagnosis. `graph` must pass inference parity and retain model/trajectory equality. `overlap` must pass startup parity; inspect final hashes and throughput. Keep only a mode with a repeatable >=10% aggregate wall-throughput gain and exact model/trajectory equivalence (or separately justify any divergence); otherwise revert to `fast`/baseline. Do not optimize just to increase GPU utilization.
+Read \`crafter_ppo_runs\\optbench_v027_*\` reports. Compare steps/s and p50/p95. \`fast\` should have identical model and trajectory hashes to \`baseline\`; if not, reject pending diagnosis. \`graph\` must pass inference parity and retain model/trajectory equality. \`overlap\` must pass startup parity; inspect final hashes and throughput. Keep only a mode with a repeatable >=10% aggregate wall-throughput gain and exact model/trajectory equivalence (or separately justify any divergence); otherwise revert to \`fast\`/baseline. Do not optimize just to increase GPU utilization.
 The suite is a bounded throughput test, not a quality benchmark. After selecting a mode, resume a forked checkpoint and verify the same 22-achievement checkpoints before switching all seeds. The original baseline remains resumable regardless.
 ## Remaining unknowns
 No RTX3090 run yet. CUDA Graph capture may fail or be slower on this exact Windows/PyTorch build; split-batch inference may not meet 1e-5 output tolerance; CPU/GPU overlap may lose to the extra dispatch. No speedup claim. The current benchmark branch is experimental and should not be merged into the main training runner before native GPU results.
