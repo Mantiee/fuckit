@@ -91,3 +91,12 @@ Throughput was noisy: baseline A 322.84 update-only / 180.44 all-in steps/s; Fas
 ### Next GPU action: matched deterministic 8-update Baseline vs Fast
 
 Run one Baseline and one Fast process sequentially, both with `--deterministic`, from the same immutable original seed2701 source checkpoint, using fresh output directories and `--updates 8`. Preserve all prior runs/checkpoints. Compare model tensors, optimizer, CPU/CUDA RNG, physical steps, episode records, all worker snapshots, trajectory SHA-256 and per-update metrics. If exact, repeat the pair once before claiming longer-horizon equivalence. If divergence occurs, stop and localize the first differing update. Do not run Graph, overlap or full three-seed training.
+
+
+## Final decision: optimization track stopped (2026-12-17)
+
+The v0.27 PPO performance-optimization track is stopped. Do not run the proposed 8-update Baseline-vs-Fast test, further throughput benchmarks, CUDA Graph/overlap work, or three-seed training for this track. The one-update deterministic parity result remains archived but does not justify further engineering.
+
+Reason: the observed throughput delta is small and noisy: Baseline A 322.84 update-only / 180.44 all-in steps/s; Fast A 326.44 / 172.18; Fast B 348.86 / 184.37. Baseline A -> Fast A was +1.11% update-only and -4.58% all-in, while Fast A/B update-only varied by 6.87%. No material repeatable end-to-end gain was established.
+
+Keep baseline as reference; preserve existing artifacts. Redirect effort to the core Fuckit objective: learning, useful abstraction/competency discovery, transfer and generalization. Any future optimization must first demonstrate a plausible material end-to-end gain with a cheap controlled measurement. Full decision: [PPO optimization track stopped](results/2026-12-17-ppo-optimization-track-stopped.md).
