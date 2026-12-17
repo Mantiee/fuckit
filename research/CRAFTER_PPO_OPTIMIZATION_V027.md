@@ -56,3 +56,14 @@ Read-only diagnostic utility: [audit_crafter_ppo_optbench.py](../experiments/aud
 
 ## First baseline/fast checkpoint audit
 The user-run audit found genuine model/trajectory divergence despite identical source checkpoint hashes. 62 model tensors and 120 optimizer entries differ; baseline and fast recorded 4,633 and 4,639 episodes; all eight worker partial action histories differ. Final CPU/CUDA RNG equality does not establish deterministic replay. Fast storage's `states` update differs, but the current policy ignores `states`, so this is not a demonstrated cause. CUDA Graph retained 100% action agreement on the small probe, but output deltas exceeded the 1e-5 numerical gate. See [audit interpretation](results/2026-12-17-ppo-optbench-seed2701-audit.md). Next: matched same-mode repeats from the exact source checkpoint. Audit script supports `--a-dir` and `--b-dir`. No mode approved for full training.
+
+
+## Baseline repeat failed; deterministic CUDA qualification required (2026-12-17)
+
+A second baseline run from the exact same source checkpoint did not reproduce the first baseline: 62 model tensors and 120 optimizer entries differ, episode counts are 4,633 vs 4,639, and all eight final partial-episode action histories differ. Physical steps and source checkpoint hash match; final CPU/CUDA RNG states also match. See [the audit report](results/2026-12-17-ppo-optbench-seed2701-audit.md).
+
+The first-action mismatch index in the audit is an offset inside the saved current-episode history at the final checkpoint, not a global training timestep. Do not infer the time of divergence from that field.
+
+Source inspection found that the runner disables cuDNN benchmarking but leaves cuDNN deterministic algorithms disabled. This is insufficient for guaranteed repeatability: PyTorch 2.12 documents that the selected convolution algorithm may itself be nondeterministic unless `torch.backends.cudnn.deterministic=True` or `torch.use_deterministic_algorithms(True)` is enabled (https://docs.pytorch.org/docs/2.12/notes/randomness.html). The IMPALA encoder uses CUDA convolutions. This is the leading hypothesis, not a confirmed cause.
+
+The optimized runner now supports `--deterministic`. It enables strict deterministic algorithms, sets `CUBLAS_WORKSPACE_CONFIG=:4096:8` before importing PyTorch, records the settings in the fingerprint, and leaves TF32/matmul precision unchanged. The next test is a **one-update baseline pair** from the same immutable source checkpoint, in two fresh directories. Compare final model, optimizer, RNG and trajectory with the audit CLI. Do not run Fast, Graph, overlap, longer benchmarks, or full training until this pair is understood.
