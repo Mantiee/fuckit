@@ -289,3 +289,8 @@ Decision NO_GO_SCALE. Reject this fixed suffix-splitting + heuristic exploration
 ## 2026-12-17: standard PPO ResNet local baseline technical preflight
 
 [Protocol and source](research/CRAFTER_PPO_RESNET_V027.md). First CI 49959653802 syntax passed, bootstrap failed on YAML hash typo; corrected and reran. CI 49959782833/job153991929606 completed CPU_CHECK_PASS, 1552 transitions, exact serial/parallel and restored-next-step parity, score fixtures and pinned source compilation. No CPU neural training, no RTX3090 training or timing. Source f026edf9fedb25d8b4d9c82f66ec16f059d4af1a. Status CPU_PREFLIGHT_PASS_GPU_SMOKE_PENDING; no full baseline qualification yet.
+
+
+## 2026-12-17: v0.27 RTX3090 smoke (owner console)
+
+[Console-derived metrics](experiments/results/crafter_ppo_v027_smoke_console.json). Initial missing gym fixed via gym==0.26.2; second attempt reports SMOKE_PASS, 4096 transitions, 14.4723893 s update, 283.02 steps/s. Inference4.17377s, env+IPC4.44335s, optimization4.35489s, remaining1.50038s. GPU sampled99% during optimizer, system RAM98%; allocator peak4291.55 MiB. Full JSON not independently inspected. Single update qualifies technical execution, not competence or sustained speed. No full benchmark yet.
