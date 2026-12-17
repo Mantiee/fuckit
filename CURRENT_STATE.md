@@ -301,3 +301,8 @@ Next: CPU-first deterministic developmental plasticity assay extending v0.4. Min
 Research: `research/FUCKIT_V029_DEVELOPMENTAL_OPEN_ENDEDNESS.md`. Implementation: `experiments/fuckit_v029_developmental_assay.py`. It isolates heritable developmental feature construction + inherited plasticity-rate evolution from architecture-only evolution, fixed architecture, no inheritance and random mutation. Organisms learn online from feedback on hidden parity rules; held-out rule compositions are never used for selection. Metrics are post-shift acquisition curves, phenotype/genome diversity and node/plasticity statistics. This remains a tiny synthetic diagnostic, not open-ended evolution or AGI.
 
 CI workflow `.github/workflows/v029-developmental-assay.yml` runs syntax compilation and a tiny deterministic smoke. Run 50014573060 was still in progress at last check. Do not launch the default three-seed/18-generation assay until smoke outcome and runtime are verified. No local Windows/GPU experiment has been run; this is CPU-only. Previous accidental commit of the script to main was removed; research branch retains the implementation.
+
+
+### v0.29 CPU preflight result
+
+GitHub Actions run `50014573060` completed SUCCESS. Both Python compilation and the tiny deterministic smoke (1 seed, 3 generations, population 8; all five arms and report assertions) passed. This is engineering qualification only; it does not establish a scientific effect. Full default assay has not been run. Next: review the small smoke report/arm deltas if available from CI artifacts, then run a bounded local CPU pilot before scaling to the preregistered 3 seeds × 18 generations × 32 population. Do not use RTX 3090; this assay is CPU-first.
