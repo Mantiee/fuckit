@@ -63,9 +63,11 @@ def main():
     p = argparse.ArgumentParser()
     p.add_argument("--root", type=Path, default=Path("crafter_ppo_runs"))
     p.add_argument("--seed", type=int, default=2701)
+    p.add_argument("--a-dir", type=Path, help="First run directory; defaults to optbench_v027_baseline")
+    p.add_argument("--b-dir", type=Path, help="Second run directory; defaults to optbench_v027_fast")
     args = p.parse_args()
-    base = args.root / "optbench_v027_baseline"
-    fast = args.root / "optbench_v027_fast"
+    base = args.a_dir or (args.root / "optbench_v027_baseline")
+    fast = args.b_dir or (args.root / "optbench_v027_fast")
     graph_report = args.root / "optbench_v027_graph" / "report.json"
     a = load(base / f"seed{args.seed}.pt")
     b = load(fast / f"seed{args.seed}.pt")
