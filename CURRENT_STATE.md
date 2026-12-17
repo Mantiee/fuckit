@@ -295,3 +295,5 @@ Decision NO_GO_SCALE. Reject this fixed suffix-splitting + heuristic exploration
 ## 2026-12-17: First native PPO optimization benchmark
 
 Baseline and fast each completed 8 updates from the same seed2701 checkpoint. Update-only throughput: 356.42 vs 388.71 steps/s (+9.06%); all-in: 300.12 vs 346.19 (+15.35%), confounded by worker startup 12.41s vs 6.46s. Fast's final model and trajectory hashes differ from baseline, so it is not qualified. CUDA Graph failed action-parity gate before training; overlap not run. Original source checkpoint remains untouched. See [first-run report](research/results/2026-12-17-ppo-optbench-seed2701-first-run.md). Next: inspect graph parity JSON, compare model tensor deltas/optimizer/snapshot and rerun matched baseline-fast pair to estimate CUDA nondeterminism. No mode approved for full training.
+
+Diagnostic utility added: `experiments/audit_crafter_ppo_optbench.py` compares baseline/fast parameter and optimizer tensors, RNG states, saved worker action histories, episodes, source-checkpoint identity, and graph startup parity. Run it before deciding whether fast is behaviorally equivalent.
