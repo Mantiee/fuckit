@@ -526,9 +526,78 @@ def cpu_check(root):
         parallel.close()
         serial.close()
 
+def unit_check(root):
+    import numpy as np
+    import torch
+    import gym
+    bootstrap(root)
+    sys.path.insert(0,str(root))
+    from achievement_distillation.storage import RolloutStorage
+    from achievement_distillation.model.ppo import PPOModel
+    from achievement_distillation.algorithm.ppo import PPOAlgorithm
+    FastStorage,FastAlgorithm=make_fast_classes(RolloutStorage,PPOAlgorithm,torch)
+    device=torch.device("cpu")
+    obs_space=gym.spaces.Box(0,1,shape=(3,64,64),dtype=np.float32)
+    act_space=gym.spaces.Discrete(17)
+    original=RolloutStorage(2,2,obs_space,act_space,1024,device)
+    fast=FastStorage(2,2,obs_space,act_space,1024,device)
+    class Encoder:
+        def encode(self,x):
+            return torch.zeros((x.shape[0],1024),dtype=x.dtype,device=x.device)
+    model=Encoder()
+    for i in range(2):
+        obs=torch.full((2,3,64,64),float(i+1))
+        latents=torch.full((2,1024),.25)
+        actions=torch.tensor([[i],[i+1]],dtype=torch.long)
+        rewards=torch.tensor([[.1],[.2]])
+        masks=torch.tensor([[0. if i else 1.],[1.]])
+        vpreds=torch.tensor([[.3],[.4]])
+        log_probs=torch.tensor([[-.5],[-.6]])
+        successes=torch.zeros((2,22),dtype=torch.long)
+        if i==0: successes[0,0]=1
+        original.insert(obs,latents,actions,rewards,masks,vpreds,log_probs,successes,model)
+        fast.insert(obs,latents,actions,rewards,masks,vpreds,log_probs,successes,model)
+        for name in ("obs","actions","rewards","masks","vpreds","log_probs","successes","timesteps"):
+            if not torch.equal(getattr(original,name),getattr(fast,name)):
+                raise RuntimeError("fast storage differs in "+name)
+    policy=PPOModel(obs_space,act_space,**MODEL).eval()
+    x=torch.rand((2,3,64,64))
+    a=policy.forward(x,states=torch.zeros((2,1024)))
+    b=policy.forward(x,states=torch.ones((2,1024)))
+    for name in ("latents","pi_logits","vpreds"):
+        if not torch.equal(a[name],b[name]):
+            raise RuntimeError("PPO policy unexpectedly depends on states: "+name)
+    class TinyModel(torch.nn.Module):
+        def __init__(self):
+            super().__init__()
+            self.weight=torch.nn.Parameter(torch.tensor([.37]))
+        def compute_losses(self,obs,target,**kwargs):
+            pred=obs*self.weight
+            return dict(pi_loss=(pred-target).square().mean(),
+                vf_loss=(pred+target).square().mean(),entropy=self.weight.square().mean())
+    batches=[dict(obs=torch.linspace(-1,1,64).reshape(16,4)+i*.01,
+        target=torch.linspace(.2,.8,64).reshape(16,4)-i*.02) for i in range(8)]
+    class TinyStorage:
+        def get_data_loader(self,nbatch):
+            if nbatch!=8: raise RuntimeError("unexpected PPO minibatch count")
+            return iter(batches)
+    m1=TinyModel();m2=TinyModel();m2.load_state_dict(m1.state_dict())
+    cfg=dict(ppo_nepoch=3,ppo_nbatch=8,clip_param=.2,vf_loss_coef=.5,
+        ent_coef=.01,lr=3e-4,max_grad_norm=.5)
+    a1=PPOAlgorithm(m1,**cfg);a2=FastAlgorithm(m2,**cfg)
+    s1=a1.update(TinyStorage());s2=a2.update(TinyStorage())
+    if not torch.equal(m1.weight,m2.weight):
+        raise RuntimeError("fast PPO optimizer changed parameters")
+    if any(abs(s1[k]-s2[k])>1e-6 for k in s1):
+        raise RuntimeError("fast PPO stats differ")
+    print(json.dumps(dict(status="TORCH_UNIT_PASS",
+        storage_fields="exact except intentionally unused states",
+        policy_state_independence="exact",ppo_parameters="exact",ppo_stats="within 1e-6")),flush=True)
+
 def main():
     p=argparse.ArgumentParser(description="Fork-safe PPO ResNet throughput variants. Never edits the source run.")
     p.add_argument("--cpu-check",action="store_true")
+    p.add_argument("--unit-check",action="store_true")
     p.add_argument("--root",type=Path)
     p.add_argument("--resume-from",type=Path,help="Existing run directory with report.json and seedN.pt")
     p.add_argument("--out",type=Path,help="New, separate output directory")
@@ -539,6 +608,9 @@ def main():
     args=p.parse_args()
     if args.cpu_check:
         cpu_check((args.root or Path("crafter_ppo_runs/pinned_ppo_resnet")).resolve())
+        return
+    if args.unit_check:
+        unit_check((args.root or Path("crafter_ppo_runs/pinned_ppo_resnet")).resolve())
         return
     if args.resume_from is None or args.out is None or args.mode is None:
         p.error("--resume-from, --out and --mode are required unless --cpu-check is used")
