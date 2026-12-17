@@ -71,7 +71,7 @@ def bootstrap(root):
         if p.exists() and p.read_bytes() != b"":
             raise RuntimeError("unexpected upstream package initializer")
         p.touch()
-    verified(root/"ppo.yaml", UP+"configs/ppo.yaml", "6e3faf3a8ea030ed39f5813cfb9e802c48ac4")
+    verified(root/"ppo.yaml", UP+"configs/ppo.yaml", "6e3faf3a8ea030ed39f5813cfb9e802c19c48ac4")
     verified(root/"fuckit_v05_speed_fixed.py",
         "https://raw.githubusercontent.com/Mantiee/fuckit/"+PATCH_REV+"/experiments/fuckit_v05_speed_fixed.py", PATCH_SHA)
 
@@ -293,7 +293,6 @@ def parity_test(pool, root):
     finally: serial.close()
 
 def cpu_check(root):
-    import tempfile
     bootstrap(root)
     for name in FILES:
         p=root/"achievement_distillation"/name
@@ -359,13 +358,14 @@ def main():
     pool=None
     report=old or dict(status="initializing",smoke=smoke,source_rev=REV,patch_rev=PATCH_REV,seeds={},budget_seconds=args.max_seconds)
     compatible=old is None
-    prior_eval=max(report.get("eval_steps_total",0),hb.get("eval_steps_total",hb.get("eval_steps",0)))
+    prior_eval=max(report.get("eval_steps_total",0),hb.get("eval_steps",0))
+    mon.ev=prior_eval
     previous_steps=max(sum(r.get("physical_steps",0) for r in report["seeds"].values()),hb.get("train_steps",0))
     rolled_back=0
     def save():
         report["elapsed_s"]=mon.elapsed()
         report["telemetry"]=prior_telemetry+mon.samples[:]
-        report["eval_steps_total"]=prior_eval+mon.ev
+        report["eval_steps_total"]=mon.ev
         for rr in report["seeds"].values(): rr["profile"]=summarize_profile(rr)
         atomic_json(out/"report.json",report)
     def expired(): return mon.elapsed()>=args.max_seconds
