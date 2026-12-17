@@ -929,7 +929,7 @@ def main():
             if (j+1)%8==0 or j+1==args.updates:
                 checkpoint()
             monitor.phase="seed "+key+" benchmark"
-        report["status"]="BENCH_COMPLETE" if len(rr["updates"])>=args.updates else "PARTIAL_BUDGET"
+        report["status"]="BENCH_COMPLETE" if len(rr["updates"])-start_bench_updates>=args.updates else "PARTIAL_BUDGET"
         report["end_steps"]=rr["physical_steps"]
         report["benchmark_steps"]=rr["physical_steps"]-start_steps
         report["benchmark_updates"]=len(rr["updates"])-start_bench_updates
