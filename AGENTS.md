@@ -21,3 +21,7 @@ Find genuinely more compute-efficient intelligence (orders of magnitude, ultimat
 
 ## Research-only checkpoints
 Owner reiteration (2026-12-16): always preserve research and findings in this repository, including discarded ideas, source links, assumptions, analytical bounds, unresolved issues, and negative or inconclusive results. Do not wait until code or experiment exists. Record the next concrete action and verify the commit; no claim of novelty or background work.
+
+
+## Evidence-led continuation (owner correction 2026-12-17)
+Do not switch to a new architecture or unrelated benchmark merely because a pilot failed. Before proposing the next experiment, explicitly identify earlier positive evidence, falsified assumptions, relevant source and control results, and what specific unresolved question remains. Retain proven narrow mechanisms as building blocks or controls, not superiority claims. Establish a competent non-floor/non-ceiling baseline and measured cost headroom first; use the same benchmark/task stream for causal ablations until the question is resolved. Conditional speed ceiling 1/(1-f) if only fraction f of baseline total cost is affected; include acquisition/verification/build/transfer costs. Reject proposals that cannot plausibly meet the efficiency goal before implementing. See research/EVIDENCE_LED_CONSOLIDATION_V026.md. No blind mechanism search or repeated research already archived.
