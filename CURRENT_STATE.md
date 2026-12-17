@@ -280,3 +280,8 @@ Decision NO_GO_SCALE. Reject this fixed suffix-splitting + heuristic exploration
 ## 2026-12-17: PPO ResNet runner ready; CPU preflight passed
 
 [Protocol](research/CRAFTER_PPO_RESNET_V027.md), [runner](experiments/crafter_ppo_resnet.py). Official upstream PPO model/algorithm/storage pinned, 8×512 rollouts, 3 seeds, 22 achievements, per-stage profiling, atomic checkpoints with environment replay. CPU_CHECK_PASS on GitHub Actions run 49959782833: 1552 simulator transitions, exact serial/parallel and restore continuation parity; first CI attempt rejected a mistyped YAML pin, corrected. No GPU or competence result. Next single action: native Windows RTX3090 smoke using the pinned runner command in the protocol, return report.json; full three-seed training gated on SMOKE_PASS. No new Fuckit architecture.
+
+
+## 2026-12-17: owner CUDA smoke passed (console evidence)
+
+[Sanitized metrics](experiments/results/crafter_ppo_v027_smoke_console.json). One 4096-step update, 14.4724 s, 283.02 steps/s, peak allocated4291.55 MiB, reserved6864 MiB; sampled GPU99% during optimizer, system RAM98%. First attempt failed missing gym; gym0.26.2 installed and second run SMOKE_PASS. Full report not received, no competence result. At observed single-update rate 735 updates ~2.95h training-only; evaluation overhead and sustained throughput unknown. Next action: free host RAM (at least 8 GiB available recommended), run pinned runner --train with successful smoke report and fixed output directory; return complete report. No new architecture or full training started by assistant.
