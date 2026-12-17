@@ -579,7 +579,7 @@ def main():
             raise RuntimeError("optimized checkpoint can only resume in its original mode")
         if source_fp.get("runner_kind")!="crafter_ppo_resnet_optimized_v1":
             raise RuntimeError("unsupported optimized checkpoint")
-    elif source_fp.get("patch_rev")!=PATCH_REV or source_fp.get("source_rev")!=REV:
+    elif source_report.get("patch_rev")!=PATCH_REV or source_report.get("source_rev")!=REV:
         raise RuntimeError("not a recognized original Crafter PPO checkpoint")
     root=out.parent/"pinned_ppo_resnet"
     bootstrap(root)
@@ -699,10 +699,12 @@ def main():
                     uniform=torch.rand_like(torch.empty((N,17),device=device))
                     uniform[uniform==1.0]=0.999
                     t0=time.perf_counter()
-                    fwd_a=graph(obs_fn(frames[:4]))
+                    fwd_a=graph(storage.obs[i,:4])
                     out_a=sample_forward(model,fwd_a,torch,uniform[:4])
                     times["inference_enqueue_s"]=times.get("inference_enqueue_s",0.)+time.perf_counter()-t0
+                    t_d2h=time.perf_counter()
                     acts_a=out_a["actions"].squeeze(-1).cpu().numpy()
+                    times["d2h_wall_s"]=times.get("d2h_wall_s",0.)+time.perf_counter()-t_d2h
                     overlap_start=time.perf_counter()
                     pool.step_async_group("train",0,4,acts_a,[True]*4,True)
                     t0=time.perf_counter()
@@ -711,12 +713,14 @@ def main():
                             for name,value in out_a.items()}
                     for name,value in out_a.items():
                         rollout_out_buffers[name][:4].copy_(value)
-                    fwd_b=graph(obs_fn(frames[4:]))
+                    fwd_b=graph(storage.obs[i,4:])
                     out_b=sample_forward(model,fwd_b,torch,uniform[4:])
                     for name,value in out_b.items():
                         rollout_out_buffers[name][4:].copy_(value)
                     times["inference_enqueue_s"]=times.get("inference_enqueue_s",0.)+time.perf_counter()-t0
+                    t_d2h=time.perf_counter()
                     acts_b=out_b["actions"].squeeze(-1).cpu().numpy()
+                    times["d2h_wall_s"]=times.get("d2h_wall_s",0.)+time.perf_counter()-t_d2h
                     pool.step_async_group("train",4,8,acts_b,[True]*4,True)
                     fa,ra,da,sa,rows_a,za=pool.step_wait_group("train",0,4)
                     # Copy first half into rollout storage while the second CPU group may still be stepping.
@@ -755,7 +759,7 @@ def main():
                     elif args.mode=="fast":
                         outputs=model.act(**storage.get_inputs(i))
                     else:
-                        fwd=graph(obs_fn(frames))
+                        fwd=graph(storage.obs[i])
                         outputs=sample_forward(model,fwd,torch)
                     times["inference_wall_s"]=times.get("inference_wall_s",0.)+time.perf_counter()-t
                     t=time.perf_counter()
@@ -789,12 +793,12 @@ def main():
             t=time.perf_counter()
             with torch.no_grad():
                 if args.mode=="graph":
-                    last=graph(obs_fn(frames))
+                    last=graph(storage.obs[-1])
                     storage.vpreds[-1].copy_(model.vf_head.denormalize(last["vpreds"]))
                 elif args.mode=="overlap":
-                    last_a=graph(obs_fn(frames[:4]))
+                    last_a=graph(storage.obs[-1,:4])
                     value_a=last_a["vpreds"].clone()
-                    last_b=graph(obs_fn(frames[4:]))
+                    last_b=graph(storage.obs[-1,4:])
                     storage.vpreds[-1].copy_(model.vf_head.denormalize(torch.cat((value_a,last_b["vpreds"]),dim=0)))
                 else:
                     storage.vpreds[-1].copy_(model.act(**storage.get_inputs(-1))["vpreds"])
