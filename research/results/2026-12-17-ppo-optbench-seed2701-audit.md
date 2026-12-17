@@ -94,3 +94,24 @@ The user ran two fresh one-update baseline processes from the same immutable see
 **Interpretation:** one-update deterministic baseline repeat PASS. Strict deterministic mode resolves the observed one-update repeatability failure on this RTX 3090/software stack. This does not isolate cuDNN as the sole cause because cuDNN deterministic mode, strict PyTorch deterministic algorithms and the cuBLAS workspace setting were enabled together. It also does not establish an 8-update deterministic horizon. Full result: [deterministic baseline repeat](2026-12-17-ppo-optbench-deterministic-baseline-repeat.md).
 
 **Next:** two sequential one-update deterministic Fast runs from the same immutable source checkpoint. Audit Fast A vs Fast B first; then compare deterministic baseline A vs Fast A. No Graph, overlap or full training approval yet.
+
+
+## Deterministic Fast repeatability and Baseline parity (2026-12-17)
+
+The user ran two one-update deterministic Fast processes from the same immutable seed2701 source checkpoint and audited them against each other, then audited deterministic baseline A against Fast A.
+
+**Fast A vs Fast B:** source checkpoint SHA equal; 0 differing model tensors; 0 differing optimizer entries; CPU/CUDA RNG exact; 4,512 episodes in both; all 8 worker snapshots/actions/rewards/final frames exact; trajectory hash exact (`376d600d55670b43d0165caf5be3553234bc25c17b67d6b1ead4d9ce3406a45f`).
+
+**Baseline A vs Fast A:** the same exact results: 0 model tensor differences, 0 optimizer differences, exact CPU/CUDA RNG, 4,512 episodes, all 8 worker snapshots exact and identical trajectory hash.
+
+**Decision:** one-update deterministic Fast repeatability and cross-mode parity PASS. This qualifies Fast for a bounded eight-update equivalence test only; it does not qualify full training or other seeds.
+
+Throughput:
+- Baseline A: 322.84 update-only / 180.44 all-in steps/s.
+- Fast A: 326.44 / 172.18.
+- Fast B: 348.86 / 184.37.
+Baseline A -> Fast A is +1.11% update-only but -4.58% all-in. Fast A/B differs by +6.87% update-only, indicating enough run-to-run variation that no repeatable speedup is established. No >=10% gain claim.
+
+Full report: [deterministic Fast parity](2026-12-17-ppo-optbench-deterministic-fast-parity.md).
+
+**Next:** matched 8-update deterministic Baseline vs Fast from the same immutable seed2701 source checkpoint, fresh output directories, sequential. Audit model, optimizer, RNG, episode rows, worker snapshots, trajectory hash and per-update metrics. If exact, repeat the pair once before making a longer-horizon equivalence claim. No Graph, overlap or full three-seed training.
