@@ -301,3 +301,14 @@ Diagnostic utility added: `experiments/audit_crafter_ppo_optbench.py` compares b
 
 ## 2026-12-17: Audit of first baseline/fast PPO pair
 User-run read-only audit confirms same source checkpoint but genuine divergence: 62 model tensors and 120 optimizer entries differ; baseline/fast recorded 4,633/4,639 episodes; all 8 worker partial action histories differ. End CPU/CUDA RNG states match but do not prove deterministic replay. Source inspection: fast storage omits achievement-conditioned `states` updates, but current `PPOModel.forward()` ignores `states`, so this is not established as the cause. Both variants use the same `model.act()` path; CUDA nondeterminism remains a hypothesis. Graph probe has 100% action agreement on 8 samples but numeric deltas exceed its 1e-5 gate; Graph remains unqualified. Same-mode baseline and fast repeats from the exact source checkpoint are the next discriminator. See [audit interpretation](research/results/2026-12-17-ppo-optbench-seed2701-audit.md). Audit script now accepts `--a-dir`/`--b-dir` for arbitrary run comparisons. No full training approved.
+
+
+## 2026-12-17: PPO baseline repeat failed; deterministic CUDA gate added
+
+User repeated seed2701 baseline from the identical immutable source checkpoint. Physical steps and source SHA-256 match, but 62 model tensors and 120 optimizer entries differ; episode counts are 4,633 vs 4,639; all eight final partial-episode action histories differ. Final CPU/CUDA RNG states match but do not establish deterministic execution. The audit's `first_action_difference` is an offset inside each saved partial current-episode history, not a global training timestep.
+
+Source inspection: runner had `cudnn.benchmark=False` but did not enable `cudnn.deterministic` or `torch.use_deterministic_algorithms`. PyTorch 2.12 docs say this leaves room for nondeterministic cuDNN convolution algorithms; the IMPALA encoder uses Conv2d. Leading hypothesis only, not confirmed. Environment restore checks passed in both runs and initial observations were checked against checkpoint boundary.
+
+Updated branch runner adds opt-in `--deterministic` (strict deterministic algorithms, CUBLAS workspace config set before PyTorch import, original TF32/matmul precision retained); audit now reports determinism settings and clarifies partial-episode action offset semantics. Protocol and audit report updated. Commits: runner `55d04a8`, audit `1138ea3`, report `f76c95f`, protocol `bb157cb` (branch `v027-ppo-optimization`).
+
+Next single action: run **two separate one-update baseline runs** with `--deterministic` from the same immutable seed2701 source checkpoint, then audit exact model/optimizer/trajectory parity. Do not run Fast, Graph, overlap or full training yet. No optimization mode approved.
