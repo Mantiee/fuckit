@@ -294,3 +294,10 @@ Decision NO_GO_SCALE. Reject this fixed suffix-splitting + heuristic exploration
 ## 2026-12-17: v0.27 RTX3090 smoke (owner console)
 
 [Console-derived metrics](experiments/results/crafter_ppo_v027_smoke_console.json). Initial missing gym fixed via gym==0.26.2; second attempt reports SMOKE_PASS, 4096 transitions, 14.4723893 s update, 283.02 steps/s. Inference4.17377s, env+IPC4.44335s, optimization4.35489s, remaining1.50038s. GPU sampled99% during optimizer, system RAM98%; allocator peak4291.55 MiB. Full JSON not independently inspected. Single update qualifies technical execution, not competence or sustained speed. No full benchmark yet.
+
+
+## 2026-12-17: v0.29 developmental-evolvability assay implemented (preflight pending)
+
+[Protocol](research/FUCKIT_V029_DEVELOPMENTAL_OPEN_ENDEDNESS.md), [CPU assay](experiments/fuckit_v029_developmental_assay.py). A variable-length genotype develops threshold features and an inherited plasticity rate; each newborn starts with a fresh readout and learns through online feedback. The assay compares developmental evolution, architecture-only evolution, fixed architecture, no inheritance and random mutation across training parity rules and held-out compositions. It measures post-shift learning curves, not genome size. Held-out probes use four training-selected candidates on eight frozen masks each generation and the complete held-out split for the final generation. No culture, competitive ecology, niche construction, GPU or real-world benchmark; explicit diagnostic-only limitations.
+
+CPU CI workflow added: py_compile plus a tiny one-seed/three-generation smoke. Initial workflow failed because the script was accidentally committed to main instead of the research branch; the file was copied to this branch and the accidental main file was removed. Current CI run 50014573060 is still in progress at the time of this note. Do not start a full default run until smoke finishes and its runtime/correctness are inspected. The assay is an exploratory prototype, not yet scientifically validated.
