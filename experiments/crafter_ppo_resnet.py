@@ -113,6 +113,7 @@ def worker(conn, root):
                     assert e._length == 10000 and e.action_space.n == 17
                     old = resume[i] if resume is not None else None
                     if old:
+                        if old["seed"] != int(seed): raise RuntimeError("restore seed mismatch")
                         e._episode = old["episode"]-1
                     frame = e.reset()
                     history, total = [], 0.
@@ -265,31 +266,107 @@ class Monitor:
     def close(self):
         self.stop.set();self.thread.join(4)
 
+def parity_test(pool, root):
+    import numpy as np
+    w=list(range(269900,269908))
+    serial=Pool(root,1)
+    try:
+        a,_=pool.init("parity_a",w);b,_=serial.init("parity_b",w)
+        if not np.array_equal(a,b): raise RuntimeError("reset parity")
+        rg=np.random.default_rng(2699)
+        active=np.ones(N,bool)
+        for _ in range(64):
+            act=rg.integers(17,size=N)
+            x=pool.step("parity_a",act,active,True);y=serial.step("parity_b",act,active,True)
+            if not all(np.array_equal(x[i],y[i]) for i in range(4)) or x[4]!=y[4]:
+                raise RuntimeError("serial/parallel trace mismatch")
+        snap,_=pool.snapshot("parity_a")
+        c,_=pool.init("parity_c",w,snap)
+        if not np.array_equal(c,x[0]): raise RuntimeError("restore observation mismatch")
+        act=rg.integers(17,size=N)
+        x=pool.step("parity_a",act,active,True);y=pool.step("parity_c",act,active,True)
+        if not all(np.array_equal(x[i],y[i]) for i in range(4)) or x[4]!=y[4]:
+            raise RuntimeError("restore continuation mismatch")
+        for key in ("parity_a","parity_c"): pool.drop(key)
+        return dict(status="pass",physical_steps=64*N*2+2*N+sum(len(z["actions"]) for z in snap),
+            note="serial/parallel exact observation/reward/done/achievement parity; restored next step exact")
+    finally: serial.close()
+
+def cpu_check(root):
+    import tempfile
+    bootstrap(root)
+    for name in FILES:
+        p=root/"achievement_distillation"/name
+        compile(p.read_bytes(),str(p),"exec")
+    compile(Path(__file__).read_bytes(),__file__,"exec")
+    tasks=["x","y"]
+    rows=[dict(end_step=1,reward=1.,achievements=dict(x=1,y=0)),
+          dict(end_step=2,reward=0.,achievements=dict(x=0,y=0))]
+    assert abs(metrics(rows,tasks)["score"]-(math.sqrt(51)-1))<1e-12
+    assert abs(metrics(rows,tasks,1)["score"]-(math.sqrt(101)-1))<1e-12
+    assert metrics(rows,tasks,0) is None
+    pool=Pool(root,N)
+    try: result=parity_test(pool,root)
+    finally: pool.close()
+    print(json.dumps(dict(status="CPU_CHECK_PASS",parity=result,upstream_rev=REV)),flush=True)
+
+def summarize_profile(rr):
+    rows=rr["updates"]
+    if not rows: return {}
+    import numpy as np
+    wall=sum(r["wall_s"] for r in rows)
+    keys=("inference_s","d2h_s","env_and_ipc_s","h2d_s","preprocess_s","storage_s",
+          "bootstrap_and_gae_s","optimization_s")
+    stages={k:sum(r.get(k,0.) for r in rows) for k in keys}
+    stages["other_s"]=max(0.,wall-sum(stages.values()))
+    fractions={k:v/wall for k,v in stages.items()}
+    return dict(train_update_wall_s=wall,steps_per_s=len(rows)*BATCH/wall,
+        update_p50_s=float(np.percentile([r["wall_s"] for r in rows],50)),
+        update_p95_s=float(np.percentile([r["wall_s"] for r in rows],95)),
+        stages_s=stages, fractions=fractions,
+        phase_removal_ceiling={k:1/(1-v) if v<1 else None for k,v in fractions.items()},
+        worker_max_sum_s=sum(r["worker_max_s"] for r in rows),
+        worker_cpu_wall_sum_s=sum(r["worker_sum_s"] for r in rows),
+        env_remainder_s=max(0.,stages["env_and_ipc_s"]-sum(r["worker_max_s"] for r in rows)),
+        peak_allocated_mib=max(r["peak_allocated_mib"] for r in rows),
+        peak_reserved_mib=max(r["peak_reserved_mib"] for r in rows))
+
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     modes=p.add_mutually_exclusive_group()
     modes.add_argument("--smoke",action="store_true")
     modes.add_argument("--train",action="store_true")
+    modes.add_argument("--cpu-check",action="store_true")
+    p.add_argument("--smoke-report",type=Path)
     p.add_argument("--out",type=Path)
     p.add_argument("--max-seconds",type=float,default=18000)
     args=p.parse_args()
     if not 0<args.max_seconds<=18000: p.error("budget must be 0 < seconds <= 18000")
     for k in ("OMP_NUM_THREADS","MKL_NUM_THREADS","OPENBLAS_NUM_THREADS","NUMEXPR_NUM_THREADS"): os.environ[k]="1"
+    if args.cpu_check:
+        cpu_check((args.out or Path("crafter_ppo_runs/pinned_ppo_resnet")).resolve())
+        return
     smoke=not args.train
     out=(args.out or Path("crafter_ppo_runs")/(datetime.datetime.now().strftime("%Y%m%d_%H%M%S")+("_smoke" if smoke else "_train"))).resolve()
     out.mkdir(parents=True,exist_ok=True)
     if smoke and (out/"report.json").exists(): p.error("smoke requires a fresh output directory")
-    prior=0.
-    if (out/"report.json").exists():
-        prior=json.loads((out/"report.json").read_text(encoding="utf-8")).get("elapsed_s",0.)
-    if (out/"heartbeat.json").exists():
-        prior=max(prior,json.loads((out/"heartbeat.json").read_text(encoding="utf-8")).get("elapsed_s",0.))
+    old=json.loads((out/"report.json").read_text(encoding="utf-8")) if (out/"report.json").exists() else None
+    hb=json.loads((out/"heartbeat.json").read_text(encoding="utf-8")) if (out/"heartbeat.json").exists() else {}
+    prior=max((old or {}).get("elapsed_s",0.),hb.get("elapsed_s",0.))
+    prior_telemetry=(old or {}).get("telemetry",[])
+    if args.train and not old and not args.smoke_report: p.error("--train requires --smoke-report from this runner")
     mon=Monitor(out,BATCH*(1 if smoke else UPDATES*len(SEEDS)),prior)
     pool=None
-    report=dict(status="initializing",smoke=smoke,source_rev=REV,patch_rev=PATCH_REV,seeds={},budget_seconds=args.max_seconds)
+    report=old or dict(status="initializing",smoke=smoke,source_rev=REV,patch_rev=PATCH_REV,seeds={},budget_seconds=args.max_seconds)
+    compatible=old is None
+    prior_eval=max(report.get("eval_steps_total",0),hb.get("eval_steps_total",hb.get("eval_steps",0)))
+    previous_steps=max(sum(r.get("physical_steps",0) for r in report["seeds"].values()),hb.get("train_steps",0))
+    rolled_back=0
     def save():
         report["elapsed_s"]=mon.elapsed()
-        report["telemetry"]=mon.samples[:]
+        report["telemetry"]=prior_telemetry+mon.samples[:]
+        report["eval_steps_total"]=prior_eval+mon.ev
+        for rr in report["seeds"].values(): rr["profile"]=summarize_profile(rr)
         atomic_json(out/"report.json",report)
     def expired(): return mon.elapsed()>=args.max_seconds
     try:
@@ -302,7 +379,7 @@ def main():
             raise RuntimeError("RTX 3090 CUDA required; no CPU fallback")
         torch.set_num_threads(1)
         torch.backends.cudnn.benchmark=False
-        torch.backends.cudnn.allow_tf32=False
+        torch.backends.cudnn.allow_tf32=True
         torch.set_float32_matmul_precision("highest")
         device=torch.device("cuda:0")
         free,total=torch.cuda.mem_get_info(device)
@@ -320,13 +397,19 @@ def main():
         fingerprint=dict(script_sha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
             torch=str(torch.__version__),cuda=str(torch.version.cuda),crafter=importlib.metadata.version("crafter"),
             numpy=np.__version__,gym=importlib.metadata.version("gym"),gpu=torch.cuda.get_device_name(0),
-            model=MODEL,algorithm=ALGO,seed_list=list(SEEDS),rollout=N*H,tf32=False)
-        oldpath=out/"report.json"
-        if oldpath.exists():
-            old=json.loads(oldpath.read_text(encoding="utf-8"))
+            model=MODEL,algorithm=ALGO,seed_list=list(SEEDS),rollout=N*H,cudnn_tf32=True,matmul_precision="highest")
+        if old is not None:
             if old.get("fingerprint")!=fingerprint or old.get("smoke")!=smoke:
                 raise RuntimeError("resume fingerprint mismatch; use new directory")
-            report=old;report.setdefault("previous_attempts",[]).append(dict(elapsed_s=prior,status=old["status"]))
+            compatible=True
+            report.setdefault("previous_attempts",[]).append(dict(elapsed_s=prior,status=old["status"]))
+        if not smoke and "smoke_evidence" not in report:
+            check=json.loads(args.smoke_report.read_text(encoding="utf-8"))
+            if check.get("status")!="SMOKE_PASS" or check.get("fingerprint")!=fingerprint:
+                raise RuntimeError("smoke gate missing or fingerprint mismatch")
+            report["smoke_evidence"]=dict(report_sha256=hashlib.sha256(args.smoke_report.read_bytes()).hexdigest(),
+                elapsed_s=check["elapsed_s"],profile=check["seeds"]["2699"]["profile"],
+                parity=check["parity"],physical_steps=check["seeds"]["2699"]["physical_steps"])
         report.update(status="running",fingerprint=fingerprint,allocator_cap_mib=cap/2**20)
         save()
         obs_space=gym.spaces.Box(0,1,shape=(3,64,64),dtype=np.float32)
@@ -334,7 +417,7 @@ def main():
         def obs(frames): return torch.from_numpy(frames).to(device).permute(0,3,1,2).float().div_(255)
         def sync(): torch.cuda.synchronize(device)
         def finite(model):
-            return all(bool(torch.isfinite(x).all()) for x in model.parameters())
+            return bool(torch.stack([torch.isfinite(x).all() for x in model.parameters()]).all())
         def timing(t, key, begin): t[key]=t.get(key,0.)+time.perf_counter()-begin
         def addworker(t,z):
             for k,v in z.items(): t[k]=t.get(k,0.)+v
@@ -372,26 +455,7 @@ def main():
         pool=Pool(root,N);report["pool_start_s"]=time.perf_counter()-t
         if smoke:
             mon.phase="deterministic simulator parity"
-            w=list(range(269900,269908))
-            a,_=pool.init("parity_a",w);b,_=pool.init("parity_b",w)
-            if not np.array_equal(a,b): raise RuntimeError("reset parity")
-            rg=np.random.default_rng(2699)
-            active=np.ones(N,bool)
-            for _ in range(64):
-                act=rg.integers(17,size=N)
-                x=pool.step("parity_a",act,active,True);y=pool.step("parity_b",act,active,True)
-                if not all(np.array_equal(x[i],y[i]) for i in range(4)) or x[4]!=y[4]:
-                    raise RuntimeError("same-seed trace mismatch")
-            snap,_=pool.snapshot("parity_a")
-            c,_=pool.init("parity_c",w,snap)
-            if not np.array_equal(c,x[0]): raise RuntimeError("restore observation mismatch")
-            act=rg.integers(17,size=N)
-            x=pool.step("parity_a",act,active,True);y=pool.step("parity_c",act,active,True)
-            if not all(np.array_equal(x[i],y[i]) for i in range(4)) or x[4]!=y[4]:
-                raise RuntimeError("restore continuation mismatch")
-            for key in ("parity_a","parity_b","parity_c"): pool.drop(key)
-            report["parity"]="pass (same workers; checkpoint reconstruction + next step)"
-            report["parity_physical_steps"]=64*N*2+2*N+sum(len(s["actions"]) for s in snap)
+            report["parity"]=parity_test(pool,root)
             save()
         for seed in ((2699,) if smoke else SEEDS):
             if expired(): break
@@ -416,6 +480,7 @@ def main():
                 if prev.get("physical_steps")==rr["physical_steps"]:
                     rr["checkpoints"].update(prev.get("checkpoints",{}))
                     if "random" in prev: rr["random"]=prev["random"]
+                    rr["checkpoint_io_s"]=max(rr.get("checkpoint_io_s",0.),prev.get("checkpoint_io_s",0.))
                 rr["restore_steps"]=rr.get("restore_steps",0)+sum(len(s["actions"]) for s in resume)
                 del ck
             worlds=list(range(seed*100000+100,seed*100000+100+N))
@@ -426,6 +491,9 @@ def main():
             rr.setdefault("init_worker",[]).append(init_t)
             report["seeds"][key]=rr
             mon.train=sum(v["physical_steps"] for v in report["seeds"].values())
+            if old is not None and not rolled_back:
+                rolled_back=max(0,previous_steps-mon.train)
+                report["discarded_training_steps_lower_bound"]=report.get("discarded_training_steps_lower_bound",0)+rolled_back
             mon.train_s=sum(z["wall_s"] for v in report["seeds"].values() for z in v["updates"])
             # Resume an interrupted milestone evaluation before any new update.
             def milestones():
@@ -449,9 +517,10 @@ def main():
                 before=next(model.parameters()).detach().clone() if smoke else None
                 for i in range(H):
                     t=time.perf_counter()
-                    outputs=model.act(**storage.get_inputs(i))
-                    acts=outputs["actions"].squeeze(-1).cpu().numpy()
-                    timing(times,"inference_and_d2h_s",t)
+                    outputs=model.act(**storage.get_inputs(i));sync()
+                    timing(times,"inference_s",t)
+                    t=time.perf_counter();acts=outputs["actions"].squeeze(-1).cpu().numpy()
+                    timing(times,"d2h_s",t)
                     t=time.perf_counter()
                     frames,rewards,dones,success,rows,z=pool.step("train",acts,[True]*N,True)
                     timing(times,"env_and_ipc_s",t);addworker(times,z)
@@ -460,10 +529,13 @@ def main():
                         if row is not None:
                             row["end_step"]=rr["physical_steps"];rr["episodes"].append(row)
                     t=time.perf_counter()
-                    outputs.update(obs=obs(frames),rewards=torch.from_numpy(rewards[:,None]).to(device),
+                    raw=torch.from_numpy(frames).to(device)
+                    outputs.update(rewards=torch.from_numpy(rewards[:,None]).to(device),
                         masks=torch.from_numpy((~dones).astype(np.float32)[:,None]).to(device),
                         successes=torch.from_numpy(success).to(device))
-                    sync();timing(times,"h2d_and_preprocess_s",t)
+                    sync();timing(times,"h2d_s",t)
+                    t=time.perf_counter();outputs["obs"]=raw.permute(0,3,1,2).float().div_(255)
+                    sync();timing(times,"preprocess_s",t)
                     t=time.perf_counter();storage.insert(**outputs,model=model);sync()
                     timing(times,"storage_s",t)
                 t=time.perf_counter()
@@ -476,7 +548,7 @@ def main():
                 if smoke:
                     if torch.equal(before,next(model.parameters())): raise RuntimeError("parameter unchanged")
                     grads=[x.grad for x in model.parameters() if x.grad is not None]
-                    if not grads or not all(bool(torch.isfinite(x).all()) for x in grads):
+                    if not grads or not bool(torch.stack([torch.isfinite(x).all() for x in grads]).all()):
                         raise RuntimeError("invalid gradients")
                     report["optimizer_smoke"]="pass"
                 storage.reset();sync()
@@ -516,11 +588,13 @@ def main():
                 report["status"]="QUALIFIED" if report["gate"]["pass_gate"] else "NO_GO_BASELINE"
             else: report["status"]="PARTIAL_BUDGET"
     except BaseException as e:
-        report["status"]="ERROR_OR_INTERRUPT";report["error"]=repr(e)
+        if compatible:
+            report["status"]="ERROR_OR_INTERRUPT";report["error"]=repr(e)
         raise
     finally:
         if pool: pool.close()
-        mon.close();save()
+        mon.close()
+        if compatible: save()
         print(report["status"],"report:",out/"report.json",flush=True)
 
 if __name__=="__main__":
