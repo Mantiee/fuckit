@@ -46,7 +46,8 @@ foreach ($Mode in $Modes) {
 
     $Reports += [pscustomobject]@{
         Mode = $Mode
-        StepsPerSecond = [math]::Round($SeedReport.benchmark_profile.steps_per_s, 2)
+        AllInStepsPerSecond = [math]::Round($Report.benchmark_allin_steps_per_s, 2)
+        UpdateOnlyStepsPerSecond = [math]::Round($SeedReport.benchmark_profile.steps_per_s, 2)
         UpdateP50Seconds = [math]::Round($SeedReport.benchmark_profile.update_p50_s, 3)
         UpdateP95Seconds = [math]::Round($SeedReport.benchmark_profile.update_p95_s, 3)
         PeakVRAMMiB = [math]::Round($SeedReport.benchmark_profile.peak_allocated_mib, 0)
@@ -59,7 +60,7 @@ foreach ($Mode in $Modes) {
 
 Write-Host ""
 Write-Host "=== Comparison ===" -ForegroundColor Cyan
-$Reports | Format-Table Mode, StepsPerSecond, UpdateP50Seconds, UpdateP95Seconds, PeakVRAMMiB, ActionParity -AutoSize
+$Reports | Format-Table Mode, AllInStepsPerSecond, UpdateOnlyStepsPerSecond, UpdateP50Seconds, UpdateP95Seconds, PeakVRAMMiB, ActionParity -AutoSize
 if ($Reports.Count -gt 1) {
     Write-Host ""
     Write-Host "Exact equivalence checks:"
