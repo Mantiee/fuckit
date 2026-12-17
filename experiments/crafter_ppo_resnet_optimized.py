@@ -643,7 +643,7 @@ def main():
             wall=sum(x["wall_s"] for x in rr["updates"])
             keys=("inference_wall_s","d2h_wall_s","env_and_ipc_s","h2d_wall_s",
                 "preprocess_enqueue_s","storage_enqueue_s","inference_enqueue_s",
-                "env_overlap_wall_s","optimization_and_final_sync_s","bootstrap_gae_enqueue_s")
+                "env_overlap_wall_s","overlap_pipeline_wall_s","optimization_and_final_sync_s","bootstrap_gae_enqueue_s")
             totals={k:sum(x.get(k,0.) for x in rr["updates"]) for k in keys}
             rr["benchmark_profile"]=dict(wall_s=wall,steps_per_s=len(rr["updates"])*BATCH/wall,
                 update_p50_s=float(np.percentile([x["wall_s"] for x in rr["updates"]],50)),
@@ -695,13 +695,14 @@ def main():
                 rollout_out_buffers=None
                 for i in range(H):
                     t=time.perf_counter()
-                    uniform=torch.rand((N,17),device=device)
+                    uniform=torch.rand_like(torch.empty((N,17),device=device))
                     uniform[uniform==1.0]=0.999
                     t0=time.perf_counter()
                     fwd_a=graph(obs_fn(frames[:4]))
                     out_a=sample_forward(model,fwd_a,torch,uniform[:4])
                     times["inference_enqueue_s"]=times.get("inference_enqueue_s",0.)+time.perf_counter()-t0
                     acts_a=out_a["actions"].squeeze(-1).cpu().numpy()
+                    overlap_start=time.perf_counter()
                     pool.step_async_group("train",0,4,acts_a,[True]*4,True)
                     t0=time.perf_counter()
                     if rollout_out_buffers is None:
@@ -716,7 +717,6 @@ def main():
                     times["inference_enqueue_s"]=times.get("inference_enqueue_s",0.)+time.perf_counter()-t0
                     acts_b=out_b["actions"].squeeze(-1).cpu().numpy()
                     pool.step_async_group("train",4,8,acts_b,[True]*4,True)
-                    env_t=time.perf_counter()
                     fa,ra,da,sa,rows_a,za=pool.step_wait_group("train",0,4)
                     # Copy first half into rollout storage while the second CPU group may still be stepping.
                     raw_a=torch.from_numpy(fa).to(device)
@@ -742,7 +742,7 @@ def main():
                             rr["episodes"].append(row)
                     rr["physical_steps"]+=N
                     monitor.train+=N
-                    times["env_overlap_wall_s"]=times.get("env_overlap_wall_s",0.)+time.perf_counter()-env_t
+                    times["overlap_pipeline_wall_s"]=times.get("overlap_pipeline_wall_s",0.)+time.perf_counter()-overlap_start
                     times["worker_max_s"]=times.get("worker_max_s",0.)+max(za["worker_max_s"],zb["worker_max_s"])
                     times["worker_sum_s"]=times.get("worker_sum_s",0.)+za["worker_sum_s"]+zb["worker_sum_s"]
             else:
@@ -801,7 +801,7 @@ def main():
             if args.mode=="graph":
                 torch.rand_like(last["pi_logits"])
             elif args.mode=="overlap":
-                torch.rand((N,17),device=device)
+                torch.rand_like(torch.empty((N,17),device=device))
             times["bootstrap_gae_enqueue_s"]=time.perf_counter()-t
             monitor.phase="seed "+key+" PPO optimizer"
             t=time.perf_counter()
