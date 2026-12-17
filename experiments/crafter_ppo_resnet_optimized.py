@@ -379,6 +379,16 @@ def summarize_profile(rr):
         peak_reserved_mib=max(r["peak_reserved_mib"] for r in rows))
 
 
+def state_digest(state):
+    h=hashlib.sha256()
+    for name,value in sorted(state.items()):
+        arr=value.detach().contiguous().cpu().numpy()
+        h.update(name.encode("utf-8"));h.update(str(arr.dtype).encode("ascii"));h.update(arr.tobytes())
+    return h.hexdigest()
+
+def object_digest(value):
+    return hashlib.sha256(json.dumps(value,sort_keys=True,separators=(",",":"),allow_nan=False).encode("utf-8")).hexdigest()
+
 def make_fast_classes(RolloutStorage,PPOAlgorithm,torch):
     import torch.nn as nn
     class FastRolloutStorage(RolloutStorage):
@@ -656,6 +666,9 @@ def main():
     def checkpoint():
         t=time.perf_counter()
         snap,_=pool.snapshot("train")
+        rr["model_state_sha256"]=state_digest(model.state_dict())
+        rr["environment_snapshot_sha256"]=object_digest(snap)
+        rr["trajectory_sha256"]=object_digest(dict(snapshot=snap,episodes=rr["episodes"],physical_steps=rr["physical_steps"]))
         state=dict(fingerprint=fingerprint,model=model.state_dict(),
             optimizer=algorithm.optimizer.state_dict(),
             boundary={k:getattr(storage,k)[0].detach().cpu() for k in ("obs","masks","successes","timesteps","states")},
