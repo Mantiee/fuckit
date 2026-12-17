@@ -18,7 +18,7 @@ $Reports = @()
 
 foreach ($Mode in $Modes) {
     $Out = $Prefix + "_" + $Mode
-    if (Test-Path (Join-Path $Out "report.json")) {
+    if (Test-Path $Out) {
         throw "Output already exists: $Out. Change -Prefix; source run is never overwritten."
     }
 
