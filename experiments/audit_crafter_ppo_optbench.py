@@ -136,10 +136,10 @@ def main():
             "record_hash_b": br.get("trajectory_sha256"),
         },
         "benchmark": {
-            "baseline_update_only_steps_per_s": json.loads((base / "report.json").read_text()).get("benchmark_update_only_steps_per_s"),
-            "fast_update_only_steps_per_s": json.loads((fast / "report.json").read_text()).get("benchmark_update_only_steps_per_s"),
-            "baseline_all_in_steps_per_s": json.loads((base / "report.json").read_text()).get("benchmark_allin_steps_per_s"),
-            "fast_all_in_steps_per_s": json.loads((fast / "report.json").read_text()).get("benchmark_allin_steps_per_s"),
+            "run_a_update_only_steps_per_s": json.loads((base / "report.json").read_text()).get("benchmark_update_only_steps_per_s"),
+            "run_b_update_only_steps_per_s": json.loads((fast / "report.json").read_text()).get("benchmark_update_only_steps_per_s"),
+            "run_a_all_in_steps_per_s": json.loads((base / "report.json").read_text()).get("benchmark_allin_steps_per_s"),
+            "run_b_all_in_steps_per_s": json.loads((fast / "report.json").read_text()).get("benchmark_allin_steps_per_s"),
         },
         "graph": graph,
     }
