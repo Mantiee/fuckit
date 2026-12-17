@@ -318,3 +318,12 @@ Follow-up validation on branch head `30bf382`: the first CI run exposed a pre-ex
 
 
 Final tooling refinement on branch commit `ed6c956`: audit throughput fields now use generic run-A/run-B labels, so a baseline-vs-baseline comparison is not mislabeled as baseline-vs-fast. CI run `49977225643` passed both jobs after this change: syntax/help, Crafter CPU parity, and PyTorch 2.12.1 CPU unit checks. No CUDA execution was performed in CI.
+
+
+## 2026-12-17: v0.27 deterministic baseline repeat PASS
+
+User ran two independent one-update baseline processes from the same immutable seed2701 source checkpoint with `--deterministic`. RTX 3090 / PyTorch 2.12.1+cu126 / CUDA 12.6 / cuDNN 91002. Both runs enabled strict PyTorch deterministic algorithms, cuDNN deterministic mode and `CUBLAS_WORKSPACE_CONFIG=:4096:8`, retaining TF32. Model: 0 differing tensors; optimizer: 0 differing entries; CPU/CUDA RNG exact; 4,512 episodes in both; all 8 worker action histories/rewards/final frames exact; trajectory SHA-256 exact (`376d600d...`). Each update added 4,096 environment interactions. Update-only throughput 322.84 vs 324.56 steps/s; all-in 180.44 vs 179.02 steps/s; no speedup claim. Full result: `research/results/2026-12-17-ppo-optbench-deterministic-baseline-repeat.md`.
+
+Conclusion: one-update deterministic baseline gate PASS. This shows the combined strict determinism configuration resolves the observed one-update repeatability failure on this exact stack. It does not isolate cuDNN as the sole cause, because multiple controls changed together, and does not yet prove an 8-update deterministic horizon.
+
+Next action: run two sequential one-update deterministic Fast processes from the same immutable source checkpoint; compare Fast A vs Fast B first, then deterministic baseline A vs Fast A. Fresh output directories only. No CUDA Graph, overlap, longer benchmark or full three-seed training yet. Fast must first reproduce itself exactly. Protocol: `research/CRAFTER_PPO_OPTIMIZATION_V027.md`.
