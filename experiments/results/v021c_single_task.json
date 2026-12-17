@@ -1,0 +1,74 @@
+{
+  "task": "3c9b0459",
+  "upstream_blob": "bc5aef84b55ae79464c77627e426d5faac414a65",
+  "upstream_commit": "e04b5de77d4121abdf293884a1e758c154f1fd31",
+  "diagnostic_runs": [
+    49936906194,
+    49937294323
+  ],
+  "second_crash": "UBSan graphnode.h:760 GraphNode::getMaxDouble, missing return in graph copy",
+  "patches": [
+    "89ae0f6cc07f0a9deafbe371c80c5f39594b4cb7",
+    "cbc91785c607795435663c42d402a8ddeb807d5d"
+  ],
+  "sanitizer_rc": 0,
+  "expanded": 5,
+  "evaluated": 7,
+  "evaluated_states": 8,
+  "program": [
+    "check-condition(true)",
+    "goto(3,!(( zf = 0 )))",
+    "rotate(no1,180)",
+    "inc(no1)",
+    "goto(0,!(( zf = 1 )))",
+    "end"
+  ],
+  "local_native": {
+    "compiler": "g++ -O2 -std=c++17",
+    "main_rc": 0,
+    "render_rc": 0,
+    "search_wall_rounded_s": 0.01,
+    "render_wall_rounded_s": 0,
+    "input": [
+      [
+        6,
+        4,
+        4
+      ],
+      [
+        6,
+        6,
+        4
+      ],
+      [
+        4,
+        6,
+        7
+      ]
+    ],
+    "prediction": [
+      [
+        7,
+        6,
+        4
+      ],
+      [
+        4,
+        6,
+        6
+      ],
+      [
+        4,
+        4,
+        6
+      ]
+    ],
+    "goal_removed": true,
+    "exact": true
+  },
+  "source_artifact": {
+    "id": 17063586120,
+    "sha256": "d5a9a9cacd80c41a8257eca22d182d82c4d1695d00add9aec5f835bbf006cffe"
+  },
+  "notes": "Single-task technical gate; input-only renderer local run used known-task dummy PDDL with GOAL removed. No claim about full benchmark or unseen tasks."
+}
