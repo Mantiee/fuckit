@@ -498,18 +498,19 @@ def cpu_check(root):
         a,_=parallel.init("parallel",seeds)
         b,_=serial.init("serial",seeds)
         if not np.array_equal(a,b): raise RuntimeError("initial frame mismatch")
-        actions=np.array([0,1,2,3,4,5,6,7],dtype=np.int64)
-        parallel.step_async_group("parallel",0,4,actions,[True]*4,True)
-        parallel.step_async_group("parallel",4,8,actions,[True]*4,True)
-        pa=parallel.step_wait_group("parallel",0,4)
-        pb=parallel.step_wait_group("parallel",4,8)
-        ps=[np.concatenate((pa[i],pb[i]),axis=0) for i in range(4)]
-        prows=pa[4]+pb[4]
-        sr=serial.step("serial",actions,[True]*8,True)
-        if not all(np.array_equal(ps[i],sr[i]) for i in range(4)) or prows!=sr[4]:
-            raise RuntimeError("async split step differs from serial reference")
-        print(json.dumps(dict(status="CPU_OVERLAP_POOL_PASS",physical_steps=16,
-            note="two async worker groups match one serial eight-environment transition exactly")),flush=True)
+        for t in range(64):
+            actions=(np.arange(N,dtype=np.int64)+t)%17
+            parallel.step_async_group("parallel",0,4,actions,[True]*4,True)
+            parallel.step_async_group("parallel",4,8,actions,[True]*4,True)
+            pa=parallel.step_wait_group("parallel",0,4)
+            pb=parallel.step_wait_group("parallel",4,8)
+            ps=[np.concatenate((pa[i],pb[i]),axis=0) for i in range(4)]
+            prows=pa[4]+pb[4]
+            sr=serial.step("serial",actions,[True]*8,True)
+            if not all(np.array_equal(ps[i],sr[i]) for i in range(4)) or prows!=sr[4]:
+                raise RuntimeError("async split step differs from serial reference at "+str(t))
+        print(json.dumps(dict(status="CPU_OVERLAP_POOL_PASS",physical_steps=512,
+            note="64 two-group async transitions match serial eight-environment transitions exactly")),flush=True)
     finally:
         parallel.close()
         serial.close()
@@ -691,6 +692,7 @@ def main():
             model.eval()
             torch.cuda.reset_peak_memory_stats(device)
             if args.mode=="overlap":
+                rollout_out_buffers=None
                 for i in range(H):
                     t=time.perf_counter()
                     uniform=torch.rand((N,17),device=device)
@@ -702,14 +704,15 @@ def main():
                     acts_a=out_a["actions"].squeeze(-1).cpu().numpy()
                     pool.step_async_group("train",0,4,acts_a,[True]*4,True)
                     t0=time.perf_counter()
-                    rollout_out={}
+                    if rollout_out_buffers is None:
+                        rollout_out_buffers={name:torch.empty((N,*value.shape[1:]),dtype=value.dtype,device=device)
+                            for name,value in out_a.items()}
                     for name,value in out_a.items():
-                        rollout_out[name]=torch.empty((N,*value.shape[1:]),dtype=value.dtype,device=device)
-                        rollout_out[name][:4].copy_(value)
+                        rollout_out_buffers[name][:4].copy_(value)
                     fwd_b=graph(obs_fn(frames[4:]))
                     out_b=sample_forward(model,fwd_b,torch,uniform[4:])
                     for name,value in out_b.items():
-                        rollout_out[name][4:].copy_(value)
+                        rollout_out_buffers[name][4:].copy_(value)
                     times["inference_enqueue_s"]=times.get("inference_enqueue_s",0.)+time.perf_counter()-t0
                     acts_b=out_b["actions"].squeeze(-1).cpu().numpy()
                     pool.step_async_group("train",4,8,acts_b,[True]*4,True)
@@ -721,16 +724,16 @@ def main():
                     rewards_a=torch.from_numpy(ra[:,None]).to(device)
                     masks_a=torch.from_numpy((~da).astype(np.float32)[:,None]).to(device)
                     success_a=torch.from_numpy(sa).to(device)
-                    storage.insert_group(0,4,obs_a,rollout_out["latents"][:4],rollout_out["actions"][:4],
-                        rewards_a,masks_a,rollout_out["vpreds"][:4],rollout_out["log_probs"][:4],success_a)
+                    storage.insert_group(0,4,obs_a,rollout_out_buffers["latents"][:4],rollout_out_buffers["actions"][:4],
+                        rewards_a,masks_a,rollout_out_buffers["vpreds"][:4],rollout_out_buffers["log_probs"][:4],success_a)
                     fb,rb,db,sb,rows_b,zb=pool.step_wait_group("train",4,8)
                     raw_b=torch.from_numpy(fb).to(device)
                     obs_b=raw_b.permute(0,3,1,2).float().div_(255)
                     rewards_b=torch.from_numpy(rb[:,None]).to(device)
                     masks_b=torch.from_numpy((~db).astype(np.float32)[:,None]).to(device)
                     success_b=torch.from_numpy(sb).to(device)
-                    storage.insert_group(4,8,obs_b,rollout_out["latents"][4:],rollout_out["actions"][4:],
-                        rewards_b,masks_b,rollout_out["vpreds"][4:],rollout_out["log_probs"][4:],success_b)
+                    storage.insert_group(4,8,obs_b,rollout_out_buffers["latents"][4:],rollout_out_buffers["actions"][4:],
+                        rewards_b,masks_b,rollout_out_buffers["vpreds"][4:],rollout_out_buffers["log_probs"][4:],success_b)
                     storage.finish_step()
                     frames=np.concatenate((fa,fb),axis=0)
                     for row in rows_a+rows_b:
@@ -795,6 +798,10 @@ def main():
                 else:
                     storage.vpreds[-1].copy_(model.act(**storage.get_inputs(-1))["vpreds"])
                 storage.compute_returns(.95,.65)
+            if args.mode=="graph":
+                torch.rand_like(last["pi_logits"])
+            elif args.mode=="overlap":
+                torch.rand((N,17),device=device)
             times["bootstrap_gae_enqueue_s"]=time.perf_counter()-t
             monitor.phase="seed "+key+" PPO optimizer"
             t=time.perf_counter()
