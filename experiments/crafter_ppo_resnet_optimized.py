@@ -729,6 +729,8 @@ def main():
     pool=None
     def save():
         report["elapsed_s"]=monitor.elapsed()
+        if "benchmark_steps" in report:
+            report["benchmark_allin_steps_per_s"]=report["benchmark_steps"]/max(report["elapsed_s"],1e-9)
         report["telemetry"]=monitor.samples[:]
         if rr["updates"]:
             import numpy as np
@@ -924,14 +926,15 @@ def main():
             print("mode",args.mode,"update",j+1,"total_update",rr["total_updates"],
                 "steps",rr["physical_steps"],"steps/s",round(BATCH/times["wall_s"],2),
                 "stages",json.dumps(times),flush=True)
-            checkpoint()
+            if (j+1)%8==0 or j+1==args.updates:
+                checkpoint()
             monitor.phase="seed "+key+" benchmark"
         report["status"]="BENCH_COMPLETE" if len(rr["updates"])>=args.updates else "PARTIAL_BUDGET"
         report["end_steps"]=rr["physical_steps"]
         report["benchmark_steps"]=rr["physical_steps"]-start_steps
         report["benchmark_updates"]=len(rr["updates"])-start_bench_updates
         new_updates=rr["updates"][start_bench_updates:]
-        report["benchmark_steps_per_s"]=report["benchmark_steps"]/max(1e-9,sum(x["wall_s"] for x in new_updates))
+        report["benchmark_update_only_steps_per_s"]=report["benchmark_steps"]/max(1e-9,sum(x["wall_s"] for x in new_updates))
         save()
     except BaseException as e:
         report["status"]="ERROR_OR_INTERRUPT"
