@@ -864,6 +864,7 @@ def main():
                     masks_t=torch.from_numpy((~dones).astype(np.float32)[:,None]).to(device)
                     successes_t=torch.from_numpy(success).to(device)
                     times["h2d_wall_s"]=times.get("h2d_wall_s",0.)+time.perf_counter()-t
+                    if args.mode=="baseline": torch.cuda.synchronize(device)
                     t=time.perf_counter()
                     obs_t=raw.permute(0,3,1,2).float().div_(255)
                     if args.mode=="baseline":
@@ -888,6 +889,7 @@ def main():
                 else:
                     storage.vpreds[-1].copy_(model.act(**storage.get_inputs(-1))["vpreds"])
                 storage.compute_returns(.95,.65)
+            if args.mode=="baseline": torch.cuda.synchronize(device)
             if args.mode=="graph":
                 torch.rand_like(last["pi_logits"])
             elif args.mode=="overlap":
@@ -896,9 +898,12 @@ def main():
             monitor.phase="seed "+key+" PPO optimizer"
             t=time.perf_counter()
             stats=algorithm.update(storage)
+            if args.mode=="baseline": torch.cuda.synchronize(device)
+            times["optimization_s"]=time.perf_counter()-t
+            t=time.perf_counter()
             storage.reset()
             torch.cuda.synchronize(device)
-            times["optimization_and_final_sync_s"]=time.perf_counter()-t
+            times["storage_reset_and_sync_s"]=time.perf_counter()-t
             times["wall_s"]=time.perf_counter()-update_start
             times.update(stats={k:float(v) for k,v in stats.items()},
                 steps=rr["physical_steps"],total_updates=rr.get("total_updates",start_updates)+j+1,
