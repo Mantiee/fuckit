@@ -144,3 +144,8 @@ Decision NO_GO_SCALE. Reject this fixed suffix-splitting + heuristic exploration
 ## 2026-12-17: v0.25 - spherical intervention clusters
 
 [Results](experiments/FUCKIT_V025_RESULTS.md). Paired single-factor interventions plus separable linear mixing make direction clustering sufficient; a classical incremental learner is identical to inherited dictionary. Failure on simultaneous interventions and independent remixing rules out broad compositional or sensor-invariant generalization. Reject as scalable intelligence mechanism; preserve as narrow positive control. Do not equate root-direction cosine recall with exact latent factor or graph identification.
+
+
+## 2026-12-17: v0.26 - live dynamic dependency cache
+
+[Results](experiments/FUCKIT_V026_RESULTS.md). Known demand-driven computation. Exact parity on 5 public circuit topologies, but active edge maintenance overwhelms saved evaluations; loses to strongest tested baseline in all four demand regimes. Reject scaling this implementation. Not proof against all incremental algorithms; no direct intelligence benchmark. Do not equate fewer gate evaluations with actual compute gain.
