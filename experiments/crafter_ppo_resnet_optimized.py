@@ -630,7 +630,7 @@ def main():
             pass
     if not (source/"report.json").is_file() or not (source/("seed"+str(args.seed)+".pt")).is_file():
         p.error("source report/checkpoint not found; wait for an atomic checkpoint")
-    if out.exists() and (out/"report.json").exists(): p.error("output already exists; choose a fresh output directory")
+    if out.exists() and any(out.iterdir()): p.error("output directory is not empty; choose a fresh output directory")
     out.mkdir(parents=True,exist_ok=True)
     for k in ("OMP_NUM_THREADS","MKL_NUM_THREADS","OPENBLAS_NUM_THREADS","NUMEXPR_NUM_THREADS"): os.environ[k]="1"
     import numpy as np
