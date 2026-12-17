@@ -443,12 +443,12 @@ class GraphForward:
         self.static_obs=torch.zeros((batch,3,64,64),device=device)
         side=torch.cuda.Stream()
         side.wait_stream(torch.cuda.current_stream(device))
-        with torch.cuda.stream(side):
+        with torch.cuda.stream(side), torch.no_grad():
             for _ in range(3):
                 model.forward(self.static_obs)
         torch.cuda.current_stream(device).wait_stream(side)
         self.graph=torch.cuda.CUDAGraph()
-        with torch.cuda.graph(self.graph):
+        with torch.cuda.graph(self.graph), torch.no_grad():
             self.static_output=model.forward(self.static_obs)
         torch.cuda.synchronize(device)
 
