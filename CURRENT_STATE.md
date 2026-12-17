@@ -312,3 +312,6 @@ Source inspection: runner had `cudnn.benchmark=False` but did not enable `cudnn.
 Updated branch runner adds opt-in `--deterministic` (strict deterministic algorithms, CUBLAS workspace config set before PyTorch import, original TF32/matmul precision retained); audit now reports determinism settings and clarifies partial-episode action offset semantics. Protocol and audit report updated. Commits: runner `55d04a8`, audit `1138ea3`, report `f76c95f`, protocol `bb157cb` (branch `v027-ppo-optimization`).
 
 Next single action: run **two separate one-update baseline runs** with `--deterministic` from the same immutable seed2701 source checkpoint, then audit exact model/optimizer/trajectory parity. Do not run Fast, Graph, overlap or full training yet. No optimization mode approved.
+
+
+Follow-up validation on branch head `30bf382`: the first CI run exposed a pre-existing audit CLI issue because `--help` imported PyTorch before argument parsing. Moved the PyTorch imports behind parsing so help works in a clean Python environment. CI run `49977064396` then passed both jobs: py_compile, audit `--help`, CPU simulator parity, and PyTorch 2.12.1 CPU unit checks. This does not test CUDA determinism; the RTX 3090 one-update strict pair remains the next owner-side test.
