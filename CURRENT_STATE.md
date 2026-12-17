@@ -285,3 +285,8 @@ Decision NO_GO_SCALE. Reject this fixed suffix-splitting + heuristic exploration
 ## 2026-12-17: owner CUDA smoke passed (console evidence)
 
 [Sanitized metrics](experiments/results/crafter_ppo_v027_smoke_console.json). One 4096-step update, 14.4724 s, 283.02 steps/s, peak allocated4291.55 MiB, reserved6864 MiB; sampled GPU99% during optimizer, system RAM98%. First attempt failed missing gym; gym0.26.2 installed and second run SMOKE_PASS. Full report not received, no competence result. At observed single-update rate 735 updates ~2.95h training-only; evaluation overhead and sustained throughput unknown. Next action: free host RAM (at least 8 GiB available recommended), run pinned runner --train with successful smoke report and fixed output directory; return complete report. No new architecture or full training started by assistant.
+
+
+## 2026-12-17: PPO throughput optimization candidate isolated
+
+[Evidence and protocol](research/CRAFTER_PPO_OPTIMIZATION_V027.md), [optimized runner](experiments/crafter_ppo_resnet_optimized.py), [PowerShell suite](experiments/run_crafter_ppo_optbench.ps1). Separate branch `v027-ppo-optimization`; original baseline script/checkpoints unchanged. Four matched modes fork same checkpoint: baseline, sync-free fast path, CUDA Graph inference, async 4+4 CPU/GPU overlap. Fast storage/PPO CPU equivalence passed; async worker pool matched serial across 512 transitions. No RTX3090 timing or speedup measured. Do not run while baseline training active; script refuses concurrent baseline. Next: run four-mode 8-update suite from a stopped/finished seed2701 checkpoint; compare model/trajectory hashes and aggregate steps/s. Do not merge candidate into baseline before GPU parity and measured gain.
