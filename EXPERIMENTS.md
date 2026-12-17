@@ -279,3 +279,8 @@ Decision NO_GO_SCALE. Reject this fixed suffix-splitting + heuristic exploration
 ## 2026-12-17: evidence-led consolidation (audit only)
 
 [Cross-experiment findings and conditional cost bounds](research/EVIDENCE_LED_CONSOLIDATION_V026.md). No new run; derived numerical ceilings from archived v0.9 and v0.22b costs, retained supported components and rejected blind architecture switching. Benchmark qualification and baseline first; no niche/pre-neural pilot commissioned.
+
+
+## 2026-12-17: Crafter benchmark qualification / public data audit
+
+[Report](research/CRAFTER_FOUNDATION_V027.md). Actual recomputation of 34 official public episode logs from pinned Crafter commit; 5 budgets, per-seed scores and 22 achievement rates archived in experiments/results/crafter_public_reference_curve.json. Reproduce `node experiments/crafter_public_reference_curve.js` (native wrapper untested, actual JS computation done). Strong historical DreamerV2 reference score9.98495 at1M; PPO4.57420, random1.55047. Local archived v0.5 stage cost audit, no new GPU training; local ResNet competence and residual cost gate pending. No new architecture.
