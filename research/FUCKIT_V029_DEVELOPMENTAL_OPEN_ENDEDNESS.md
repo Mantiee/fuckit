@@ -130,3 +130,24 @@ Before coding the assay, inspect and reuse the existing v0.4 developmental DNA/p
 **NO-GO: large-scale open-ended run, claims of emergent intelligence, or full population training until the technical and scientific gates pass.**
 
 This is a research direction, not a claim of novelty or achieved open-endedness.
+
+
+## Local predecessor audit - v0.3 and v0.4
+
+Source inspection on the v0.29 branch:
+
+- **v0.3** (`experiments/fuckit_v03_fixed.py`): GPU vectorized population of recurrent controllers with sparse connectivity masks, inherited genome tensors, within-life fast-weight plasticity, resource competition, and an optional public board. Selection is by end-of-life energy. The audit (`fuckit_v03_audit.py`) established specialization/competitive advantage under matched duels, not general intelligence. The genotype is a fixed tensor schema; it does not encode a developmental program that can grow/change the controller's topology during life. Social board is not demonstrated as reliable cultural accumulation.
+- **v0.4** (`experiments/fuckit_v04_core.py`, `fuckit_v04_experiment.py`): adds a bounded developmental interpreter (`grow/wire/type`) that can construct different recurrent register graphs from DNA, separates genotype, developed brain, personal state and culture artifacts, records artifact provenance and supports checkpoint/restart. But the v0.4 experiment explicitly uses scripted agents, has no autonomous structural plasticity during life, and does not run an evolving population discovering developmental programs. Its executable tools are a finite fixed opcode set; the domain is finite 256-element register transformations. The v0.4 spec calls this a finite-domain program-search gate, not a full artificial-life simulator.
+- **Consequence:** v0.29 must not rebuild v0.3 ecology or re-label v0.4's `grow/wire/type` fixture as emergent intelligence. Reuse v0.4's safe developmental interpreter, provenance, immutable artifacts and checkpoint ideas as engineering substrate only. The first new scientific variable is whether organisms can *discover and evolve the developmental process itself* under selection for future adaptability, not just evolve parameters or replay scripted DNA.
+
+### Revised first qualification (narrow, testable)
+
+Before any open-ended ecology, make a small deterministic **developmental plasticity assay** by extending the v0.4 core:
+1. Define a tiny genome that expresses a bounded developmental program and a separate within-life plasticity rule. Do not hard-code the target topology or target update rule.
+2. Start from a minimal common ancestor genotype. Mutations can alter developmental instructions and plasticity parameters. Verify by lineage that mutation can change the developed graph/function, not merely scalar weights.
+3. Give organisms a sequence of short, partially observed tasks with hidden causal rule changes. Evaluation tasks use held-out rule compositions and changed observation mappings; no task IDs or target programs.
+4. Compare inherited-development + lifetime plasticity against (a) fixed architecture + equal-budget learning, (b) evolved static architecture with no lifetime plasticity, (c) lifetime plasticity but no inheritance of developmental changes, and (d) random mutation without selection on post-shift adaptation.
+5. Primary measure is **post-shift acquisition rate**: new held-out competencies gained per total interaction and wall-clock budget after a rule/interface change. Secondary measures: topology/function changes, retention, recovery after misleading evidence, lineage diversity, and capability novelty confirmed by held-out behavior.
+6. Only after this assay passes should cultural transfer and coevolving environments be reintroduced as independent factors. This avoids confounding developmental evolvability, peer culture, and environment novelty in one huge experiment.
+
+The v0.29 qualification is CPU-first and tiny by design. Its purpose is to falsify the genotype-development-plasticity hypothesis cheaply, not to maximize a score. If a strong ordinary meta-learning or evolutionary architecture control matches it, record equivalence and do not scale.
