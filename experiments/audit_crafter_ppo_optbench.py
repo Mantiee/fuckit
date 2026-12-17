@@ -33,19 +33,31 @@ def tensor_delta(a, b):
 
 
 def compare_mapping(a, b):
-    if set(a) != set(b):
-        return {"same_keys": False, "only_a": sorted(map(str, set(a)-set(b))),
-                "only_b": sorted(map(str, set(b)-set(a)))}
     rows = []
-    for key in a:
-        if torch.is_tensor(a[key]) and torch.is_tensor(b[key]):
-            d = tensor_delta(a[key], b[key])
+    def walk(x, y, path):
+        if torch.is_tensor(x) and torch.is_tensor(y):
+            d = tensor_delta(x, y)
             if not d.get("equal", False):
-                rows.append({"key": str(key), **d})
-        elif a[key] != b[key]:
-            rows.append({"key": str(key), "value_a": str(a[key]), "value_b": str(b[key])})
-    return {"same_keys": True, "different_entries": rows, "different_count": len(rows)}
-
+                rows.append({"key": path, **d})
+            return
+        if isinstance(x, dict) and isinstance(y, dict):
+            if set(x) != set(y):
+                rows.append({"key": path, "same_keys": False,
+                    "only_a": sorted(map(str, set(x)-set(y))),
+                    "only_b": sorted(map(str, set(y)-set(x)))})
+            for k in sorted(set(x) & set(y), key=str):
+                walk(x[k], y[k], path + "." + str(k))
+            return
+        if isinstance(x, (list, tuple)) and isinstance(y, (list, tuple)):
+            if len(x) != len(y):
+                rows.append({"key": path, "length_a": len(x), "length_b": len(y)})
+            for i, (u, v) in enumerate(zip(x, y)):
+                walk(u, v, path + "[" + str(i) + "]")
+            return
+        if x != y:
+            rows.append({"key": path, "value_a": str(x), "value_b": str(y)})
+    walk(a, b, "optimizer")
+    return {"different_entries": rows[:100], "different_count": len(rows)}
 
 def main():
     p = argparse.ArgumentParser()
