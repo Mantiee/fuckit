@@ -3,16 +3,17 @@
 import argparse
 import json
 from pathlib import Path
-import torch
 
 
 def load(path):
+    import torch
     if not path.is_file():
         raise FileNotFoundError(path)
     return torch.load(path, map_location="cpu", weights_only=True)
 
 
 def tensor_delta(a, b):
+    import torch
     a = a.detach().cpu()
     b = b.detach().cpu()
     if a.shape != b.shape:
@@ -33,6 +34,7 @@ def tensor_delta(a, b):
 
 
 def compare_mapping(a, b):
+    import torch
     rows = []
     def walk(x, y, path):
         if torch.is_tensor(x) and torch.is_tensor(y):
@@ -66,6 +68,7 @@ def main():
     p.add_argument("--a-dir", type=Path, help="First run directory; defaults to optbench_v027_baseline")
     p.add_argument("--b-dir", type=Path, help="Second run directory; defaults to optbench_v027_fast")
     args = p.parse_args()
+    import torch
     base = args.a_dir or (args.root / "optbench_v027_baseline")
     fast = args.b_dir or (args.root / "optbench_v027_fast")
     graph_report = args.root / "optbench_v027_graph" / "report.json"
