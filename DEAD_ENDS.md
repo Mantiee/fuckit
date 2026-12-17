@@ -154,3 +154,10 @@ Decision NO_GO_SCALE. Reject this fixed suffix-splitting + heuristic exploration
 ## 2026-12-17: benchmark selection traps
 
 Do not treat 32k-step training or short frozen Crafter evaluation as final competence: official PPO/DreamerV2 curves nearly coincide there and diverge substantially at 1M. Do not compare frozen and training scores directly. Do not use MinAtar one-step prediction or saturated tiny POMDP goals as the primary intelligence test. No new candidate until local baseline is qualified. See research/CRAFTER_FOUNDATION_V027.md.
+
+
+## 2026-12-17: failure replay and social learning are established prior art
+
+Do not claim novelty for storing failed trajectories, replaying peer failures, behavioral cloning from failures, social observation, model-based next-state auxiliary prediction, hindsight goal relabeling, or generating hard negatives. Direct precedents include Chen & Agrawal (ICML 2020) failure memory across trials; Ndousse et al. (ICML 2021) predictive social learning and transfer to new experts/environments; CLEAR (2019); task-agnostic 3RL (2023); AMAGO (ICLR 2024) multi-goal Crafter relabeling; Co-Evolving Agents (arXiv:2511.22254); and NexGRPO (ACL 2026). See [v0.28 prior-art audit](research/CRAFTER_SOCIAL_TRANSFER_PRIOR_ART_V028.md).
+
+Naive negative replay is not a sufficient hypothesis: failure sets are heterogeneous, and recent work explicitly filters/selects informative hard negatives. Any future Fuckit candidate must beat matched own-failure replay, peer success-only replay, peer all-outcome replay, predictive social-learning and continual-replay controls. No new architecture before the local Crafter baseline is qualified.
