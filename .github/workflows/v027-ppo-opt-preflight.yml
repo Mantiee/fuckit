@@ -1,0 +1,20 @@
+name: PPO optimization CPU parity preflight
+on:
+  push:
+    branches: [v027-ppo-optimization]
+permissions:
+  contents: read
+jobs:
+  cpu-preflight:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+      - run: python -m py_compile experiments/crafter_ppo_resnet_optimized.py
+      - run: python -m pip install "numpy==1.26.4" "crafter==1.8.3"
+      - run: python experiments/crafter_ppo_resnet_optimized.py --cpu-check --root /tmp/pinned_ppo_resnet
