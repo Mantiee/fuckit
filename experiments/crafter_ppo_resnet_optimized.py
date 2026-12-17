@@ -488,15 +488,48 @@ def compare_forward(model,frames,device,torch,obs_fn,mode,graph):
     return dict(max_abs_difference=diffs,action_agreement=agreement,
         pass_parity=agreement==1.0 and max(diffs.values())<=1e-5)
 
+def cpu_check(root):
+    import numpy as np
+    bootstrap(root)
+    parallel=Pool(root,N)
+    serial=Pool(root,1)
+    try:
+        seeds=list(range(269900,269908))
+        a,_=parallel.init("parallel",seeds)
+        b,_=serial.init("serial",seeds)
+        if not np.array_equal(a,b): raise RuntimeError("initial frame mismatch")
+        actions=np.array([0,1,2,3,4,5,6,7],dtype=np.int64)
+        parallel.step_async_group("parallel",0,4,actions,[True]*4,True)
+        parallel.step_async_group("parallel",4,8,actions,[True]*4,True)
+        pa=parallel.step_wait_group("parallel",0,4)
+        pb=parallel.step_wait_group("parallel",4,8)
+        ps=[np.concatenate((pa[i],pb[i]),axis=0) for i in range(4)]
+        prows=pa[4]+pb[4]
+        sr=serial.step("serial",actions,[True]*8,True)
+        if not all(np.array_equal(ps[i],sr[i]) for i in range(4)) or prows!=sr[4]:
+            raise RuntimeError("async split step differs from serial reference")
+        print(json.dumps(dict(status="CPU_OVERLAP_POOL_PASS",physical_steps=16,
+            note="two async worker groups match one serial eight-environment transition exactly")),flush=True)
+    finally:
+        parallel.close()
+        serial.close()
+
 def main():
     p=argparse.ArgumentParser(description="Fork-safe PPO ResNet throughput variants. Never edits the source run.")
-    p.add_argument("--resume-from",type=Path,required=True,help="Existing run directory with report.json and seedN.pt")
-    p.add_argument("--out",type=Path,required=True,help="New, separate output directory")
+    p.add_argument("--cpu-check",action="store_true")
+    p.add_argument("--root",type=Path)
+    p.add_argument("--resume-from",type=Path,help="Existing run directory with report.json and seedN.pt")
+    p.add_argument("--out",type=Path,help="New, separate output directory")
     p.add_argument("--seed",type=int,default=2701)
-    p.add_argument("--mode",choices=("baseline","fast","graph","overlap"),required=True)
+    p.add_argument("--mode",choices=("baseline","fast","graph","overlap"))
     p.add_argument("--updates",type=int,default=8)
     p.add_argument("--max-seconds",type=float,default=1800)
     args=p.parse_args()
+    if args.cpu_check:
+        cpu_check((args.root or Path("crafter_ppo_runs/pinned_ppo_resnet")).resolve())
+        return
+    if args.resume_from is None or args.out is None or args.mode is None:
+        p.error("--resume-from, --out and --mode are required unless --cpu-check is used")
     if args.seed not in SEEDS: p.error("seed must be one of "+str(SEEDS))
     if not 1<=args.updates<=32: p.error("--updates must be 1..32 for bounded benchmark")
     if not 0<args.max_seconds<=18000: p.error("max-seconds must be <= 18000")
