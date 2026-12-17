@@ -1,4 +1,4 @@
-name: v0.29 developmental assay preflight
+name: v0.29 developmental assay preflight and pilot
 on:
   push:
     branches: [v029-developmental-open-endedness]
@@ -6,7 +6,7 @@ on:
 jobs:
   cpu-preflight:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -24,5 +24,22 @@ jobs:
           assert len(p['runs'])==1
           assert len(p['runs'][0]['arms'])==5
           print('V029_SMOKE_PASS', p['elapsed_seconds'])
-          print(json.dumps(p['summary'], indent=2))
           PY
+      - name: Bounded three-seed pilot
+        run: |
+          python experiments/fuckit_v029_developmental_assay.py --seeds 2901 2902 2903 --generations 8 --population 16 --out artifacts/v029-pilot
+          python - <<'PY'
+          import json
+          p=json.load(open('artifacts/v029-pilot/report.json'))
+          assert p['status']=='COMPLETE_DIAGNOSTIC_ONLY', p.get('error')
+          assert len(p['runs'])==3
+          assert all(len(r['arms'])==5 for r in p['runs'])
+          print('V029_PILOT_COMPLETE', p['elapsed_seconds'])
+          PY
+      - name: Upload pilot report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: v029-developmental-pilot
+          path: artifacts/v029-pilot/report.json
+          if-no-files-found: warn
