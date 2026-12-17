@@ -235,3 +235,8 @@ Decision NO_GO_SCALE. Reject this fixed suffix-splitting + heuristic exploration
 ## 2026-12-17: primary benchmark qualification
 
 [Crafter foundation](research/CRAFTER_FOUNDATION_V027.md): official [Crafter](https://github.com/danijar/crafter/tree/e04542a2159f1aad3d4c5ad52e8185717380ee3a) episode logs recomputed; [PPO ResNet](https://github.com/snu-mllab/Achievement-Distillation/tree/9abbce6459a9208a5c0132ae9f38c5c05ca4d543) code/config inspected. [Craftax](https://proceedings.mlr.press/v235/matthews24a.html) highlights environment throughput opportunity but is distinct JAX simulator; no silent migration. No novelty or local baseline qualification claimed.
+
+
+## 2026-12-17: PPO throughput optimization research
+
+See [CRAFTER_PPO_OPTIMIZATION_V027.md](research/CRAFTER_PPO_OPTIMIZATION_V027.md). PyTorch docs support removing `.item()`/CUDA tensor conditional synchronization and testing fixed-shape CUDA Graphs only where CPU launch overhead matters. Gymnasium warns async vectorization helps when environment code is a bottleneck but adds process/IPC overhead. Therefore use four same-checkpoint ablations, not assumptions. No CUDA result yet.
