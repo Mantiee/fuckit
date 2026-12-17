@@ -270,3 +270,8 @@ Decision NO_GO_SCALE. Reject this fixed suffix-splitting + heuristic exploration
 ## 2026-12-17: owner correction - evidence-led consolidation
 
 [Consolidation](research/EVIDENCE_LED_CONSOLIDATION_V026.md). Freeze unrelated architecture changes; v0.27 niche and pre-neural proposals are not approved plans. Preserve narrow supported mechanisms (provenance and failure outcomes, cumulative sufficient statistics, conditional factor discovery, context adaptation, shared dynamics); none establishes total compute superiority. Next single action: qualify ONE existing external multi-step benchmark and competent classical persistent baseline using archived v0.5/v0.22/v0.23 harnesses, verify non-floor/non-ceiling quality and measure residual acquisition/reasoning/verification cost headroom before designing a new mechanism. No new experiment executed or scheduled in this checkpoint.
+
+
+## 2026-12-17: Crafter foundation selected
+
+[Qualification report](research/CRAFTER_FOUNDATION_V027.md). Crafter is the fixed primary benchmark; MinAtar/POMDP are diagnostics. Recomputed 34 public seed logs: at 32768 steps PPO 1.975 vs DreamerV2 1.969; at 1M 4.574 vs 9.985, random 1.550. Public historical competence verified, not a local rerun. v0.5 actual frozen rollout environment+IPC+transfer 69.93% of wall; old training 858.25 steps/s, no strong baseline timing. Local PPO ResNet source inspected/pinned; actual RTX3090 run pending (no GPU/Crafter in assistant container). Next action: qualify original standard PPO ResNet on native Windows with matched protocol, profile all stages and run 3 seeds within budget; no Fuckit architecture changes before real baseline passes. No pending runs.
