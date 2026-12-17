@@ -94,6 +94,7 @@ def main():
             "actions_a": len(x.get("actions", [])),
             "actions_b": len(y.get("actions", [])),
             "first_action_difference": next((j for j, (u, v) in enumerate(zip(x.get("actions", []), y.get("actions", []))) if u != v), None),
+            "first_action_difference_scope": "offset within the saved current-episode action history, not a global training timestep",
             "reward_equal": x.get("reward") == y.get("reward"),
             "frame_equal": x.get("frame_sha") == y.get("frame_sha"),
         })
@@ -142,6 +143,13 @@ def main():
     ra = json.loads((base / "report.json").read_text(encoding="utf-8"))
     rb = json.loads((fast / "report.json").read_text(encoding="utf-8"))
     result["source_checkpoint_sha256_equal"] = ra.get("source_checkpoint_sha256") == rb.get("source_checkpoint_sha256")
+    fields=("cudnn_deterministic","deterministic_algorithms","cublas_workspace_config")
+    result["configuration"] = {
+        "a": {"mode":ra.get("mode"),"deterministic":ra.get("deterministic",False),
+              "flags":{k:ra.get("fingerprint",{}).get(k,False if k!="cublas_workspace_config" else None) for k in fields}},
+        "b": {"mode":rb.get("mode"),"deterministic":rb.get("deterministic",False),
+              "flags":{k:rb.get("fingerprint",{}).get(k,False if k!="cublas_workspace_config" else None) for k in fields}},
+    }
     print(json.dumps(result, indent=2, allow_nan=False))
 
 
