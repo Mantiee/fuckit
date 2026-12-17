@@ -632,6 +632,7 @@ def main():
         p.error("source report/checkpoint not found; wait for an atomic checkpoint")
     if out.exists() and any(out.iterdir()): p.error("output directory is not empty; choose a fresh output directory")
     out.mkdir(parents=True,exist_ok=True)
+    process_start=time.perf_counter()
     for k in ("OMP_NUM_THREADS","MKL_NUM_THREADS","OPENBLAS_NUM_THREADS","NUMEXPR_NUM_THREADS"): os.environ[k]="1"
     import numpy as np
     import torch
@@ -726,6 +727,7 @@ def main():
         start_steps=start_steps,start_updates=start_updates,requested_updates=args.updates,
         fingerprint=fingerprint,allocator_cap_mib=cap/2**20,seeds={key:rr})
     monitor=Monitor(out,args.updates*BATCH)
+    monitor.start=process_start
     pool=None
     def save():
         report["elapsed_s"]=monitor.elapsed()
