@@ -1,0 +1,28 @@
+name: v0.29 developmental assay preflight
+on:
+  push:
+    branches: [v029-developmental-open-endedness]
+  workflow_dispatch:
+jobs:
+  cpu-preflight:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Compile
+        run: python -m py_compile experiments/fuckit_v029_developmental_assay.py
+      - name: Tiny deterministic smoke
+        run: |
+          python experiments/fuckit_v029_developmental_assay.py --seeds 2901 --generations 3 --population 8 --out /tmp/v029-smoke
+          python - <<'PY'
+          import json
+          p=json.load(open('/tmp/v029-smoke/report.json'))
+          assert p['status']=='COMPLETE_DIAGNOSTIC_ONLY', p.get('error')
+          assert len(p['runs'])==1
+          assert len(p['runs'][0]['arms'])==5
+          print('V029_SMOKE_PASS', p['elapsed_seconds'])
+          print(json.dumps(p['summary'], indent=2))
+          PY
