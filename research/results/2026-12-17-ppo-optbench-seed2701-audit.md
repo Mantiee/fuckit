@@ -75,3 +75,22 @@ The optimization runner now has an opt-in `--deterministic` diagnostic mode. It 
 Run exactly one baseline update twice, in separate fresh output directories, from the same immutable source checkpoint. Compare the two checkpoints with the audit CLI. Do not run Fast, Graph, overlap, a multi-update benchmark, or full training yet. If strict deterministic mode raises an unsupported-operation error, preserve the report and use that error to identify the next operation to isolate.
 
 No optimization mode is approved for full training.
+
+
+## Deterministic baseline repeat (2026-12-17)
+
+The user ran two fresh one-update baseline processes from the same immutable seed2701 source checkpoint with strict deterministic mode enabled. Both processes reported PyTorch 2.12.1+cu126, CUDA 12.6, cuDNN 91002, `cudnn.deterministic=True`, `torch.use_deterministic_algorithms(True)`, `cudnn.benchmark=False`, and `CUBLAS_WORKSPACE_CONFIG=:4096:8`.
+
+- Source checkpoint SHA-256 equality: true.
+- Model state: exact, 0 differing tensors.
+- Optimizer state: exact, 0 differing entries.
+- CPU and CUDA RNG states: exact.
+- Physical steps: 1,007,616 in both; 4,096 interactions added per update.
+- Episodes: 4,512 in both.
+- All 8 worker snapshots, action histories, rewards and final frames: exact.
+- Trajectory record hash in both: `376d600d55670b43d0165caf5be3553234bc25c17b67d6b1ead4d9ce3406a45f`.
+- Update-only throughput: 322.84 vs 324.56 steps/s; all-in: 180.44 vs 179.02 steps/s. No meaningful speedup claim.
+
+**Interpretation:** one-update deterministic baseline repeat PASS. Strict deterministic mode resolves the observed one-update repeatability failure on this RTX 3090/software stack. This does not isolate cuDNN as the sole cause because cuDNN deterministic mode, strict PyTorch deterministic algorithms and the cuBLAS workspace setting were enabled together. It also does not establish an 8-update deterministic horizon. Full result: [deterministic baseline repeat](2026-12-17-ppo-optbench-deterministic-baseline-repeat.md).
+
+**Next:** two sequential one-update deterministic Fast runs from the same immutable source checkpoint. Audit Fast A vs Fast B first; then compare deterministic baseline A vs Fast A. No Graph, overlap or full training approval yet.
