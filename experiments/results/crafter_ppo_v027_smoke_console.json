@@ -1,0 +1,42 @@
+{
+  "status": "SMOKE_PASS_REPORTED_BY_OWNER_CONSOLE",
+  "source_commit": "f026edf9fedb25d8b4d9c82f66ec16f059d4af1a",
+  "first_attempt": {
+    "status": "ERROR_OR_INTERRUPT",
+    "reason": "ModuleNotFoundError: gym",
+    "max_observed_system_ram_pct": 96.9
+  },
+  "fix": "gym==0.26.2 installed, numpy==1.26.4 already present; no Torch or CUDA change reported",
+  "seed": 2699,
+  "steps": 4096,
+  "update": {
+    "inference_s": 4.173771499918075,
+    "d2h_s": 0.051963099860586226,
+    "env_and_ipc_s": 4.443345700361533,
+    "exchange_s": 4.400364300003275,
+    "worker_max_s": 3.7845925001311116,
+    "worker_sum_s": 13.535135100246407,
+    "h2d_s": 0.33111420067143627,
+    "preprocess_s": 0.08179420014494099,
+    "storage_s": 0.7862964000960346,
+    "bootstrap_and_gae_s": 0.18609549998654984,
+    "optimization_s": 4.354888000001665,
+    "wall_s": 14.47238930000458,
+    "stats": {
+      "pi_loss": -0.011040350887924433,
+      "vf_loss": 0.9962962344288826,
+      "entropy": 2.8204960922400155
+    },
+    "peak_allocated_mib": 4291.5537109375,
+    "peak_reserved_mib": 6864
+  },
+  "telemetry": {
+    "peak_sample_system_ram_pct": 98,
+    "optimizer_gpu_pct": 99,
+    "optimizer_device_used_mib": 9241,
+    "optimizer_gpu_temperature_c": 57,
+    "optimizer_gpu_power_w": 250.4,
+    "optimizer_tree_rss_mib": 2578.40625
+  },
+  "limitations": "Owner console only; full report.json not supplied or independently verified. One update, no competence result. High system RAM confounds performance. Training-only extrapolation at observed rate excludes evaluation and overhead; not a runtime guarantee. No full training started by assistant."
+}
