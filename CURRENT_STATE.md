@@ -327,3 +327,12 @@ User ran two independent one-update baseline processes from the same immutable s
 Conclusion: one-update deterministic baseline gate PASS. This shows the combined strict determinism configuration resolves the observed one-update repeatability failure on this exact stack. It does not isolate cuDNN as the sole cause, because multiple controls changed together, and does not yet prove an 8-update deterministic horizon.
 
 Next action: run two sequential one-update deterministic Fast processes from the same immutable source checkpoint; compare Fast A vs Fast B first, then deterministic baseline A vs Fast A. Fresh output directories only. No CUDA Graph, overlap, longer benchmark or full three-seed training yet. Fast must first reproduce itself exactly. Protocol: `research/CRAFTER_PPO_OPTIMIZATION_V027.md`.
+
+
+## 2026-12-17: v0.27 deterministic Fast parity PASS
+
+User completed two fresh one-update deterministic Fast runs from the same immutable seed2701 checkpoint, then audited Fast A vs Fast B and deterministic baseline A vs Fast A. Both comparisons were exact: 0 differing model tensors, 0 optimizer differences, CPU/CUDA RNG exact, 4,512 episodes, all 8 worker action histories/rewards/final frames exact, and trajectory SHA-256 identical (`376d600d...`). This qualifies one-update Fast repeatability and cross-mode parity, not a long training horizon.
+
+Throughput remains inconclusive: baseline A 322.84 update-only / 180.44 all-in steps/s; Fast A 326.44 / 172.18; Fast B 348.86 / 184.37. Baseline A -> Fast A: +1.11% update-only and -4.58% all-in. Fast A/B update-only variation: +6.87%. No repeatable speedup claim.
+
+Next: matched 8-update deterministic Baseline vs Fast from the same immutable seed2701 source checkpoint, sequentially, fresh output directories. Compare weights, optimizer, RNG, episodes, worker snapshots, trajectory hash and per-update metrics. If exact, repeat the pair once before claiming longer-horizon equivalence. No Graph, overlap or full three-seed training. Full report: `research/results/2026-12-17-ppo-optbench-deterministic-fast-parity.md`.
