@@ -13,3 +13,12 @@ Local assistant container: torch installed but no CUDA RTX3090, no gym/crafter, 
 Windows CMD in existing v0.5 Python environment, no dependency downgrade:
 `curl.exe -fL "https://raw.githubusercontent.com/Mantiee/fuckit/f026edf9fedb25d8b4d9c82f66ec16f059d4af1a/experiments/crafter_ppo_resnet.py" -o crafter_ppo_resnet.py && python crafter_ppo_resnet.py --smoke`
 If gym missing, install gym==0.26.2 and psutil only if absent, then retry with fresh output. Return printed report.json, not model checkpoint. Full run after smoke: `python crafter_ppo_resnet.py --train --smoke-report <smoke report path> --out crafter_ppo_runs\baseline_v027` (replace path from actual output; no full run until qualified). Resume same --out with same script/software; include same smoke-report argument if needed. No independent Windows test yet. 
+
+
+## Addendum: staged baseline pilot (2026-12-17)
+
+To avoid committing to another multi-hour run before observing sustained local behavior, first use a fresh 900-second training tranche with the already-passed smoke report. Require at least 8 GiB free host RAM; the prior smoke sampled system RAM at 98%. From the directory containing crafter_ppo_resnet.py:
+
+python .\crafter_ppo_resnet.py --train --smoke-report .\crafter_ppo_runs\20261217_033238_smoke\report.json --out .\crafter_ppo_runs\baseline_v028_pilot_15m --max-seconds 900
+
+The runner checkpoints every eight updates and should return a partial-budget report. This is only an operational and early learning-curve check, not a final competence result or a substitute for the preregistered three-seed 1M-step qualification. If healthy and plausible, resume the same output directory with a larger cumulative --max-seconds; preserve all prior artifacts. Do not start a new architecture or alter the existing final gate based on this pilot.
