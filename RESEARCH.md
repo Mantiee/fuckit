@@ -235,3 +235,10 @@ Decision NO_GO_SCALE. Reject this fixed suffix-splitting + heuristic exploration
 ## 2026-12-17: primary benchmark qualification
 
 [Crafter foundation](research/CRAFTER_FOUNDATION_V027.md): official [Crafter](https://github.com/danijar/crafter/tree/e04542a2159f1aad3d4c5ad52e8185717380ee3a) episode logs recomputed; [PPO ResNet](https://github.com/snu-mllab/Achievement-Distillation/tree/9abbce6459a9208a5c0132ae9f38c5c05ca4d543) code/config inspected. [Craftax](https://proceedings.mlr.press/v235/matthews24a.html) highlights environment throughput opportunity but is distinct JAX simulator; no silent migration. No novelty or local baseline qualification claimed.
+
+
+## 2026-12-17: v0.29 developmental intelligence research
+
+[Full audit and proposed assay](research/FUCKIT_V029_DEVELOPMENTAL_OPEN_ENDEDNESS.md). The project target is evolving digital organisms with genetic developmental rules, individual lifetime plasticity and cultural inheritance. Prior art includes POET/Enhanced POET for coevolving environments and solvers, MODES for open-ended evolution measurement, and developmental-evolution literature for generative genotype-to-phenotype processes. Existing ingredients are not claimed as novel.
+
+v0.3 already tested recurrent tensor genomes, plasticity and resource competition; result was specialization, not general intelligence. v0.4 already implemented a safe `grow/wire/type` developmental interpreter and provenance, but the experiment used scripted agents in a finite domain and did not evolve developmental programs. Next is a cheap CPU-first assay isolating whether heritable developmental rules plus lifetime plasticity improve post-shift acquisition on held-out rule/interface compositions. No training or GPU run has started.
