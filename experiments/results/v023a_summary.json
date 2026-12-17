@@ -1,0 +1,1578 @@
+{
+  "games": [
+    {
+      "name": "shuttle.95",
+      "shape": {
+        "states": 8,
+        "actions": 3,
+        "observations": 5
+      },
+      "summary": {
+        "adaptive_count": {
+          "goals": 120,
+          "goalN": 120,
+          "goalPct": 100,
+          "reward": 22.609705730796108,
+          "states": 40.333333333333336,
+          "splits": [
+            3,
+            3,
+            3
+          ],
+          "predictPct": 79.8828125,
+          "nll": 0.4438330685011242,
+          "workerMs": 520,
+          "rebuildMs": 440,
+          "acquireMs": 44,
+          "evalMs": 19,
+          "checkpoints": [
+            {
+              "steps": 256,
+              "predictPct": 64.32291666666667,
+              "nll": 0.8203135489416441,
+              "workerMs": 9,
+              "states": 7.666666666666667
+            },
+            {
+              "steps": 1024,
+              "predictPct": 72.39583333333333,
+              "nll": 0.6123737505699081,
+              "workerMs": 52,
+              "states": 13
+            },
+            {
+              "steps": 2048,
+              "predictPct": 73.4375,
+              "nll": 0.5623302493794087,
+              "workerMs": 156,
+              "states": 16.666666666666668
+            },
+            {
+              "steps": 4096,
+              "predictPct": 79.8828125,
+              "nll": 0.4438330685011242,
+              "workerMs": 501,
+              "states": 40.333333333333336
+            }
+          ],
+          "seeds": [
+            {
+              "seed": 2301,
+              "goal": 40,
+              "reward": 22.170290439510033,
+              "actions": [
+                1249,
+                1595,
+                1252
+              ],
+              "states": 41
+            },
+            {
+              "seed": 2302,
+              "goal": 40,
+              "reward": 24.35297631813534,
+              "actions": [
+                1239,
+                1467,
+                1390
+              ],
+              "states": 41
+            },
+            {
+              "seed": 2303,
+              "goal": 40,
+              "reward": 21.30585043474294,
+              "actions": [
+                1196,
+                1539,
+                1361
+              ],
+              "states": 39
+            }
+          ]
+        },
+        "adaptive_random": {
+          "goals": 120,
+          "goalN": 120,
+          "goalPct": 100,
+          "reward": 19.191237473143854,
+          "states": 40.333333333333336,
+          "splits": [
+            3,
+            3,
+            3
+          ],
+          "predictPct": 79.75260416666667,
+          "nll": 0.434691859471936,
+          "workerMs": 515,
+          "rebuildMs": 460,
+          "acquireMs": 24,
+          "evalMs": 18,
+          "checkpoints": [
+            {
+              "steps": 256,
+              "predictPct": 63.606770833333336,
+              "nll": 0.754041527432684,
+              "workerMs": 9,
+              "states": 6.333333333333333
+            },
+            {
+              "steps": 1024,
+              "predictPct": 73.30729166666667,
+              "nll": 0.5818458101222374,
+              "workerMs": 52,
+              "states": 10.666666666666666
+            },
+            {
+              "steps": 2048,
+              "predictPct": 73.69791666666667,
+              "nll": 0.5562183953898824,
+              "workerMs": 151,
+              "states": 11
+            },
+            {
+              "steps": 4096,
+              "predictPct": 79.75260416666667,
+              "nll": 0.434691859471936,
+              "workerMs": 497,
+              "states": 40.333333333333336
+            }
+          ],
+          "seeds": [
+            {
+              "seed": 2301,
+              "goal": 40,
+              "reward": 15.394016422653635,
+              "actions": [
+                1429,
+                1335,
+                1332
+              ],
+              "states": 40
+            },
+            {
+              "seed": 2302,
+              "goal": 40,
+              "reward": 17.7566473066127,
+              "actions": [
+                1343,
+                1387,
+                1366
+              ],
+              "states": 40
+            },
+            {
+              "seed": 2303,
+              "goal": 40,
+              "reward": 24.423048690165228,
+              "actions": [
+                1318,
+                1383,
+                1395
+              ],
+              "states": 41
+            }
+          ]
+        },
+        "candidate": {
+          "goals": 120,
+          "goalN": 120,
+          "goalPct": 100,
+          "reward": 21.471047421169455,
+          "states": 43,
+          "splits": [
+            3,
+            3,
+            4
+          ],
+          "predictPct": 79.55729166666667,
+          "nll": 0.45336085685167604,
+          "workerMs": 540,
+          "rebuildMs": 456,
+          "acquireMs": 44,
+          "evalMs": 21,
+          "checkpoints": [
+            {
+              "steps": 256,
+              "predictPct": 64.32291666666667,
+              "nll": 0.8203135489416441,
+              "workerMs": 9,
+              "states": 7.666666666666667
+            },
+            {
+              "steps": 1024,
+              "predictPct": 73.11197916666667,
+              "nll": 0.6241834792332325,
+              "workerMs": 53,
+              "states": 17
+            },
+            {
+              "steps": 2048,
+              "predictPct": 73.89322916666667,
+              "nll": 0.5880738076919555,
+              "workerMs": 159,
+              "states": 22.666666666666668
+            },
+            {
+              "steps": 4096,
+              "predictPct": 79.55729166666667,
+              "nll": 0.45336085685167604,
+              "workerMs": 519,
+              "states": 43
+            }
+          ],
+          "seeds": [
+            {
+              "seed": 2301,
+              "goal": 40,
+              "reward": 20.21653643455193,
+              "actions": [
+                1257,
+                1461,
+                1378
+              ],
+              "states": 41
+            },
+            {
+              "seed": 2302,
+              "goal": 40,
+              "reward": 24.35297631813534,
+              "actions": [
+                1708,
+                1056,
+                1332
+              ],
+              "states": 41
+            },
+            {
+              "seed": 2303,
+              "goal": 40,
+              "reward": 19.843629510821106,
+              "actions": [
+                1628,
+                1075,
+                1393
+              ],
+              "states": 47
+            }
+          ]
+        },
+        "fixed1": {
+          "goals": 96,
+          "goalN": 120,
+          "goalPct": 80,
+          "reward": 0,
+          "states": 9,
+          "splits": [
+            0,
+            0,
+            0
+          ],
+          "predictPct": 73.11197916666667,
+          "nll": 0.549799181193516,
+          "workerMs": 436,
+          "rebuildMs": 369,
+          "acquireMs": 48,
+          "evalMs": 10,
+          "checkpoints": [
+            {
+              "steps": 256,
+              "predictPct": 64.12760416666667,
+              "nll": 0.8133980508602697,
+              "workerMs": 8,
+              "states": 6.666666666666667
+            },
+            {
+              "steps": 1024,
+              "predictPct": 72.0703125,
+              "nll": 0.5969154878053724,
+              "workerMs": 48,
+              "states": 9
+            },
+            {
+              "steps": 2048,
+              "predictPct": 73.30729166666667,
+              "nll": 0.5574543620835374,
+              "workerMs": 140,
+              "states": 9
+            },
+            {
+              "steps": 4096,
+              "predictPct": 73.11197916666667,
+              "nll": 0.549799181193516,
+              "workerMs": 426,
+              "states": 9
+            }
+          ],
+          "seeds": [
+            {
+              "seed": 2301,
+              "goal": 32,
+              "reward": 0,
+              "actions": [
+                1149,
+                1558,
+                1389
+              ],
+              "states": 9
+            },
+            {
+              "seed": 2302,
+              "goal": 32,
+              "reward": 0,
+              "actions": [
+                1140,
+                1543,
+                1413
+              ],
+              "states": 9
+            },
+            {
+              "seed": 2303,
+              "goal": 32,
+              "reward": 0,
+              "actions": [
+                1116,
+                1549,
+                1431
+              ],
+              "states": 9
+            }
+          ]
+        },
+        "fixed3": {
+          "goals": 120,
+          "goalN": 120,
+          "goalPct": 100,
+          "reward": 24.93406340745465,
+          "states": 176.66666666666666,
+          "splits": [
+            42,
+            42,
+            42
+          ],
+          "predictPct": 80.98958333333333,
+          "nll": 0.5285290046508493,
+          "workerMs": 701,
+          "rebuildMs": 581,
+          "acquireMs": 47,
+          "evalMs": 64,
+          "checkpoints": [
+            {
+              "steps": 256,
+              "predictPct": 65.234375,
+              "nll": 0.8822645864130001,
+              "workerMs": 10,
+              "states": 21.333333333333332
+            },
+            {
+              "steps": 1024,
+              "predictPct": 77.01822916666667,
+              "nll": 0.6633652311910231,
+              "workerMs": 60,
+              "states": 62.333333333333336
+            },
+            {
+              "steps": 2048,
+              "predictPct": 78.58072916666667,
+              "nll": 0.6120401235954795,
+              "workerMs": 193,
+              "states": 109.66666666666667
+            },
+            {
+              "steps": 4096,
+              "predictPct": 80.98958333333333,
+              "nll": 0.5285290046508493,
+              "workerMs": 637,
+              "states": 176.66666666666666
+            }
+          ],
+          "seeds": [
+            {
+              "seed": 2301,
+              "goal": 40,
+              "reward": 25.7522611138782,
+              "actions": [
+                1272,
+                1336,
+                1488
+              ],
+              "states": 181
+            },
+            {
+              "seed": 2302,
+              "goal": 40,
+              "reward": 20.619697467887185,
+              "actions": [
+                1406,
+                1354,
+                1336
+              ],
+              "states": 171
+            },
+            {
+              "seed": 2303,
+              "goal": 40,
+              "reward": 28.43023164059857,
+              "actions": [
+                1159,
+                1544,
+                1393
+              ],
+              "states": 178
+            }
+          ]
+        },
+        "fixed5": {
+          "goals": 120,
+          "goalN": 120,
+          "goalPct": 100,
+          "reward": 25.473402334633143,
+          "states": 315,
+          "splits": [
+            151,
+            142,
+            149
+          ],
+          "predictPct": 80.79427083333333,
+          "nll": 0.5964073807765422,
+          "workerMs": 860,
+          "rebuildMs": 689,
+          "acquireMs": 45,
+          "evalMs": 110,
+          "checkpoints": [
+            {
+              "steps": 256,
+              "predictPct": 65.234375,
+              "nll": 0.8822645864130001,
+              "workerMs": 10,
+              "states": 21.333333333333332
+            },
+            {
+              "steps": 1024,
+              "predictPct": 76.5625,
+              "nll": 0.6699848234864642,
+              "workerMs": 64,
+              "states": 74
+            },
+            {
+              "steps": 2048,
+              "predictPct": 78.25520833333333,
+              "nll": 0.6438221197419131,
+              "workerMs": 212,
+              "states": 152.66666666666666
+            },
+            {
+              "steps": 4096,
+              "predictPct": 80.79427083333333,
+              "nll": 0.5964073807765422,
+              "workerMs": 750,
+              "states": 315
+            }
+          ],
+          "seeds": [
+            {
+              "seed": 2301,
+              "goal": 40,
+              "reward": 26.419900080844467,
+              "actions": [
+                1503,
+                1408,
+                1185
+              ],
+              "states": 315
+            },
+            {
+              "seed": 2302,
+              "goal": 40,
+              "reward": 24.008860308216533,
+              "actions": [
+                1455,
+                1542,
+                1099
+              ],
+              "states": 307
+            },
+            {
+              "seed": 2303,
+              "goal": 40,
+              "reward": 25.99144661483843,
+              "actions": [
+                1422,
+                1370,
+                1304
+              ],
+              "states": 323
+            }
+          ]
+        }
+      },
+      "wallMs": 3577,
+      "reportBlob": "f7e43b2368c6748f9f17e2e88a0326dbaccadb87"
+    },
+    {
+      "name": "cheese.95",
+      "shape": {
+        "states": 11,
+        "actions": 4,
+        "observations": 7
+      },
+      "summary": {
+        "adaptive_count": {
+          "goals": 168,
+          "goalN": 168,
+          "goalPct": 100,
+          "reward": 2.986999882160803,
+          "states": 21,
+          "splits": [
+            2,
+            2,
+            2
+          ],
+          "predictPct": 91.92708333333333,
+          "nll": 0.19371858185248958,
+          "workerMs": 476,
+          "rebuildMs": 395,
+          "acquireMs": 48,
+          "evalMs": 18,
+          "checkpoints": [
+            {
+              "steps": 256,
+              "predictPct": 66.34114583333333,
+              "nll": 0.8804815458912257,
+              "workerMs": 12,
+              "states": 6.666666666666667
+            },
+            {
+              "steps": 1024,
+              "predictPct": 86.5234375,
+              "nll": 0.3443794116220202,
+              "workerMs": 54,
+              "states": 8.666666666666666
+            },
+            {
+              "steps": 2048,
+              "predictPct": 86.65364583333333,
+              "nll": 0.2807389119923998,
+              "workerMs": 151,
+              "states": 11
+            },
+            {
+              "steps": 4096,
+              "predictPct": 91.92708333333333,
+              "nll": 0.19371858185248958,
+              "workerMs": 458,
+              "states": 21
+            }
+          ],
+          "seeds": [
+            {
+              "seed": 2301,
+              "goal": 56,
+              "reward": 2.970866670387375,
+              "actions": [
+                1032,
+                863,
+                1150,
+                1051
+              ],
+              "states": 21
+            },
+            {
+              "seed": 2302,
+              "goal": 56,
+              "reward": 3.048219457780738,
+              "actions": [
+                1038,
+                922,
+                1009,
+                1127
+              ],
+              "states": 21
+            },
+            {
+              "seed": 2303,
+              "goal": 56,
+              "reward": 2.941913518314296,
+              "actions": [
+                1165,
+                960,
+                933,
+                1038
+              ],
+              "states": 21
+            }
+          ]
+        },
+        "adaptive_random": {
+          "goals": 168,
+          "goalN": 168,
+          "goalPct": 100,
+          "reward": 2.986999882160803,
+          "states": 21.666666666666668,
+          "splits": [
+            2,
+            2,
+            2
+          ],
+          "predictPct": 91.796875,
+          "nll": 0.18861355306932956,
+          "workerMs": 489,
+          "rebuildMs": 420,
+          "acquireMs": 32,
+          "evalMs": 18,
+          "checkpoints": [
+            {
+              "steps": 256,
+              "predictPct": 76.23697916666667,
+              "nll": 0.6315330450392403,
+              "workerMs": 9,
+              "states": 7
+            },
+            {
+              "steps": 1024,
+              "predictPct": 86.71875,
+              "nll": 0.29735899263895155,
+              "workerMs": 51,
+              "states": 8.666666666666666
+            },
+            {
+              "steps": 2048,
+              "predictPct": 90.49479166666667,
+              "nll": 0.24971128854845745,
+              "workerMs": 148,
+              "states": 15
+            },
+            {
+              "steps": 4096,
+              "predictPct": 91.796875,
+              "nll": 0.18861355306932956,
+              "workerMs": 471,
+              "states": 21.666666666666668
+            }
+          ],
+          "seeds": [
+            {
+              "seed": 2301,
+              "goal": 56,
+              "reward": 2.970866670387375,
+              "actions": [
+                1065,
+                1041,
+                1013,
+                977
+              ],
+              "states": 21
+            },
+            {
+              "seed": 2302,
+              "goal": 56,
+              "reward": 3.048219457780738,
+              "actions": [
+                1028,
+                1013,
+                1055,
+                1000
+              ],
+              "states": 21
+            },
+            {
+              "seed": 2303,
+              "goal": 56,
+              "reward": 2.941913518314296,
+              "actions": [
+                967,
+                1055,
+                1001,
+                1073
+              ],
+              "states": 23
+            }
+          ]
+        },
+        "candidate": {
+          "goals": 168,
+          "goalN": 168,
+          "goalPct": 100,
+          "reward": 2.95540985175676,
+          "states": 24,
+          "splits": [
+            2,
+            2,
+            3
+          ],
+          "predictPct": 91.92708333333333,
+          "nll": 0.21103355932279225,
+          "workerMs": 481,
+          "rebuildMs": 402,
+          "acquireMs": 48,
+          "evalMs": 19,
+          "checkpoints": [
+            {
+              "steps": 256,
+              "predictPct": 66.34114583333333,
+              "nll": 0.8804815458912257,
+              "workerMs": 10,
+              "states": 6.666666666666667
+            },
+            {
+              "steps": 1024,
+              "predictPct": 88.0859375,
+              "nll": 0.3555977251811422,
+              "workerMs": 53,
+              "states": 12.333333333333334
+            },
+            {
+              "steps": 2048,
+              "predictPct": 90.95052083333333,
+              "nll": 0.2811272632441857,
+              "workerMs": 153,
+              "states": 19
+            },
+            {
+              "steps": 4096,
+              "predictPct": 91.92708333333333,
+              "nll": 0.21103355932279225,
+              "workerMs": 462,
+              "states": 24
+            }
+          ],
+          "seeds": [
+            {
+              "seed": 2301,
+              "goal": 56,
+              "reward": 2.970866670387375,
+              "actions": [
+                1044,
+                1272,
+                944,
+                836
+              ],
+              "states": 21
+            },
+            {
+              "seed": 2302,
+              "goal": 56,
+              "reward": 2.9534493665686092,
+              "actions": [
+                1197,
+                1019,
+                894,
+                986
+              ],
+              "states": 22
+            },
+            {
+              "seed": 2303,
+              "goal": 56,
+              "reward": 2.941913518314296,
+              "actions": [
+                1011,
+                1292,
+                1060,
+                733
+              ],
+              "states": 29
+            }
+          ]
+        },
+        "fixed1": {
+          "goals": 115,
+          "goalN": 168,
+          "goalPct": 68.45238095238095,
+          "reward": 0.29477644632812494,
+          "states": 9,
+          "splits": [
+            0,
+            0,
+            0
+          ],
+          "predictPct": 87.43489583333333,
+          "nll": 0.24994732547082252,
+          "workerMs": 443,
+          "rebuildMs": 369,
+          "acquireMs": 42,
+          "evalMs": 19,
+          "checkpoints": [
+            {
+              "steps": 256,
+              "predictPct": 66.34114583333333,
+              "nll": 0.8804815458912257,
+              "workerMs": 7,
+              "states": 6.666666666666667
+            },
+            {
+              "steps": 1024,
+              "predictPct": 86.5234375,
+              "nll": 0.3443794116220202,
+              "workerMs": 46,
+              "states": 8.666666666666666
+            },
+            {
+              "steps": 2048,
+              "predictPct": 86.65364583333333,
+              "nll": 0.26786691019324643,
+              "workerMs": 134,
+              "states": 9
+            },
+            {
+              "steps": 4096,
+              "predictPct": 87.43489583333333,
+              "nll": 0.24994732547082252,
+              "workerMs": 424,
+              "states": 9
+            }
+          ],
+          "seeds": [
+            {
+              "seed": 2301,
+              "goal": 41,
+              "reward": 0.26147466167968747,
+              "actions": [
+                1072,
+                971,
+                1061,
+                992
+              ],
+              "states": 9
+            },
+            {
+              "seed": 2302,
+              "goal": 37,
+              "reward": 0.31101092730468743,
+              "actions": [
+                1106,
+                962,
+                950,
+                1078
+              ],
+              "states": 9
+            },
+            {
+              "seed": 2303,
+              "goal": 37,
+              "reward": 0.31184375,
+              "actions": [
+                1186,
+                935,
+                927,
+                1048
+              ],
+              "states": 9
+            }
+          ]
+        },
+        "fixed3": {
+          "goals": 166,
+          "goalN": 168,
+          "goalPct": 98.80952380952381,
+          "reward": 2.938844211447159,
+          "states": 141.33333333333334,
+          "splits": [
+            36,
+            36,
+            36
+          ],
+          "predictPct": 91.73177083333333,
+          "nll": 0.5530843139958567,
+          "workerMs": 679,
+          "rebuildMs": 543,
+          "acquireMs": 48,
+          "evalMs": 76,
+          "checkpoints": [
+            {
+              "steps": 256,
+              "predictPct": 66.34114583333333,
+              "nll": 1.0504539542350728,
+              "workerMs": 11,
+              "states": 24.333333333333332
+            },
+            {
+              "steps": 1024,
+              "predictPct": 84.83072916666667,
+              "nll": 0.7681991820056154,
+              "workerMs": 69,
+              "states": 50
+            },
+            {
+              "steps": 2048,
+              "predictPct": 89.71354166666667,
+              "nll": 0.6100067202055078,
+              "workerMs": 191,
+              "states": 78.33333333333333
+            },
+            {
+              "steps": 4096,
+              "predictPct": 91.73177083333333,
+              "nll": 0.5530843139958567,
+              "workerMs": 603,
+              "states": 141.33333333333334
+            }
+          ],
+          "seeds": [
+            {
+              "seed": 2301,
+              "goal": 54,
+              "reward": 2.904561446749514,
+              "actions": [
+                1348,
+                858,
+                981,
+                909
+              ],
+              "states": 131
+            },
+            {
+              "seed": 2302,
+              "goal": 56,
+              "reward": 2.9534493665686092,
+              "actions": [
+                1079,
+                1243,
+                929,
+                845
+              ],
+              "states": 141
+            },
+            {
+              "seed": 2303,
+              "goal": 56,
+              "reward": 2.958521821023352,
+              "actions": [
+                1163,
+                795,
+                913,
+                1225
+              ],
+              "states": 152
+            }
+          ]
+        },
+        "fixed5": {
+          "goals": 167,
+          "goalN": 168,
+          "goalPct": 99.4047619047619,
+          "reward": 2.9704342418512013,
+          "states": 273.6666666666667,
+          "splits": [
+            133,
+            148,
+            132
+          ],
+          "predictPct": 92.3828125,
+          "nll": 0.5820674522221436,
+          "workerMs": 897,
+          "rebuildMs": 684,
+          "acquireMs": 45,
+          "evalMs": 150,
+          "checkpoints": [
+            {
+              "steps": 256,
+              "predictPct": 66.34114583333333,
+              "nll": 1.0504539542350728,
+              "workerMs": 9,
+              "states": 24.333333333333332
+            },
+            {
+              "steps": 1024,
+              "predictPct": 83.203125,
+              "nll": 0.7983425111858011,
+              "workerMs": 68,
+              "states": 67
+            },
+            {
+              "steps": 2048,
+              "predictPct": 87.63020833333333,
+              "nll": 0.6927554878603445,
+              "workerMs": 221,
+              "states": 133
+            },
+            {
+              "steps": 4096,
+              "predictPct": 92.3828125,
+              "nll": 0.5820674522221436,
+              "workerMs": 747,
+              "states": 273.6666666666667
+            }
+          ],
+          "seeds": [
+            {
+              "seed": 2301,
+              "goal": 56,
+              "reward": 2.904561446749514,
+              "actions": [
+                872,
+                821,
+                1059,
+                1344
+              ],
+              "states": 266
+            },
+            {
+              "seed": 2302,
+              "goal": 55,
+              "reward": 3.048219457780738,
+              "actions": [
+                1055,
+                1107,
+                978,
+                956
+              ],
+              "states": 282
+            },
+            {
+              "seed": 2303,
+              "goal": 56,
+              "reward": 2.958521821023352,
+              "actions": [
+                1061,
+                962,
+                961,
+                1112
+              ],
+              "states": 273
+            }
+          ]
+        }
+      },
+      "wallMs": 3471,
+      "reportBlob": "072af7b60f9b03be0d571fe16d46cb189ef5e8a5"
+    },
+    {
+      "name": "4x3.95",
+      "shape": {
+        "states": 11,
+        "actions": 4,
+        "observations": 6
+      },
+      "summary": {
+        "adaptive_count": {
+          "goals": 123,
+          "goalN": 144,
+          "goalPct": 85.41666666666667,
+          "reward": -0.3784659819001065,
+          "states": 16,
+          "splits": [
+            0,
+            0,
+            0
+          ],
+          "predictPct": 66.34114583333333,
+          "nll": 0.8314006922445202,
+          "workerMs": 628,
+          "rebuildMs": 544,
+          "acquireMs": 47,
+          "evalMs": 20,
+          "checkpoints": [
+            {
+              "steps": 256,
+              "predictPct": 55.989583333333336,
+              "nll": 1.1217628259530967,
+              "workerMs": 9,
+              "states": 5
+            },
+            {
+              "steps": 1024,
+              "predictPct": 64.38802083333333,
+              "nll": 0.8795675281080472,
+              "workerMs": 61,
+              "states": 11
+            },
+            {
+              "steps": 2048,
+              "predictPct": 65.29947916666667,
+              "nll": 0.8484183716387417,
+              "workerMs": 186,
+              "states": 14
+            },
+            {
+              "steps": 4096,
+              "predictPct": 66.34114583333333,
+              "nll": 0.8314006922445202,
+              "workerMs": 608,
+              "states": 16
+            }
+          ],
+          "seeds": [
+            {
+              "seed": 2301,
+              "goal": 43,
+              "reward": -0.9491018757272262,
+              "actions": [
+                926,
+                859,
+                1564,
+                747
+              ],
+              "states": 16
+            },
+            {
+              "seed": 2302,
+              "goal": 38,
+              "reward": 0.03164625437088332,
+              "actions": [
+                881,
+                866,
+                1564,
+                785
+              ],
+              "states": 16
+            },
+            {
+              "seed": 2303,
+              "goal": 42,
+              "reward": -0.21794232434397678,
+              "actions": [
+                895,
+                894,
+                1551,
+                756
+              ],
+              "states": 16
+            }
+          ]
+        },
+        "adaptive_random": {
+          "goals": 124,
+          "goalN": 144,
+          "goalPct": 86.11111111111111,
+          "reward": -0.9597439385290196,
+          "states": 14.333333333333334,
+          "splits": [
+            0,
+            0,
+            0
+          ],
+          "predictPct": 65.234375,
+          "nll": 0.833057363569905,
+          "workerMs": 588,
+          "rebuildMs": 523,
+          "acquireMs": 34,
+          "evalMs": 21,
+          "checkpoints": [
+            {
+              "steps": 256,
+              "predictPct": 59.440104166666664,
+              "nll": 1.0221595660260505,
+              "workerMs": 8,
+              "states": 5.666666666666667
+            },
+            {
+              "steps": 1024,
+              "predictPct": 64.97395833333333,
+              "nll": 0.8942671778950778,
+              "workerMs": 57,
+              "states": 11
+            },
+            {
+              "steps": 2048,
+              "predictPct": 65.0390625,
+              "nll": 0.8592703269668499,
+              "workerMs": 183,
+              "states": 12.333333333333334
+            },
+            {
+              "steps": 4096,
+              "predictPct": 65.234375,
+              "nll": 0.833057363569905,
+              "workerMs": 567,
+              "states": 14.333333333333334
+            }
+          ],
+          "seeds": [
+            {
+              "seed": 2301,
+              "goal": 40,
+              "reward": -1.1822017670717426,
+              "actions": [
+                1065,
+                1041,
+                1013,
+                977
+              ],
+              "states": 16
+            },
+            {
+              "seed": 2302,
+              "goal": 43,
+              "reward": -0.8618497604385464,
+              "actions": [
+                1028,
+                1013,
+                1055,
+                1000
+              ],
+              "states": 15
+            },
+            {
+              "seed": 2303,
+              "goal": 41,
+              "reward": -0.83518028807677,
+              "actions": [
+                967,
+                1055,
+                1001,
+                1073
+              ],
+              "states": 12
+            }
+          ]
+        },
+        "candidate": {
+          "goals": 135,
+          "goalN": 144,
+          "goalPct": 93.75,
+          "reward": -0.5017066894697154,
+          "states": 19.333333333333332,
+          "splits": [
+            1,
+            0,
+            0
+          ],
+          "predictPct": 65.8203125,
+          "nll": 0.8532580037667715,
+          "workerMs": 563,
+          "rebuildMs": 479,
+          "acquireMs": 47,
+          "evalMs": 25,
+          "checkpoints": [
+            {
+              "steps": 256,
+              "predictPct": 55.989583333333336,
+              "nll": 1.1217628259530967,
+              "workerMs": 9,
+              "states": 5
+            },
+            {
+              "steps": 1024,
+              "predictPct": 64.51822916666667,
+              "nll": 0.9035630950953104,
+              "workerMs": 57,
+              "states": 11
+            },
+            {
+              "steps": 2048,
+              "predictPct": 64.453125,
+              "nll": 0.8904361315231868,
+              "workerMs": 177,
+              "states": 13.333333333333334
+            },
+            {
+              "steps": 4096,
+              "predictPct": 65.8203125,
+              "nll": 0.8532580037667715,
+              "workerMs": 538,
+              "states": 19.333333333333332
+            }
+          ],
+          "seeds": [
+            {
+              "seed": 2301,
+              "goal": 45,
+              "reward": 0.09764250711218317,
+              "actions": [
+                1954,
+                1091,
+                654,
+                397
+              ],
+              "states": 26
+            },
+            {
+              "seed": 2302,
+              "goal": 45,
+              "reward": -0.8934205283471691,
+              "actions": [
+                1288,
+                813,
+                1369,
+                626
+              ],
+              "states": 16
+            },
+            {
+              "seed": 2303,
+              "goal": 45,
+              "reward": -0.7093420471741603,
+              "actions": [
+                1523,
+                1165,
+                826,
+                582
+              ],
+              "states": 16
+            }
+          ]
+        },
+        "fixed1": {
+          "goals": 123,
+          "goalN": 144,
+          "goalPct": 85.41666666666667,
+          "reward": -0.3784659819001065,
+          "states": 16,
+          "splits": [
+            0,
+            0,
+            0
+          ],
+          "predictPct": 66.34114583333333,
+          "nll": 0.8314006922445202,
+          "workerMs": 598,
+          "rebuildMs": 510,
+          "acquireMs": 50,
+          "evalMs": 28,
+          "checkpoints": [
+            {
+              "steps": 256,
+              "predictPct": 55.989583333333336,
+              "nll": 1.1217628259530967,
+              "workerMs": 9,
+              "states": 5
+            },
+            {
+              "steps": 1024,
+              "predictPct": 64.38802083333333,
+              "nll": 0.8795675281080472,
+              "workerMs": 57,
+              "states": 11
+            },
+            {
+              "steps": 2048,
+              "predictPct": 65.29947916666667,
+              "nll": 0.8484183716387417,
+              "workerMs": 177,
+              "states": 14
+            },
+            {
+              "steps": 4096,
+              "predictPct": 66.34114583333333,
+              "nll": 0.8314006922445202,
+              "workerMs": 570,
+              "states": 16
+            }
+          ],
+          "seeds": [
+            {
+              "seed": 2301,
+              "goal": 43,
+              "reward": -0.9491018757272262,
+              "actions": [
+                926,
+                859,
+                1564,
+                747
+              ],
+              "states": 16
+            },
+            {
+              "seed": 2302,
+              "goal": 38,
+              "reward": 0.03164625437088332,
+              "actions": [
+                881,
+                866,
+                1564,
+                785
+              ],
+              "states": 16
+            },
+            {
+              "seed": 2303,
+              "goal": 42,
+              "reward": -0.21794232434397678,
+              "actions": [
+                895,
+                894,
+                1551,
+                756
+              ],
+              "states": 16
+            }
+          ]
+        },
+        "fixed3": {
+          "goals": 138,
+          "goalN": 144,
+          "goalPct": 95.83333333333333,
+          "reward": 0.007139566191196097,
+          "states": 172.66666666666666,
+          "splits": [
+            38,
+            38,
+            40
+          ],
+          "predictPct": 69.7265625,
+          "nll": 0.9128035146954355,
+          "workerMs": 874,
+          "rebuildMs": 693,
+          "acquireMs": 47,
+          "evalMs": 119,
+          "checkpoints": [
+            {
+              "steps": 256,
+              "predictPct": 56.705729166666664,
+              "nll": 1.2355666252560695,
+              "workerMs": 12,
+              "states": 16.333333333333332
+            },
+            {
+              "steps": 1024,
+              "predictPct": 63.4765625,
+              "nll": 1.0578288689697894,
+              "workerMs": 72,
+              "states": 55.666666666666664
+            },
+            {
+              "steps": 2048,
+              "predictPct": 67.83854166666667,
+              "nll": 0.9730147297073696,
+              "workerMs": 228,
+              "states": 107.33333333333333
+            },
+            {
+              "steps": 4096,
+              "predictPct": 69.7265625,
+              "nll": 0.9128035146954355,
+              "workerMs": 755,
+              "states": 172.66666666666666
+            }
+          ],
+          "seeds": [
+            {
+              "seed": 2301,
+              "goal": 45,
+              "reward": -0.6585649075980294,
+              "actions": [
+                1004,
+                1054,
+                981,
+                1057
+              ],
+              "states": 168
+            },
+            {
+              "seed": 2302,
+              "goal": 46,
+              "reward": 0.25368233948654695,
+              "actions": [
+                926,
+                1078,
+                1017,
+                1075
+              ],
+              "states": 168
+            },
+            {
+              "seed": 2303,
+              "goal": 47,
+              "reward": 0.4263012666850708,
+              "actions": [
+                1150,
+                958,
+                939,
+                1049
+              ],
+              "states": 182
+            }
+          ]
+        },
+        "fixed5": {
+          "goals": 141,
+          "goalN": 144,
+          "goalPct": 97.91666666666667,
+          "reward": 0.041147720605829434,
+          "states": 238.33333333333334,
+          "splits": [
+            91,
+            103,
+            85
+          ],
+          "predictPct": 70.63802083333333,
+          "nll": 0.9311915450514655,
+          "workerMs": 983,
+          "rebuildMs": 759,
+          "acquireMs": 47,
+          "evalMs": 160,
+          "checkpoints": [
+            {
+              "steps": 256,
+              "predictPct": 56.705729166666664,
+              "nll": 1.2355666252560695,
+              "workerMs": 9,
+              "states": 16.333333333333332
+            },
+            {
+              "steps": 1024,
+              "predictPct": 64.58333333333333,
+              "nll": 1.056208558104514,
+              "workerMs": 71,
+              "states": 69.66666666666667
+            },
+            {
+              "steps": 2048,
+              "predictPct": 68.42447916666667,
+              "nll": 0.9782684209758704,
+              "workerMs": 243,
+              "states": 133
+            },
+            {
+              "steps": 4096,
+              "predictPct": 70.63802083333333,
+              "nll": 0.9311915450514655,
+              "workerMs": 823,
+              "states": 238.33333333333334
+            }
+          ],
+          "seeds": [
+            {
+              "seed": 2301,
+              "goal": 46,
+              "reward": -0.5919034218179663,
+              "actions": [
+                1120,
+                937,
+                887,
+                1152
+              ],
+              "states": 243
+            },
+            {
+              "seed": 2302,
+              "goal": 48,
+              "reward": 0.37382785960743736,
+              "actions": [
+                926,
+                1120,
+                967,
+                1083
+              ],
+              "states": 248
+            },
+            {
+              "seed": 2303,
+              "goal": 47,
+              "reward": 0.3415187240280172,
+              "actions": [
+                1168,
+                951,
+                954,
+                1023
+              ],
+              "states": 224
+            }
+          ]
+        }
+      },
+      "wallMs": 4240,
+      "reportBlob": "e3e9c00265c30f2c37846778f3353860001b5752"
+    }
+  ],
+  "trainingTransitions": 221184,
+  "evaluationTransitions": 55204,
+  "heldoutTransitions": 4608,
+  "totalTransitions": 280996,
+  "wallMs": 11288,
+  "runtime": "JS tool Date.now shim",
+  "decision": "NO_GO_SCALE",
+  "scope": "Small original POMDP pilot; no native timing or SOTA active-learning comparison; no general intelligence claim"
+}
