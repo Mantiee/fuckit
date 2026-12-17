@@ -780,7 +780,7 @@ def main():
                 "overlap" if args.mode=="overlap" else "graph",graph)
             report["inference_parity"]=parity
             if not parity["pass_parity"]:
-                raise RuntimeError("CUDA graph / split-batch action parity failed; do not use this mode")
+                raise RuntimeError("CUDA graph / split-batch parity gate failed; inspect numeric differences and action agreement before use")
         torch.set_rng_state(ck["torch_rng"])
         torch.cuda.set_rng_state(ck["cuda_rng"],device)
         monitor.phase="seed "+key+" benchmark"
