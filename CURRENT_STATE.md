@@ -315,3 +315,6 @@ Next single action: run **two separate one-update baseline runs** with `--determ
 
 
 Follow-up validation on branch head `30bf382`: the first CI run exposed a pre-existing audit CLI issue because `--help` imported PyTorch before argument parsing. Moved the PyTorch imports behind parsing so help works in a clean Python environment. CI run `49977064396` then passed both jobs: py_compile, audit `--help`, CPU simulator parity, and PyTorch 2.12.1 CPU unit checks. This does not test CUDA determinism; the RTX 3090 one-update strict pair remains the next owner-side test.
+
+
+Final tooling refinement on branch commit `ed6c956`: audit throughput fields now use generic run-A/run-B labels, so a baseline-vs-baseline comparison is not mislabeled as baseline-vs-fast. CI run `49977225643` passed both jobs after this change: syntax/help, Crafter CPU parity, and PyTorch 2.12.1 CPU unit checks. No CUDA execution was performed in CI.
