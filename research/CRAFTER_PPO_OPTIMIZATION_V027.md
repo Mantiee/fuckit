@@ -78,3 +78,16 @@ This supports strict deterministic mode as the control for the next bounded expe
 ### Next GPU action: deterministic Fast repeat
 
 Run two sequential one-update Fast processes, both with `--deterministic`, from the same immutable source checkpoint, in fresh output directories. Audit Fast A vs Fast B for repeatability; then audit deterministic baseline A vs Fast A for cross-mode equivalence. Do not run Graph, overlap, a longer benchmark or full training yet. Fast must reproduce its own model, optimizer and trajectories exactly before its comparison with baseline is interpreted. Only after these gates pass should an 8-update matched baseline-vs-fast comparison be considered.
+
+
+## Deterministic Fast one-update gate PASS (2026-12-17)
+
+Two fresh one-update deterministic Fast runs from the same immutable seed2701 checkpoint reproduced exactly: model (0 differing tensors), optimizer (0 differing entries), CPU/CUDA RNG, all 8 worker snapshots/actions/rewards/final frames, 4,512 episodes and trajectory SHA-256. A separate deterministic baseline A vs Fast A comparison was also exact across all those fields.
+
+This qualifies Fast for a bounded 8-update equivalence test only. It does not qualify a full training run or other seeds.
+
+Throughput was noisy: baseline A 322.84 update-only / 180.44 all-in steps/s; Fast A 326.44 / 172.18; Fast B 348.86 / 184.37. Baseline A -> Fast A is +1.11% update-only but -4.58% all-in. Fast A/B differs by +6.87% update-only. No repeatable speedup has been established.
+
+### Next GPU action: matched deterministic 8-update Baseline vs Fast
+
+Run one Baseline and one Fast process sequentially, both with `--deterministic`, from the same immutable original seed2701 source checkpoint, using fresh output directories and `--updates 8`. Preserve all prior runs/checkpoints. Compare model tensors, optimizer, CPU/CUDA RNG, physical steps, episode records, all worker snapshots, trajectory SHA-256 and per-update metrics. If exact, repeat the pair once before claiming longer-horizon equivalence. If divergence occurs, stop and localize the first differing update. Do not run Graph, overlap or full three-seed training.
