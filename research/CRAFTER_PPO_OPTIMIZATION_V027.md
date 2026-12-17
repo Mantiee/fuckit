@@ -46,3 +46,7 @@ Read `crafter_ppo_runs\\optbench_v027_*` reports. Compare steps/s and p50/p95. `
 The suite is a bounded throughput test, not a quality benchmark. After selecting a mode, resume a forked checkpoint and verify the same 22-achievement checkpoints before switching all seeds. The original baseline remains resumable regardless.
 ## Remaining unknowns
 No RTX3090 run yet. CUDA Graph capture may fail or be slower on this exact Windows/PyTorch build; split-batch inference may not meet 1e-5 output tolerance; CPU/GPU overlap may lose to the extra dispatch. No speedup claim. The current benchmark branch is experimental and should not be merged into the main training runner before native GPU results.
+
+
+## First native RTX 3090 run (2026-12-17)
+A first matched 8-update run completed for baseline and fast. Results and blockers are archived in [the first-run report](results/2026-12-17-ppo-optbench-seed2701-first-run.md). Update-only throughput was 356.42 vs 388.71 steps/s (+9.06%); all-in was 300.12 vs 346.19 (+15.35%), but startup times differed 12.41s vs 6.46s, so all-in exaggerates steady-state gain. Fast has different final model and trajectory hashes from baseline. This is not yet a qualified equivalent optimization; tensor/action differences and same-mode variance must be measured. CUDA Graph aborted before training at its action-parity gate. Overlap was not run. No mode approved for full training.
