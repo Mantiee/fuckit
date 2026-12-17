@@ -179,6 +179,9 @@ def run_seed(seed, generations, population):
     for arm in ARMS:
         arng = random.Random(seed + 1000003 * (ARMS.index(arm) + 1))
         initial = [random_genome(arng) for _ in range(population)]
+        if arm == "static_evolved":
+            for g in initial:
+                g["plasticity"] = 0.12
         if arm == "fixed":
             founder = initial[0]
             pop = [dict(genes=[list(g) for g in founder["genes"]],
