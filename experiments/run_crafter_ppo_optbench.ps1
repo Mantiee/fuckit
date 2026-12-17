@@ -6,7 +6,8 @@ param(
 )
 
 $ErrorActionPreference = "Stop"
-$Runner = ".\crafter_ppo_resnet_optimized.py"
+$ScriptDir = Split-Path -Parent $MyInvocation.MyCommand.Path
+$Runner = Join-Path $ScriptDir "crafter_ppo_resnet_optimized.py"
 
 if (-not (Test-Path $Runner)) { throw "Missing $Runner" }
 if (-not (Test-Path (Join-Path $Source "report.json"))) { throw "Missing source report: $Source" }
