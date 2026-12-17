@@ -149,3 +149,8 @@ Decision NO_GO_SCALE. Reject this fixed suffix-splitting + heuristic exploration
 ## 2026-12-17: v0.26 - live dynamic dependency cache
 
 [Results](experiments/FUCKIT_V026_RESULTS.md). Known demand-driven computation. Exact parity on 5 public circuit topologies, but active edge maintenance overwhelms saved evaluations; loses to strongest tested baseline in all four demand regimes. Reject scaling this implementation. Not proof against all incremental algorithms; no direct intelligence benchmark. Do not equate fewer gate evaluations with actual compute gain.
+
+
+## 2026-12-17: benchmark selection traps
+
+Do not treat 32k-step training or short frozen Crafter evaluation as final competence: official PPO/DreamerV2 curves nearly coincide there and diverge substantially at 1M. Do not compare frozen and training scores directly. Do not use MinAtar one-step prediction or saturated tiny POMDP goals as the primary intelligence test. No new candidate until local baseline is qualified. See research/CRAFTER_FOUNDATION_V027.md.
