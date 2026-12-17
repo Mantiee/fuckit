@@ -726,7 +726,7 @@ def main():
             wall=sum(x["wall_s"] for x in rr["updates"])
             keys=("inference_wall_s","d2h_wall_s","env_and_ipc_s","h2d_wall_s",
                 "preprocess_enqueue_s","storage_enqueue_s","inference_enqueue_s",
-                "env_overlap_wall_s","overlap_pipeline_wall_s","optimization_and_final_sync_s","bootstrap_gae_enqueue_s")
+                "env_overlap_wall_s","overlap_pipeline_wall_s","optimization_s","storage_reset_and_sync_s","bootstrap_gae_enqueue_s")
             totals={k:sum(x.get(k,0.) for x in rr["updates"]) for k in keys}
             rr["benchmark_profile"]=dict(wall_s=wall,steps_per_s=len(rr["updates"])*BATCH/wall,
                 update_p50_s=float(np.percentile([x["wall_s"] for x in rr["updates"]],50)),
