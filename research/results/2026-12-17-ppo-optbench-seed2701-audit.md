@@ -44,3 +44,34 @@ Interpretation:
 - If both same-mode pairs are stable and cross-mode deltas are tiny, evaluate a larger matched run before approving fast.
 
 No optimized mode is approved for full training. Do not start the three-seed run yet.
+
+
+## Same-mode baseline repeat (2026-12-17)
+
+Input: user-run `optbench_v027_baseline_repeat` compared with `optbench_v027_baseline`, both forked from the same immutable seed2701 source checkpoint.
+
+- Source checkpoint SHA-256: equal.
+- Physical steps: 1,036,288 in both runs.
+- Completed episodes: 4,633 vs 4,639.
+- Final model: 62 state tensors differ.
+- Optimizer: 120 state entries differ.
+- Final CPU and CUDA RNG states: equal.
+- All eight saved partial-episode action histories differ; trajectory hashes differ.
+
+**Interpretation:** baseline itself is not reproducible under the current runtime configuration. This invalidates attribution of the baseline-vs-fast difference to FastPPO until the baseline is qualified. The audit field `first_action_difference` is an offset inside the saved current-episode action history at the final checkpoint, not a global training timestep; it cannot establish when divergence began.
+
+The runner reconstructs each saved environment by restoring its episode index and replaying the recorded actions, then verifies the final frame hash and cumulative reward. It also checks the reconstructed observations against the checkpoint's rollout boundary. Both runs completed these checks, supporting a matching initial environment boundary; this does not prove every later environment transition is deterministic.
+
+### Likely CUDA determinism gap
+
+Both runners set `torch.backends.cudnn.benchmark=False`, but neither enabled `torch.backends.cudnn.deterministic` nor `torch.use_deterministic_algorithms(True)`. The pinned IMPALA encoder contains multiple CUDA `Conv2d` operations. PyTorch 2.12's reproducibility notes explicitly distinguish the two cuDNN flags: disabling benchmarking makes algorithm selection repeatable, but the selected convolution algorithm can itself remain nondeterministic unless `cudnn.deterministic=True` or `use_deterministic_algorithms(True)` is enabled. See https://docs.pytorch.org/docs/2.12/notes/randomness.html (CUDA convolution determinism section).
+
+This is a strong, source-supported hypothesis, not a confirmed root cause. The final RNG equality is not evidence against it.
+
+### Next discriminating test
+
+The optimization runner now has an opt-in `--deterministic` diagnostic mode. It sets `CUBLAS_WORKSPACE_CONFIG=:4096:8` before importing PyTorch, enables `cudnn.deterministic` and strict `use_deterministic_algorithms`, and records these flags in the run fingerprint. It deliberately keeps the original TF32 and matmul-precision settings unchanged to isolate deterministic algorithm selection as far as practical.
+
+Run exactly one baseline update twice, in separate fresh output directories, from the same immutable source checkpoint. Compare the two checkpoints with the audit CLI. Do not run Fast, Graph, overlap, a multi-update benchmark, or full training yet. If strict deterministic mode raises an unsupported-operation error, preserve the report and use that error to identify the next operation to isolate.
+
+No optimization mode is approved for full training.
