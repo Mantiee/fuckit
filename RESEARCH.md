@@ -230,3 +230,8 @@ Decision NO_GO_SCALE. Reject this fixed suffix-splitting + heuristic exploration
 ## 2026-12-17: v0.26 persistent computational substrate
 
 [Acar et al. self-adjusting computation](https://www.sciencedirect.com/science/article/pii/S1571066106001290), [Hammer et al. Adapton](https://matthewhammer.org/adapton/), [McSherry et al. differential dataflow](https://www.microsoft.com/en-us/research/publication/differential-dataflow/), [incremental circuit simulation](https://vlsiweb.stanford.edu/people/alum/pdf/9305_Salz______Incremental_Tools_For_The.pdf), [Müller and Hoffmann on morphological computation](https://pubmed.ncbi.nlm.nih.gov/28140632/). Candidate is known dependency invalidation with demand and short-circuiting, not novel science. External [ISCAS85 mirror](https://github.com/jpsety/verilog_benchmark_circuits/tree/b4c6b6203b95b5314d47365f4a8196c08145519b) pinned. [Retrospective and experimental result](experiments/FUCKIT_V026_RESULTS.md): NO_GO_SCALE. Computational niche construction proposed but not researched/tested as architecture yet.
+
+
+## 2026-12-17: primary benchmark qualification
+
+[Crafter foundation](research/CRAFTER_FOUNDATION_V027.md): official [Crafter](https://github.com/danijar/crafter/tree/e04542a2159f1aad3d4c5ad52e8185717380ee3a) episode logs recomputed; [PPO ResNet](https://github.com/snu-mllab/Achievement-Distillation/tree/9abbce6459a9208a5c0132ae9f38c5c05ca4d543) code/config inspected. [Craftax](https://proceedings.mlr.press/v235/matthews24a.html) highlights environment throughput opportunity but is distinct JAX simulator; no silent migration. No novelty or local baseline qualification claimed.
