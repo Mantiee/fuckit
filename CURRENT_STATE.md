@@ -299,3 +299,10 @@ Crafter PPO ResNet status: CPU parity passed; owner reported one RTX3090 smoke u
 [Report](experiments/results/crafter_ppo_v028_pilot_seed2701.md). Owner's run `baseline_v028_pilot_15m_retry`: 311,296 training steps / 76 updates, 34,233 eval steps, 909.51s cumulative, PARTIAL_BUDGET; checkpoint exists. Training score 1.92 -> 2.98 -> 5.99; frozen score 2.07 -> 5.18 -> 8.45 at 32.8k/102.4k/254k. Wood-pickaxe training rate 0 -> 1.92 -> 21.78%. Profile 361.39 steps/s; env+IPC35.38%, optimizer29.75%, inference22.41%; peak VRAM allocated/reserved 4.29/6.86 GiB. This is promising learning on one seed, not baseline qualification or cross-seed generalization.
 
 Next: continue seed2701 in the same output directory to 1M using cumulative max-seconds 3600; preserve checkpoint. Do not restart, change hyperparameters or start seeds2702/2703 before inspecting the 500k/1M results. No Fuckit architecture has been tested.
+
+
+## 2026-12-17: Crafter PPO seed2701 final evaluation complete
+
+[Final report](experiments/results/crafter_ppo_v028_seed2701_final.md). Seed2701 completed 1,003,520 physical steps / 245 PPO updates. Frozen evaluation score on 64 episodes rose 2.07 / 5.18 / 8.45 / 12.97 / 21.49 at 32k / 100k / 250k / 500k / 1M. Random score in same run: 1.3878. Final skills: wood 100%, wood pickaxe 95.31%, wood sword 85.94%, workbench 98.44%, coal 50%, furnace 37.5%, stone sword 28.13%; iron and diamond collection/tools all 0%. Strong basic progression, clear iron/advanced-crafting bottleneck.
+
+User manually stopped remaining multi-seed training. Seed2702 incomplete at 154,744 steps; seed2703 not started. Overall report ERROR_OR_INTERRUPT reflects interruption; seed2701 itself is complete=true. Preserve all artifacts. Do not restart remaining seeds automatically. Use seed2701 as completed single-seed reference, not a qualified three-seed baseline. Next research: causal/temporal transfer of peer experience targeting progression bottleneck, with own-failure replay and social-learning controls; no claim of peer transfer from baseline.
