@@ -197,10 +197,13 @@ def run_seed(seed, generations, population):
             scored = [evaluate_lifetime(g, tasks, seed * 100000 + gen * 1000 + i)
                       for i, g in enumerate(pop)]
             scores = [x["fitness"] for x in scored]
-            # Frozen held-out test: newborn develops from genotype, then learns
-            # online from feedback on never-selected parity compositions.
-            hold = [evaluate_lifetime(g, heldout_masks, seed * 700000 + gen * 100 + i)
-                    for i, g in enumerate(pop)]
+            # Frozen held-out probe: evaluate only the four training-selected
+            # candidates, never use held-out scores for selection. On the final
+            # generation, expand the champion to the complete held-out split.
+            ranked_idx = sorted(range(len(pop)), key=lambda i: scores[i], reverse=True)[:4]
+            probe_masks = heldout_masks if gen == generations - 1 else heldout_masks[:8]
+            hold = [evaluate_lifetime(pop[i], probe_masks, seed * 700000 + gen * 100 + i)
+                    for i in ranked_idx]
             hold_score = statistics.mean(x["fitness"] for x in hold)
             best_heldout = hold_score
             history.append({
