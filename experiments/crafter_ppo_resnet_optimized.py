@@ -227,7 +227,8 @@ class Pool:
                 raise RuntimeError("group overlap requires one environment per worker")
             j=part[0]
             if start<=j<stop:
-                self.conns[worker_id].send(("step",key,([int(acts[j])],[bool(active[j])],reset)))
+                local=j-start
+                self.conns[worker_id].send(("step",key,([int(acts[local])],[bool(active[local])],reset)))
                 selected.append((worker_id,j))
         self.pending[(key,start,stop)]=(selected,t)
 
@@ -500,8 +501,8 @@ def cpu_check(root):
         if not np.array_equal(a,b): raise RuntimeError("initial frame mismatch")
         for t in range(64):
             actions=(np.arange(N,dtype=np.int64)+t)%17
-            parallel.step_async_group("parallel",0,4,actions,[True]*4,True)
-            parallel.step_async_group("parallel",4,8,actions,[True]*4,True)
+            parallel.step_async_group("parallel",0,4,actions[:4],[True]*4,True)
+            parallel.step_async_group("parallel",4,8,actions[4:],[True]*4,True)
             pa=parallel.step_wait_group("parallel",0,4)
             pb=parallel.step_wait_group("parallel",4,8)
             ps=[np.concatenate((pa[i],pb[i]),axis=0) for i in range(4)]
