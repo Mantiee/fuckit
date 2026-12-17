@@ -619,6 +619,15 @@ def main():
     if not 0<args.max_seconds<=18000: p.error("max-seconds must be <= 18000")
     source=args.resume_from.resolve();out=args.out.resolve()
     if source==out: p.error("source and output must differ; source checkpoint is immutable")
+    import psutil
+    for proc in psutil.process_iter(["pid","cmdline"]):
+        try:
+            cmd=proc.info.get("cmdline") or []
+            names=[os.path.basename(x).lower() for x in cmd]
+            if "crafter_ppo_resnet.py" in names and "--train" in cmd:
+                raise RuntimeError("original PPO training is still running; wait for completion or stop it at a checkpoint before benchmarking")
+        except (psutil.NoSuchProcess,psutil.AccessDenied):
+            pass
     if not (source/"report.json").is_file() or not (source/("seed"+str(args.seed)+".pt")).is_file():
         p.error("source report/checkpoint not found; wait for an atomic checkpoint")
     if out.exists() and (out/"report.json").exists(): p.error("output already exists; choose a fresh output directory")
