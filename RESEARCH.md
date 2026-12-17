@@ -220,3 +220,8 @@ Decision NO_GO_SCALE. Reject this fixed suffix-splitting + heuristic exploration
 ## 2026-12-17: v0.24 - transmission chains and temporal tests
 
 [Research, exact-method screen and pre-run thresholds](experiments/FUCKIT_V024_SPEC.md); [v0.24 report](experiments/FUCKIT_V024_RESULTS.md). Caldwell and Millen's transmission chains and Mesoudi and Thornton's improvement criteria motivate the last-peer and within-chain comparisons. Neider and Gavran show temporal logic induction from labeled executions; Angluin provides the finite-class inference precedent. Konidaris and Barto motivate public task-invariant event features. Brown et al. use imperfect demonstrations via rankings, whereas v0.24 learns deterministic failure predicates from executed traces. The exact comparator has identical predictions by construction and in the completed run.
+
+
+## 2026-12-17: v0.25 causal representation discovery
+
+[Locatello et al. 2019](https://proceedings.mlr.press/v97/locatello19a.html): unsupervised disentanglement requires inductive bias. [Brehmer et al. 2022](https://arxiv.org/abs/2203.16437): weakly supervised unknown intervention pairs and implicit latent causal models. [Squires et al. 2023](https://proceedings.mlr.press/v202/squires23a.html): identifiability in linear latent causal systems with perfect interventions under assumptions. [Varici et al.](https://www.jmlr.org/papers/v26/24-0194.html): score-based CRL with linear/general transformations under intervention conditions. v0.25 is not a reproduction; it estimates intervention effect axes by ordinary signed spherical clustering. No evidence of novelty or recovery of an arbitrary causal DAG; see [preregistered protocol](experiments/FUCKIT_V025_SPEC.md) and [results](experiments/FUCKIT_V025_RESULTS.md).
