@@ -1,4 +1,4 @@
-name: v021 GPAR patched sanitizer diagnostic
+name: v021 GPAR second repair qualification
 on:
   push:
     branches: [v021-gpar-pilot]
@@ -33,7 +33,9 @@ jobs:
           print(p,result); assert result['rc']==0
           PY
       - name: Apply prior UB fix
-        run: python experiments/fuckit_v021_gpar_ubfix.py gpar
+        run: |
+          python experiments/fuckit_v021_gpar_ubfix.py gpar
+          python experiments/fuckit_v021_gpar_ubfix2.py gpar
       - name: ASAN and UBSAN patched C++
         run: |
           cd gpar/ARC-Planner
@@ -47,9 +49,15 @@ jobs:
           rc=$?
           echo "DIAGNOSTIC_RC=$rc"
           cat ../../v021_diag.txt
+          # Export pinned source and the one blind task to enable fast local debugging.
+          tar -czf ../../v021-debug-source.tar.gz src default_actions
+          tar -czf ../../v021-debug-data.tar.gz -C ../../diag/blind/3c9b0459/pddl 3c9b0459
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: v021-diagnostic
-          path: v021_diag.txt
+          path: |
+            v021_diag.txt
+            v021-debug-source.tar.gz
+            v021-debug-data.tar.gz
           if-no-files-found: ignore
